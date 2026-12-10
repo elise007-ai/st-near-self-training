@@ -1,0 +1,27 @@
+{
+ "name": "heimed",
+ "ds": "heimed",
+ "split": "pool",
+ "limit": 0,
+ "n_pool": 84,
+ "label_dir": "/opt/data/private/SynFoC/code_1/r7_out/fundus/dumps/pseudo/heimed_gt",
+ "positive_pixels": {
+  "MA": 0,
+  "HE": 0,
+  "EX": 135829,
+  "SE": 0
+ },
+ "images_with_channel": {
+  "MA": 0,
+  "HE": 0,
+  "EX": 26,
+  "SE": 0
+ },
+ "unannotated_channels": [
+  "MA",
+  "HE",
+  "SE"
+ ],
+ "script_sha256": "6c75cb679237d40ffad26f3943e203c5f66210465fd540c1e663f97b79ec0575",
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351"
+}

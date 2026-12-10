@@ -1,0 +1,19 @@
+{
+ "n_images": 27,
+ "pmin": 7.427117493241133e-31,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.24747909750192326,
+  "HE": 0.4303776288688756,
+  "EX": 0.645345768035067,
+  "SE": 0.002178757279007523
+ },
+ "ckpt_sha256": "62bbe857fea485904b6b119500206d7a00015dd59ae3aa2c9eb5ba3c478db69b",
+ "run": "/opt/data/private/SynFoC/code_1/r2s1_out/runs/st-band25_seed1",
+ "ds": "idrid",
+ "split": "test",
+ "tag": "st-band25",
+ "dump": null,
+ "seconds": 19.4
+}

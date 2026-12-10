@@ -1,0 +1,19 @@
+{
+ "n_images": 40,
+ "pmin": 6.129554246730965e-22,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": NaN,
+  "HE": NaN,
+  "EX": 0.5680773464027755,
+  "SE": NaN
+ },
+ "ckpt_sha256": "ff0afb602109e7ac1776ac941b001899f7e5f377950e77698c9a61186d564f6b",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/eophtha_st-gt_seed0",
+ "ds": "eophtha",
+ "split": "test",
+ "tag": "st-gt",
+ "dump": null,
+ "seconds": 14.1
+}

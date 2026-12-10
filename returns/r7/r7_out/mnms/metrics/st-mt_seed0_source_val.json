@@ -1,0 +1,19 @@
+{
+ "n_images": 220,
+ "pmin": 8.83045974812352e-23,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.9846146228744959,
+  "HE": 0.9423925860802992,
+  "EX": 0.9544855186055158,
+  "SE": NaN
+ },
+ "ckpt_sha256": "354af5c30c6bc06a1642ecb970760a5bfc9cd26bcc6394e19df26b188e5c6b5c",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/mnms/runs/st-mt_seed0",
+ "ds": "mnms",
+ "split": "source_val",
+ "tag": "st-mt",
+ "dump": null,
+ "seconds": 10.3
+}

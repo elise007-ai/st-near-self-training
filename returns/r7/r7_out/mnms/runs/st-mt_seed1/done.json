@@ -1,0 +1,31 @@
+{
+ "mode": "student",
+ "seed": 1,
+ "torch_seed": 101,
+ "iters": 6000,
+ "ckpt": "/opt/data/private/SynFoC/code_1/r7_out/mnms/dumps/ckpt/st-mt_seed1.pt",
+ "ckpt_sha256": "4eb1ce214dbf8dfa189c78907b6e1f7363eb0cff0e909b8561560eac9feb635b",
+ "selected_it": 6000,
+ "best_val_score": -1.0,
+ "init_ckpt_sha256": "97e1b06bad86c3b26551483d0e31adb14f3d40f4202b2271e8eb39b7c346bd2c",
+ "pseudo": null,
+ "n_pseudo_per_batch": 4,
+ "n_ddr": 2197,
+ "n_idrid": 1030,
+ "limit": 0,
+ "script_sha256": "30f2bcef7bf63e3a588607c119066ae5197843b4a30dedb59e54712d72b32e34",
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+ "config_sha256": "cc024c781464fa5007ea6b041f7b45233947f1f73689b2be05f52d6919d3a251",
+ "seconds": 428.5,
+ "arch": "unet",
+ "nnpu_priors": null,
+ "mt": true,
+ "mt_settings": {
+  "ema_decay": 0.99,
+  "weight": 0.1,
+  "ramp_len": 40.0,
+  "ramp_div": 150,
+  "noise_std": 0.1,
+  "noise_clip": 0.2
+ }
+}

@@ -1,0 +1,10 @@
+# Versions recorded on the server (returns/*/env.json): Python 3.11.15, CUDA 12.1.
+torch==2.5.1
+numpy==2.4.4
+# Used by the code; their versions were not recorded.
+torchvision
+scipy
+pandas
+Pillow
+# Figure scripts only.
+matplotlib

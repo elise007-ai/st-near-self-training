@@ -1,0 +1,75 @@
+{
+ "name": "dl_idrid",
+ "ds": "idrid",
+ "split": "train",
+ "seed": 1,
+ "arms": [
+  "none",
+  "near"
+ ],
+ "f_star": "1/128",
+ "r_px": 8.0,
+ "side": 1024,
+ "limit": 0,
+ "n_pool": 54,
+ "n_px": 56623104,
+ "priors": [
+  0.0007694869779034118,
+  0.010449663382469958,
+  0.007172989758704136,
+  0.0015572667035315465
+ ],
+ "b2_thresholds": [
+  [
+   255,
+   0
+  ],
+  [
+   255,
+   0
+  ],
+  [
+   255,
+   0
+  ],
+  [
+   255,
+   0
+  ]
+ ],
+ "b2_shares": [
+  {
+   "t_fg": 255,
+   "t_bg": 0,
+   "label_share": 0.4229925716307039,
+   "bg_share": 0.9989355380710302
+  },
+  {
+   "t_fg": 255,
+   "t_bg": 0,
+   "label_share": 0.4833848213366286,
+   "bg_share": 0.9901278440977377
+  },
+  {
+   "t_fg": 255,
+   "t_bg": 0,
+   "label_share": 0.5457045753198535,
+   "bg_share": 0.9944221006056679
+  },
+  {
+   "t_fg": 255,
+   "t_bg": 0,
+   "label_share": 0.6947171788504909,
+   "bg_share": 0.9993973147047394
+  }
+ ],
+ "b3_medians": null,
+ "check_stems": [
+  "idrid_01",
+  "idrid_02"
+ ],
+ "teacher_dump": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/dumps/prob/dl_teacher_seed1/idrid_train",
+ "unc_dump": null,
+ "core_sha256": "d8bf07e27ac69264f37c8559780365d8508dc048a6da3939464fee15809cbd22",
+ "script_sha256": "7f1009633b2cc8d83aebd445e11444a54dcbc1b4fd48a78861c80b3836dc9377"
+}

@@ -1,0 +1,19 @@
+{
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "limit": 0,
+ "n_pool": 42,
+ "check_stems": [
+  "c0002422",
+  "c0003164"
+ ],
+ "arms": [
+  "none",
+  "posonly"
+ ],
+ "core_sha256": "c8fcdd558e50b165bae85e91945068b6c37e39dfb622655d2a16f6ad19bbc1b1",
+ "script_sha256": "c602ae5fb3c5e7841c674f00fb0c2ff70843193ec432667c89c0bb7a8a9e5c2f"
+}

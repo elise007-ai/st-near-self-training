@@ -1,0 +1,19 @@
+{
+ "tag": "st-rand",
+ "seed": 0,
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/heimed_st-rand_seed0",
+ "ckpt_sha256": "a1ab8b26e6bc27f8db3fe11fcdb11f9bf73a9495b7c3e455f1b616b2add996fa",
+ "n_images_test": 85,
+ "n_images_ex": 28,
+ "n_groups": 59312,
+ "amp": true,
+ "test_mode": false,
+ "seconds": 12.6,
+ "numpy": "2.4.4",
+ "npz_sha256": "5ad5985c0014f1773b8bd022e19a4ef70793862fd7fbc0fc94b93d306ca637c9",
+ "script_sha256": "94b9acdac13b8fbb7646196157282f4f14496b8802f2e5e0288fe187c2be333d",
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+ "torch": "2.5.1+cu121",
+ "trainer_sha256": "9c57a374be474f3140e5e50eae6f16d209e9e748252e27ca2dcf5dab8b8a7484",
+ "gpu": "NVIDIA GeForce RTX 3090"
+}

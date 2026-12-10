@@ -1,0 +1,20 @@
+{
+ "mode": "student",
+ "seed": 0,
+ "torch_seed": 100,
+ "iters": 6000,
+ "ckpt": "/opt/data/private/SynFoC/code_1/r2s0_out/dumps/ckpt/st-truelabel_seed0.pt",
+ "ckpt_sha256": "79de5aa02796ceab6e3d443703bacd34d830da3172d346601d5de8e7aef8da7d",
+ "selected_it": 6000,
+ "best_val_score": -1.0,
+ "init_ckpt_sha256": "d6d01359ca713ece7d50e35ff39ef0da26c8fa76bc4c505eee7cebbdee7e87e3",
+ "pseudo": "/opt/data/private/SynFoC/code_1/r2s0_out/dumps/pseudo/truelabel_seed0",
+ "n_pseudo_per_batch": 4,
+ "n_ddr": 383,
+ "n_idrid": 54,
+ "limit": 0,
+ "script_sha256": "4c90f652b3349403eac1163bcab9bb8559009e2442ef2a845ad0fd1e87f9745f",
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+ "config_sha256": "3a1a5940f0cc3587bf996bfafa0659638dd12a29d77a72748ef83af54dd59b36",
+ "seconds": 1415.8
+}

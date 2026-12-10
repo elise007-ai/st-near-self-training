@@ -1,0 +1,76 @@
+== 1. manifests
+PASS return MANIFEST 160/160
+PASS package MANIFEST equals the shipped one
+PASS r2s3_config_used.json equals the shipped r2s3_config.json
+PASS r2s3_torch_config_used.json equals the shipped r2s3_torch_config.json
+
+== 2. integrity
+PASS prep: 8620 files matched the pinned manifest; prepared {'source_train': {'slices': 1890, 'cases': 140}, 'source_val': {'slices': 215, 'cases': 16}, 'source_test': {'slices': 538, 'cases': 39}, 'pool': {'slices': 1342, 'cases': 100}, 'target_test': {'slices': 325, 'cases': 25}}
+PASS pseudo-labels: seeds [0, 1, 2], 1342 pool slices each, no --limit
+jobs by GPU: st-none_seed0 gpu 1 0.13 h, st-none_seed1 gpu 1 0.13 h, st-none_seed2 gpu 1 0.13 h, st-posonly_seed0 gpu 1 0.13 h, st-posonly_seed1 gpu 0 0.12 h, st-posonly_seed2 gpu 0 0.12 h, teacher_seed0 gpu 1 0.40 h, teacher_seed1 gpu 0 0.39 h, teacher_seed2 gpu 0 0.39 h
+PASS runs present: ['st-none_seed0', 'st-none_seed1', 'st-none_seed2', 'st-posonly_seed0', 'st-posonly_seed1', 'st-posonly_seed2', 'teacher_seed0', 'teacher_seed1', 'teacher_seed2']
+PASS every job recorded as finished in jobs/ (9)
+PASS st-none_seed0 started after its teacher finished
+PASS st-posonly_seed0 started after its teacher finished
+PASS st-none_seed1 started after its teacher finished
+PASS st-posonly_seed1 started after its teacher finished
+PASS st-none_seed2 started after its teacher finished
+PASS st-posonly_seed2 started after its teacher finished
+PASS no run used --limit
+PASS every run read the 1890 source train slices as its labelled set
+PASS teachers trained from scratch
+PASS all 6 students initialised from their own-seed teacher, on their own arm's pseudo-labels []
+PASS every student read the 1342 vendorB pool slices
+PASS 21 inference outputs (expected 21)
+PASS probabilities in [0, 1] in every inference
+PASS every inference used its run's checkpoint []
+PASS slice counts of every inference equal the frozen roles
+PASS scores: pinned metric_family 1.0 (s57, 2026-10-15), no --limit
+
+== 3. recomputation
+PASS check pseudo-labels byte-identical: 12/12
+PASS check scores recomputed with the pinned metric_family: 54/54
+PASS every score table has 3 structures per slice and no missing Dice or NSD@5
+
+== 4. confirmatory (vendorB test, 25 cases; non-inferiority, delta = 0.01)
+PASS every vendorB test case scored (25)
+ test metric          a       b  n_cases  n_nonzero  mean_a  mean_b  mean_diff  median_diff   ci_lo   ci_hi      p  p_holm  supported
+H-S3D   dice st-posonly st-none       25         25  0.8598  0.8769    -0.0170      -0.0110 -0.0293 -0.0068 0.7018  1.0000      False
+H-S3N   nsd5 st-posonly st-none       25         25  0.9484  0.9774    -0.0290      -0.0194 -0.0442 -0.0166 0.9920  1.0000      False
+H-S3D st-posonly not worse than st-none by more than 0.01 (dice): NOT supported
+H-S3N st-posonly not worse than st-none by more than 0.01 (nsd5): NOT supported
+
+Pre-stated reading (§5): the method carries a cost when the target background matters; the chapter states its scope as many-lesion images.
+
+== 5. descriptive (no correction; not confirmatory)
+      split metric          a       b  n_cases  mean_a  mean_b  mean_diff   ci_lo   ci_hi
+target_test   dice st-posonly teacher       25  0.8598  0.8768    -0.0170 -0.0295 -0.0063
+target_test   dice    st-none teacher       25  0.8769  0.8768     0.0001 -0.0020  0.0017
+target_test   dice st-posonly st-none       25  0.8598  0.8769    -0.0170 -0.0293 -0.0068
+target_test   nsd5 st-posonly teacher       25  0.9484  0.9778    -0.0294 -0.0448 -0.0165
+target_test   nsd5    st-none teacher       25  0.9774  0.9778    -0.0005 -0.0025  0.0011
+target_test   nsd5 st-posonly st-none       25  0.9484  0.9774    -0.0290 -0.0442 -0.0166
+source_test   dice st-posonly teacher       39  0.8834  0.8821     0.0013 -0.0015  0.0040
+source_test   dice    st-none teacher       39  0.8817  0.8821    -0.0004 -0.0027  0.0020
+source_test   dice st-posonly st-none       39  0.8834  0.8817     0.0017 -0.0012  0.0046
+source_test   nsd5 st-posonly teacher       39  0.9744  0.9739     0.0005 -0.0031  0.0034
+source_test   nsd5    st-none teacher       39  0.9731  0.9739    -0.0008 -0.0030  0.0013
+source_test   nsd5 st-posonly st-none       39  0.9744  0.9731     0.0013 -0.0025  0.0044
+
+vendorB test per structure (1 = LV, 2 = MYO, 3 = RV as SynFoC labels them); area ratio = predicted over true foreground pixels, seeds pooled (over-segmentation check); empty counts are slice x seed
+       arm  structure   dice   nsd5  area_ratio  pred_empty_gt_present  pred_present_gt_empty
+   teacher          1 0.9178 0.9891      1.0529                      1                      0
+   teacher          2 0.8595 0.9922      0.9513                      0                      0
+   teacher          3 0.8530 0.9522      1.0546                      7                      0
+   st-none          1 0.9165 0.9875      1.0598                      1                      0
+   st-none          2 0.8617 0.9922      0.9536                      0                      0
+   st-none          3 0.8524 0.9524      1.0588                      8                      0
+st-posonly          1 0.8939 0.9569      1.1489                      0                      0
+st-posonly          2 0.8358 0.9545      1.1460                      0                      0
+st-posonly          3 0.8497 0.9338      1.1314                      4                      0
+
+pseudo-label quality on the vendorB pool, 3 structures and seeds pooled (miss = true pixels with teacher p < 0.1; IDRiD EX 0.42, e-ophtha EX 0.51)
+         miss_share  true_label_share  true_ignore_share  true_background_share  false_ignore_share_of_background
+arm                                                                                                              
+none         0.0653            0.9121             0.0000                 0.0879                            0.0000
+posonly      0.0653            0.9121             0.0879                 0.0000                            0.9991

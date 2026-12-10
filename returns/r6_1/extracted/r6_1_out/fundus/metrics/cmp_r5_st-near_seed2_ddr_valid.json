@@ -1,0 +1,19 @@
+{
+ "n_images": 149,
+ "pmin": 7.209454249564423e-34,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.24510955869942386,
+  "HE": 0.46101352632165304,
+  "EX": 0.5344952499143087,
+  "SE": 0.0013667113028916736
+ },
+ "ckpt_sha256": "b74799a477f2fa2fc4e3a286137f9f97983a03b7c55715ce4aad5e306c027a18",
+ "run": "/opt/data/private/SynFoC/code_1/r5_1_out/eophtha/runs/st-near_seed2",
+ "ds": "ddr",
+ "split": "valid",
+ "tag": "r5_st-near",
+ "dump": null,
+ "seconds": 81.6
+}

@@ -1,0 +1,19 @@
+{
+ "n_images": 149,
+ "pmin": 1.1503345399350276e-30,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.2688862544890671,
+  "HE": 0.5395779590309747,
+  "EX": 0.5717550622651997,
+  "SE": 0.0013667113028916736
+ },
+ "ckpt_sha256": "4fd6b2219c8da970c69d07f743f435d6eec67da0f0da31ed3f09987b66b3bae8",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/idrid_st-mt_seed2",
+ "ds": "ddr",
+ "split": "valid",
+ "tag": "st-mt",
+ "dump": null,
+ "seconds": 86.9
+}

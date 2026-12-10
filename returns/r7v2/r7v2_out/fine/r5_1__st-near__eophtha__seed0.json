@@ -1,0 +1,21 @@
+{
+ "id": "r5_1__st-near__eophtha__seed0",
+ "ds": "eophtha",
+ "seed": 0,
+ "arch": "unet",
+ "run": "/opt/data/private/SynFoC/code_1/r5_1_out/eophtha/runs/st-near_seed0",
+ "ckpt_sha256": "c8710df7bb891d5e353c9915194a188da6e917156788afb8366b7043d7058e56",
+ "n_images_test": 40,
+ "n_blocks": 24,
+ "n_groups": 45994,
+ "amp": true,
+ "test_mode": false,
+ "seconds": 7.9,
+ "numpy": "2.4.4",
+ "npz_sha256": "d9bce4a8a1402e10bbc13825fbd051003c2e8b38982e99b6f2249ec288d585aa",
+ "script_sha256": "68ea4c7101a2c95104bbc7776cc570d85253b8e9cc816a4904416ed5e3814ad3",
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+ "torch": "2.5.1+cu121",
+ "trainer_sha256": "9c57a374be474f3140e5e50eae6f16d209e9e748252e27ca2dcf5dab8b8a7484",
+ "gpu": "NVIDIA GeForce RTX 3090"
+}

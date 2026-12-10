@@ -1,0 +1,28 @@
+{
+  "title": "st-near: code, results and pre-registrations",
+  "upload_type": "dataset",
+  "license": "Apache-2.0",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Kasereka Kiombwe, Elise",
+      "affiliation": "School of Computer Science and Engineering, Nanjing University of Science and Technology",
+      "orcid": "0009-0005-2438-0380"
+    },
+    {
+      "name": "Zhao, Qingling",
+      "affiliation": "School of Computer Science and Engineering, Nanjing University of Science and Technology",
+      "orcid": "0000-0003-4880-7148"
+    }
+  ],
+  "keywords": [
+    "self-training",
+    "pseudo-labels",
+    "domain shift",
+    "semi-supervised segmentation",
+    "retinal exudates",
+    "medical image segmentation",
+    "pre-registration"
+  ],
+  "description": "Code, locked analysis plans and per-image results for the manuscript \"Where to ignore the teacher: a distance-bounded pseudo-label rule for self-training under domain shift in medical image segmentation\" (submitted to Engineering Research Express). code/ holds the server packages as run, the local analysis and the scripts that draw every figure; prereg/ holds the plan of each round with its SHA-256 lock file; results/ and returns/ hold the analysis outputs and the per-image scores and probability histograms returned by the server. MANIFEST.sha256 lists the hash of every file. Datasets, model checkpoints and probability maps are not included; the six datasets are available from their providers."
+}

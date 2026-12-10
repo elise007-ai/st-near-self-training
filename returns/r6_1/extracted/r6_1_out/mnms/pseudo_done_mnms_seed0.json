@@ -1,0 +1,81 @@
+{
+ "name": "mnms",
+ "ds": "mnms",
+ "split": "pool",
+ "seed": 0,
+ "arms": [
+  "none",
+  "b2",
+  "b3"
+ ],
+ "f_star": "1/128",
+ "r_px": 2.25,
+ "side": 288,
+ "limit": 0,
+ "n_pool": 1030,
+ "n_px": 85432320,
+ "priors": [
+  0.021408485274728373,
+  0.017122635766408024,
+  0.014261769857994138,
+  0.0
+ ],
+ "b2_thresholds": [
+  [
+   255,
+   0
+  ],
+  [
+   255,
+   0
+  ],
+  [
+   255,
+   0
+  ],
+  [
+   null,
+   0
+  ]
+ ],
+ "b2_shares": [
+  {
+   "t_fg": 255,
+   "t_bg": 0,
+   "label_share": 0.8703923354424051,
+   "bg_share": 0.9978530171769989
+  },
+  {
+   "t_fg": 255,
+   "t_bg": 0,
+   "label_share": 0.6453253900205301,
+   "bg_share": 0.9950796139724348
+  },
+  {
+   "t_fg": 255,
+   "t_bg": 0,
+   "label_share": 0.7158109053681921,
+   "bg_share": 0.9972246891401402
+  },
+  {
+   "t_fg": null,
+   "t_bg": 0,
+   "label_share": null,
+   "bg_share": 1.0
+  }
+ ],
+ "b3_medians": [
+  0,
+  0,
+  0,
+  0
+ ],
+ "check_stems": [
+  "vendorA_train_000003",
+  "vendorA_train_000004"
+ ],
+ "teacher_dump": "/opt/data/private/SynFoC/code_1/r5_1_out/mnms/dumps/prob/teacher_seed0/pool",
+ "unc_dump": "/opt/data/private/SynFoC/code_1/r6_1_out/mnms/dumps/unc/teacher_seed0/pool",
+ "core_sha256": "d8bf07e27ac69264f37c8559780365d8508dc048a6da3939464fee15809cbd22",
+ "script_sha256": "7f1009633b2cc8d83aebd445e11444a54dcbc1b4fd48a78861c80b3836dc9377"
+}

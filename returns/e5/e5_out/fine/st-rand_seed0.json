@@ -1,0 +1,29 @@
+{
+ "tag": "st-rand",
+ "seed": 0,
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/heimed_st-rand_seed0",
+ "ckpt_sha256": "a1ab8b26e6bc27f8db3fe11fcdb11f9bf73a9495b7c3e455f1b616b2add996fa",
+ "n_images_test": 85,
+ "n_images_ex": 28,
+ "n_groups": 212416,
+ "amp": false,
+ "precision": "float32",
+ "param_dtypes": {
+  "torch.float32": 100
+ },
+ "top": 0.999,
+ "n_distinct_top_mean": 1169.9642857142858,
+ "n_distinct_top_max": 5010,
+ "test_mode": false,
+ "seconds": 16.3,
+ "numpy": "2.4.4",
+ "npz_sha256": "3556dd532b6d9a5c87effbca9d0723ed246c5854315767923b61812848adc9f7",
+ "script_sha256": "84aac53a7befbecbc5e439d8241d1b1848d551c4e0bc867aad64f8daca41744c",
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+ "torch": "2.5.1+cu121",
+ "trainer_sha256": "9c57a374be474f3140e5e50eae6f16d209e9e748252e27ca2dcf5dab8b8a7484",
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "integer_buffers": {
+  "torch.int64": 18
+ }
+}

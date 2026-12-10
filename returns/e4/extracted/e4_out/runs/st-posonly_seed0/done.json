@@ -1,0 +1,20 @@
+{
+ "mode": "student",
+ "seed": 0,
+ "torch_seed": 100,
+ "iters": 6000,
+ "ckpt": "/opt/data/private/SynFoC/source/e4_out/dumps/ckpt/st-posonly_seed0.pt",
+ "ckpt_sha256": "ea5f3f2fcce2b3f8767b5ee0bd3b65e5022a5ad379c93bcd51ea05e3f5fe38fb",
+ "selected_it": 6000,
+ "best_val_score": -1.0,
+ "init_ckpt_sha256": "f62b4bdeb9407fc936f2a0f0ec0d032eeaacc5fcd6dbc65bb96ce5d2fe037601",
+ "pseudo": "/opt/data/private/SynFoC/source/e4_out/dumps/pseudo/posonly_seed0",
+ "n_pseudo_per_batch": 4,
+ "n_ddr": 989,
+ "n_idrid": 504,
+ "limit": 0,
+ "script_sha256": "2ed322746fa2b8b3e0d7270f980268892076ded7fbf032c37741a01476cc60ab",
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+ "config_sha256": "b7b9ba91df085746d8a041e012c100208a9beff12fda90abefc398228a314722",
+ "seconds": 251.0
+}

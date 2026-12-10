@@ -1,0 +1,22 @@
+{
+ "mode": "student",
+ "seed": 0,
+ "torch_seed": 100,
+ "iters": 6000,
+ "ckpt": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/dumps/ckpt/idrid_st-near_seed0.pt",
+ "ckpt_sha256": "b2793ebb70953c4bcd46e63a559981517c97be48929b8741dbaf22c16ed479ff",
+ "selected_it": 6000,
+ "best_val_score": -1.0,
+ "init_ckpt_sha256": "d6d01359ca713ece7d50e35ff39ef0da26c8fa76bc4c505eee7cebbdee7e87e3",
+ "pseudo": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/dumps/pseudo/idrid_near_seed0",
+ "n_pseudo_per_batch": 4,
+ "n_ddr": 383,
+ "n_idrid": 54,
+ "limit": 0,
+ "script_sha256": "9c57a374be474f3140e5e50eae6f16d209e9e748252e27ca2dcf5dab8b8a7484",
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+ "config_sha256": "3a1a5940f0cc3587bf996bfafa0659638dd12a29d77a72748ef83af54dd59b36",
+ "seconds": 1374.3,
+ "arch": "unet",
+ "nnpu_priors": null
+}

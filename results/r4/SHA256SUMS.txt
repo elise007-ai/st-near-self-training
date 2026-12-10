@@ -1,0 +1,12 @@
+﻿8a7162bb7205187c7afecc589b922201670d4b163b8fcf35ea139dca5553c41a  D:\chapt_3\RESULTS\r4\adjudication_r4.txt
+0b156be6efc63177f0a503e04365c72b4804c7dc14dc8b310ed9703694084de9  D:\chapt_3\RESULTS\r4\r4_arms.csv
+d6181e327b6d9d5050d7c310d2cc7527fb15861199d3247c83ef9b3da10c7c35  D:\chapt_3\RESULTS\r4\r4_confirmatory.csv
+224c1684c0f72a3bc27f68504525abc9dbbaa34700cdceaff5997261f23c0e5d  D:\chapt_3\RESULTS\r4\r4_convention.csv
+d24e702f300f1165c417584813202454cde9d9a39a5dc088552bc334b003a2b8  D:\chapt_3\RESULTS\r4\r4_coverage_cost.csv
+c271b97b3379d7f9ffdb8b5660660f32253b8a010365ae91285af7b0a9b3a92f  D:\chapt_3\RESULTS\r4\r4_descriptive_pairs.csv
+6879f555dec92e8bc7fd093571eeccdf95a6ef808b54ad368ccc19ac05e2bfc0  D:\chapt_3\RESULTS\r4\r4_gap_closed.csv
+50f8c5fb9aa3d76aada68f6ab08ab9c9aa92c79710691ffa2dcf87c657e04d08  D:\chapt_3\RESULTS\r4\r4_pseudo_quality.csv
+f557d288c2fd92d1c5c32b03d48138d6696b1eb4835225ae516488b1de77a660  D:\chapt_3\CODE\r4\analyse_r4_real.log
+df9a2aa3f336e917a0fdf4bc8997fe381e28cd7c32322b9f5ef7da58d1dccfe4  D:\chapt_3\CODE\r4\rec_real\idrid_01.json
+61ed88049f7a19bd451bb88f66ec0828b9fe6fd68cfade0da0e78650b13fd394  D:\chapt_3\CODE\r4\rec_real\idrid_02.json
+961a0fe3e354a5978cf563d06816c30daed6ff5ad6780c0d32cfd8dbdc0e59df  D:\chapt_3\DOCS\ADJUDICATION_R4.md

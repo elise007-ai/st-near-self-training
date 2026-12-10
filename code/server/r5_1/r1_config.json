@@ -1,0 +1,18 @@
+{
+ "prereg": "PREREG/PREREG_R1.md sha256 c89a1adb6da78ebcde144b66c06bf4bab01104c92205ea85d0855949f706018e",
+ "size": 1024,
+ "base": 32,
+ "batch": 8,
+ "crop": 512,
+ "amp": true,
+ "aug": {"brightness": 0.1, "contrast": 0.1},
+ "teacher": {"iters": 20000, "lr": 0.0003, "wd": 0.0001, "warmup": 500, "val_every": 1000},
+ "student": {"iters": 6000, "lr": 0.0001, "wd": 0.0001, "warmup": 0, "pseudo_share": 0.5},
+ "student_seed_offset": 100,
+ "seeds": [0, 1, 2],
+ "expected_images": {"ddr": {"train": 383, "valid": 149, "test": 225}, "idrid": {"train": 54, "test": 27}},
+ "confirmatory": ["EX", "HE"],
+ "A1_min_ap": {"EX": 0.35, "HE": 0.20},
+ "A2_min_false": 50,
+ "G_min_headroom": 0.05
+}

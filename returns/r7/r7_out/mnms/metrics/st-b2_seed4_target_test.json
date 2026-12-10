@@ -1,0 +1,19 @@
+{
+ "n_images": 274,
+ "pmin": 4.077021503330258e-19,
+ "pmax": 0.9999998807907104,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.9566567196679308,
+  "HE": 0.8131924519887088,
+  "EX": 0.6590141322736734,
+  "SE": NaN
+ },
+ "ckpt_sha256": "824b23b0999fd61d1ce9b0ff984962c642a466186271fb90791e627364e66757",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/mnms/runs/st-b2_seed4",
+ "ds": "mnms",
+ "split": "target_test",
+ "tag": "st-b2",
+ "dump": "/opt/data/private/SynFoC/code_1/r7_out/mnms/dumps/prob/st-b2_seed4/target_test",
+ "seconds": 19.3
+}

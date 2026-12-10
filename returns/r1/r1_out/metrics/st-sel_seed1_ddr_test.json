@@ -1,0 +1,19 @@
+{
+ "n_images": 225,
+ "pmin": 6.036401161736503e-33,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.11125324630274391,
+  "HE": 0.30139438904818827,
+  "EX": 0.4218462038640989,
+  "SE": 0.00036012437608506947
+ },
+ "ckpt_sha256": "cfb6748ef142e8619d02997b93d46b531bee7378016cb6b85f245622a375b668",
+ "run": "/opt/data/private/SynFoC/code_1/r1_out/runs/st-sel_seed1",
+ "ds": "ddr",
+ "split": "test",
+ "tag": "st-sel",
+ "dump": null,
+ "seconds": 115.8
+}

@@ -1,0 +1,73 @@
+== 1. manifests
+PASS return MANIFEST 205/205
+PASS package MANIFEST equals the shipped one
+PASS config used equals the shipped e4_config.json
+
+== 2. integrity
+PASS prep without --limit at 256 px, roles {'source_train': 989, 'source_val': 109, 'source_test': 274, 'pool': 504, 'target_test': 124}, gates met
+PASS data manifest equals the prep record
+PASS roles of all 2000 images recomputed from the data manifest by the rule of section 3
+PASS runs present: ['st-near_seed0', 'st-near_seed1', 'st-near_seed2', 'st-none_seed0', 'st-none_seed1', 'st-none_seed2', 'st-posonly_seed0', 'st-posonly_seed1', 'st-posonly_seed2', 'teacher_seed0', 'teacher_seed1', 'teacher_seed2']
+PASS no run used --limit
+PASS every run read the 989 source train images
+PASS teachers from scratch
+PASS 9 students from their own-seed teacher, on their own arm pseudo-labels, reading the 504 pool images []
+PASS 27 inference outputs
+PASS probabilities in [0, 1]
+PASS every inference used its run checkpoint; image counts equal the roles
+PASS pseudo-labels: 504 pool images, arms none/posonly/near, f* 1/128 (R = 2 px)
+PASS scores: pinned metric_family 1.0 (s57, 2026-10-15), tags ['teacher', 'st-none', 'st-near', 'st-posonly'], seeds [0, 1, 2]
+
+== 3. recomputation
+PASS check pseudo-labels byte-identical: 18/18
+PASS check scores recomputed with the pinned metric_family: 24/24
+PASS every score table has one row per image and no missing Dice or NSD@5
+
+== 4. confirmatory H-E4 (one test; target test 124 images)
+PASS every target-test image scored (124)
+H-E4 Dice, st-near minus st-none: mean -0.0014 [-0.0032, 0.0005], one-sided Wilcoxon on d + 0.01: p = 1.097e-13, 124 non-zero
+H-E4: SUPPORTED
+Pre-stated reading: st-near safety is shown on a second compact-object target in a second modality.
+
+== 5. descriptive (no correction; not confirmatory)
+      split metric          a          b   n  mean_a  mean_b  mean_diff   ci_lo   ci_hi
+target_test   dice    st-near    st-none 124  0.8552  0.8566    -0.0014 -0.0032  0.0005
+target_test   dice st-posonly    st-none 124  0.8316  0.8566    -0.0250 -0.0414 -0.0081
+target_test   dice    st-near st-posonly 124  0.8552  0.8316     0.0236  0.0080  0.0389
+target_test   dice    st-near    teacher 124  0.8552  0.8563    -0.0012 -0.0106  0.0063
+target_test   dice    st-none    teacher 124  0.8566  0.8563     0.0002 -0.0095  0.0073
+target_test   dice st-posonly    teacher 124  0.8316  0.8563    -0.0248 -0.0399 -0.0092
+target_test   nsd5    st-near    st-none 124  0.8096  0.8132    -0.0037 -0.0072 -0.0003
+target_test   nsd5 st-posonly    st-none 124  0.7535  0.8132    -0.0597 -0.0815 -0.0387
+target_test   nsd5    st-near st-posonly 124  0.8096  0.7535     0.0560  0.0368  0.0757
+target_test   nsd5    st-near    teacher 124  0.8096  0.8107    -0.0012 -0.0109  0.0073
+target_test   nsd5    st-none    teacher 124  0.8132  0.8107     0.0025 -0.0074  0.0115
+target_test   nsd5 st-posonly    teacher 124  0.7535  0.8107    -0.0572 -0.0760 -0.0389
+source_test   dice    st-near    st-none 274  0.9009  0.9021    -0.0011 -0.0022 -0.0001
+source_test   dice st-posonly    st-none 274  0.8847  0.9021    -0.0173 -0.0268 -0.0087
+source_test   dice    st-near st-posonly 274  0.9009  0.8847     0.0162  0.0082  0.0250
+source_test   dice    st-near    teacher 274  0.9009  0.8978     0.0031  0.0002  0.0061
+source_test   dice    st-none    teacher 274  0.9021  0.8978     0.0042  0.0013  0.0073
+source_test   dice st-posonly    teacher 274  0.8847  0.8978    -0.0131 -0.0222 -0.0050
+source_test   nsd5    st-near    st-none 274  0.8706  0.8703     0.0003 -0.0014  0.0020
+source_test   nsd5 st-posonly    st-none 274  0.8468  0.8703    -0.0235 -0.0343 -0.0136
+source_test   nsd5    st-near st-posonly 274  0.8706  0.8468     0.0238  0.0148  0.0337
+source_test   nsd5    st-near    teacher 274  0.8706  0.8643     0.0063  0.0020  0.0107
+source_test   nsd5    st-none    teacher 274  0.8703  0.8643     0.0060  0.0019  0.0102
+source_test   nsd5 st-posonly    teacher 274  0.8468  0.8643    -0.0175 -0.0285 -0.0074
+NSD@5 with the same rule (descriptive): mean -0.0037 [-0.0072, -0.0003], p = 6.506e-06
+
+target test, predicted over true lesion area (seeds pooled) and share of empty predictions
+       arm  area_ratio  empty_prediction_share
+   teacher      0.9712                  0.0000
+   st-none      0.9730                  0.0027
+   st-near      0.9959                  0.0027
+st-posonly      1.1728                  0.0000
+teacher best source-validation pooled AP: seed 0 0.9744, seed 1 0.9762, seed 2 0.9734
+
+pool pseudo-label quality, seeds pooled
+         miss_share  true_ignore_share  true_background_share  false_ignore_share_of_background
+arm                                                                                            
+near         0.0926             0.0250                 0.1353                            0.0108
+none         0.0926             0.0000                 0.1603                            0.0000
+posonly      0.0926             0.1603                 0.0000                            0.9713

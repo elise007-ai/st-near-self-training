@@ -1,0 +1,19 @@
+{
+ "n_images": 124,
+ "pmin": 6.377535225823629e-18,
+ "pmax": 0.9999858140945435,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.9477149598195391,
+  "HE": NaN,
+  "EX": NaN,
+  "SE": NaN
+ },
+ "ckpt_sha256": "9dab692a289561616d0e130d2c1cfc5b11896a8e292dc98589cb25d87802ecca",
+ "run": "/opt/data/private/SynFoC/source/e4_out/runs/st-posonly_seed1",
+ "ds": "isic",
+ "split": "target_test",
+ "tag": "st-posonly",
+ "dump": "/opt/data/private/SynFoC/source/e4_out/dumps/prob/st-posonly_seed1/target_test",
+ "seconds": 6.1
+}

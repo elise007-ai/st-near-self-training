@@ -1,0 +1,14 @@
+{
+ "n_images": 54,
+ "pmin": 0.0,
+ "pmax": 1.0,
+ "labelled": false,
+ "pooled_ap": {},
+ "ckpt_sha256": "38221ca44d99d9aba6a1aac041c22356bb1a6286116f85bb4a62ffc317a23c7d",
+ "run": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/runs/dl_teacher_seed2",
+ "ds": "idrid",
+ "split": "train",
+ "tag": "dl-teacher",
+ "dump": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/dumps/prob/dl_teacher_seed2/idrid_train",
+ "seconds": 9.4
+}

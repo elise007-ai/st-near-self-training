@@ -1,0 +1,21 @@
+{
+ "id": "r6_1__dl-st-near__idrid__seed0",
+ "ds": "idrid",
+ "seed": 0,
+ "arch": "deeplab",
+ "run": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/runs/dl_st-near_seed0",
+ "ckpt_sha256": "882cd43ee625e9246b5934c714a18daccbaecff16f9afac1d935b1c5ea9498da",
+ "n_images_test": 27,
+ "n_blocks": 54,
+ "n_groups": 752668,
+ "amp": true,
+ "test_mode": false,
+ "seconds": 14.6,
+ "numpy": "2.4.4",
+ "npz_sha256": "b8263714fdde1857dd0cac94d4aace27d5e18b8f9e779073867556b1376d052e",
+ "script_sha256": "68ea4c7101a2c95104bbc7776cc570d85253b8e9cc816a4904416ed5e3814ad3",
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+ "torch": "2.5.1+cu121",
+ "trainer_sha256": "9c57a374be474f3140e5e50eae6f16d209e9e748252e27ca2dcf5dab8b8a7484",
+ "gpu": "NVIDIA GeForce RTX 3090"
+}

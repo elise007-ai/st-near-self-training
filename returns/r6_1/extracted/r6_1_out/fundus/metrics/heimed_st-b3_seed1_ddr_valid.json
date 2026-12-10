@@ -1,0 +1,19 @@
+{
+ "n_images": 149,
+ "pmin": 1.5262413857920149e-33,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.2400902525747622,
+  "HE": 0.5205598237565705,
+  "EX": 0.5294942007466148,
+  "SE": 0.0013667113028916736
+ },
+ "ckpt_sha256": "946cab4724503010adb8af6a6cf0c214f882c007090c579fb394b5bf5950db48",
+ "run": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/runs/heimed_st-b3_seed1",
+ "ds": "ddr",
+ "split": "valid",
+ "tag": "st-b3",
+ "dump": null,
+ "seconds": 81.6
+}

@@ -1,0 +1,174 @@
+== 1. manifests and pins
+PASS return MANIFEST 843/843
+PASS package MANIFEST equals the shipped one
+PASS config used equals the shipped one
+PASS 22/22 comparator files match the MANIFEST of r1_out []
+PASS 25/25 comparator files match the MANIFEST of r2s2_out []
+PASS 46/46 comparator files match the MANIFEST of r5_1_out []
+PASS prep-index pins
+PASS R1 and R5 M&Ms teachers equal their pins
+PASS server self-test: nnPU torch equals the numpy reference [{'case': 'random', 'numpy': 1.040291360700639, 'torch': 1.040291428565979, 'gamma_branch_channels': [False, False, False, False], 'ok': True}, {'case': 'gamma_branch', 'numpy': 7.19996645936271, 'torch': 7.199966907501221, 'gamma_branch_channels': [True, True, True, True], 'ok': True}]
+  DeepLabV3 self-test: available (out shape (2, 4, 64, 64))
+
+== 2. integrity
+PASS fundus prep: 676 HEI-MED files matched the manifest; HEI-MED {'pool': {'n_images': 84, 'n_with_ex': 26}, 'test': {'n_images': 85, 'n_with_ex': 28}}; linked {'ddr_train': 'symlink', 'ddr_valid': 'symlink', 'ddr_test': 'symlink', 'idrid_train': 'symlink', 'idrid_test': 'symlink', 'eophtha_pool': 'symlink', 'eophtha_test': 'symlink'}
+  HEI-MED test images holding EX at 1024 px: 28 (R6-0 at native size: 28)
+PASS M&Ms prep: R5 teachers pinned; counts {'source_train': 2197, 'source_val': 220, 'source_test': 589, 'pool': 1030, 'target_test': 274}
+PASS all 60 required jobs finished []
+PASS second-backbone jobs accounted for: {'dlt_seed0': 'done', 'dlt_seed1': 'done', 'dlt_seed2': 'done', 'dls_none_seed0': 'done', 'dls_near_seed0': 'done', 'dls_none_seed1': 'done', 'dls_near_seed1': 'done', 'dls_none_seed2': 'done', 'dls_near_seed2': 'done'}
+PASS every student started after its teacher-side job ended []
+PASS pseudo-labels of 15 pool x seed: arms, pool sizes, f* 1/128 (R = 8 px fundus, 2.25 px M&Ms), no --limit []
+PASS fundus student runs present (36)
+PASS fundus runs: pinned teachers, own pseudo-labels, priors for B1 only, no --limit (45) []
+PASS M&Ms runs: R5 teachers, own pseudo-labels, priors for B1 only (9) []
+PASS all 150 inferences used their run's checkpoint []
+PASS probabilities in [0, 1]
+PASS image and slice counts of every inference equal the prepared sets []
+PASS M&Ms scores: pinned metric_family, tags ['st-b1', 'st-b2', 'st-b3']
+
+== 3. recomputation
+PASS check pseudo-labels byte-identical: 96/96
+PASS check M&Ms scores recomputed with the pinned metric_family: 54/54
+PASS Dice from histograms at 0.5 equals inference's Dice on HEI-MED test (85 images)
+
+== 4. confirmatory (Holm over 6; HEI-MED test, 28 images holding EX; M = st-near, f* 1/128)
+  fair thresholds (DDR valid, per seed): M [0.05, 0.05, 0.05], teacher [0.05, 0.05, 0.2]
+PASS every HEI-MED test image holding EX scored in every test ([28, 28, 28, 28, 28, 28])
+ test                        endpoint           a       b  n  n_nonzero  mean_a  mean_b  mean_diff  median_diff   ci_lo  ci_hi      p  p_holm  supported
+H-R6a                 per-image EX AP M (st-near) teacher 28         28  0.4816  0.4496     0.0320       0.0166  0.0153 0.0526 0.0006  0.0032       True
+H-R6b                 per-image EX AP M (st-near) st-none 28         28  0.4816  0.4699     0.0117       0.0054  0.0050 0.0194 0.0030  0.0104       True
+H-R6c                 per-image EX AP M (st-near)      B1 28         28  0.4816  0.4353     0.0462       0.0352  0.0213 0.0738 0.0026  0.0104       True
+H-R6d                 per-image EX AP M (st-near)      B2 28         28  0.4816  0.4660     0.0155       0.0165  0.0068 0.0241 0.0004  0.0024       True
+H-R6e                 per-image EX AP M (st-near)      B3 28         28  0.4816  0.4723     0.0093       0.0097  0.0015 0.0172 0.0035  0.0104       True
+H-R6f per-image EX Dice at own fair t M (st-near) teacher 28         28  0.4464  0.4281     0.0183       0.0089 -0.0002 0.0400 0.0785  0.0785      False
+H-R6a M > teacher (per-image EX AP): SUPPORTED
+H-R6b M > st-none (per-image EX AP): SUPPORTED
+H-R6c M > B1 (per-image EX AP): SUPPORTED
+H-R6d M > B2 (per-image EX AP): SUPPORTED
+H-R6e M > B3 (per-image EX AP): SUPPORTED
+H-R6f M > teacher (per-image EX Dice at own fair t): NOT supported
+
+Pre-stated reading (§6):
+  M beats the teacher and the three baselines on fresh data.
+  M improves ranking, not masks at a fixed operating point (H-R6f not supported).
+  H-R6b (M > st-none): supported.
+
+== 5. descriptive (no correction; not confirmatory)
+per-image EX AP per dataset (test images holding EX, seed mean per image); M = st-near
+     ds            arm  mean_ap  n   ci_lo   ci_hi
+  idrid        teacher   0.6875 27     NaN     NaN
+  idrid        st-none   0.6727 27     NaN     NaN
+  idrid              M   0.6962 27     NaN     NaN
+  idrid             B1   0.6651 27     NaN     NaN
+  idrid             B2   0.6773 27     NaN     NaN
+  idrid             B3   0.6894 27     NaN     NaN
+  idrid    M - teacher   0.0088 27 -0.0018  0.0257
+  idrid    M - st-none   0.0235 27  0.0141  0.0336
+  idrid         M - B1   0.0311 27  0.0100  0.0614
+  idrid         M - B2   0.0189 27  0.0064  0.0360
+  idrid         M - B3   0.0068 27 -0.0027  0.0204
+eophtha        teacher   0.5295 24     NaN     NaN
+eophtha        st-none   0.5091 24     NaN     NaN
+eophtha     st-posonly   0.5642 24     NaN     NaN
+eophtha              M   0.5502 24     NaN     NaN
+eophtha             B1   0.5630 24     NaN     NaN
+eophtha             B2   0.5089 24     NaN     NaN
+eophtha             B3   0.5192 24     NaN     NaN
+eophtha    M - teacher   0.0207 24  0.0136  0.0280
+eophtha    M - st-none   0.0411 24  0.0326  0.0508
+eophtha M - st-posonly  -0.0140 24 -0.0263 -0.0017
+eophtha         M - B1  -0.0128 24 -0.0258 -0.0003
+eophtha         M - B2   0.0413 24  0.0264  0.0602
+eophtha         M - B3   0.0310 24  0.0220  0.0411
+ heimed        teacher   0.4496 28     NaN     NaN
+ heimed        st-none   0.4699 28     NaN     NaN
+ heimed              M   0.4816 28     NaN     NaN
+ heimed             B1   0.4353 28     NaN     NaN
+ heimed             B2   0.4660 28     NaN     NaN
+ heimed             B3   0.4723 28     NaN     NaN
+ heimed    M - teacher   0.0320 28  0.0153  0.0526
+ heimed    M - st-none   0.0117 28  0.0050  0.0194
+ heimed         M - B1   0.0462 28  0.0213  0.0738
+ heimed         M - B2   0.0155 28  0.0068  0.0241
+ heimed         M - B3   0.0093 28  0.0015  0.0172
+
+pooled fundus estimate over IDRiD, e-ophtha, HEI-MED (inverse-variance fixed effect; dataset-stratified case bootstrap; IDRiD and e-ophtha test sets read before for st-near)
+ comparison  pooled   ci_lo  ci_hi     I2  idrid_mean  eophtha_mean  heimed_mean  idrid_n  eophtha_n  heimed_n
+M - teacher  0.0198  0.0139 0.0261 0.4940      0.0088        0.0207       0.0320       27         24        28
+M - st-none  0.0225  0.0180 0.0276 0.9203      0.0235        0.0411       0.0117       27         24        28
+     M - B1  0.0049 -0.0063 0.0156 0.9001      0.0311       -0.0128       0.0462       27         24        28
+     M - B2  0.0203  0.0134 0.0274 0.7242      0.0189        0.0413       0.0155       27         24        28
+     M - B3  0.0157  0.0102 0.0209 0.8640      0.0068        0.0310       0.0093       27         24        28
+
+fundus EX Dice at each arm's own fair threshold (DDR valid, per seed) and at 0.5; test images holding EX
+     ds        arm     t_per_seed  fair_dice  dice_at_05  n
+  idrid    teacher 0.05 0.05 0.20     0.6267      0.6121 27
+  idrid    st-none 0.05 0.05 0.05     0.6312      0.6153 27
+  idrid          M 0.05 0.05 0.05     0.6315      0.6257 27
+  idrid         B1 0.35 0.05 0.15     0.6287      0.6233 27
+  idrid         B2 0.05 0.05 0.05     0.6093      0.5821 27
+  idrid         B3 0.05 0.05 0.05     0.6214      0.5976 27
+eophtha    teacher 0.05 0.05 0.20     0.4988      0.4773 24
+eophtha    st-none 0.05 0.05 0.05     0.4962      0.4725 24
+eophtha st-posonly 0.10 0.05 0.10     0.5318      0.5232 24
+eophtha          M 0.05 0.05 0.05     0.5208      0.5049 24
+eophtha         B1 0.05 0.05 0.10     0.5055      0.4804 24
+eophtha         B2 0.05 0.05 0.05     0.4606      0.4307 24
+eophtha         B3 0.05 0.05 0.05     0.4779      0.4462 24
+ heimed    teacher 0.05 0.05 0.20     0.4281      0.4260 28
+ heimed    st-none 0.05 0.05 0.05     0.4588      0.4543 28
+ heimed          M 0.05 0.05 0.05     0.4464      0.4524 28
+ heimed         B1 0.10 0.05 0.05     0.4372      0.4222 28
+ heimed         B2 0.05 0.05 0.05     0.4463      0.4358 28
+ heimed         B3 0.05 0.05 0.05     0.4523      0.4431 28
+
+M&Ms vendorA test: baselines against R5 st-none and st-near (per-case score; within_margin = CI lower bound above -0.01, reported, not tested)
+metric  a       b  n  mean_a  mean_b  mean_diff   ci_lo   ci_hi  within_margin
+  dice B1 st-none 19  0.6165  0.7594    -0.1429 -0.1970 -0.0882          False
+  dice B1 st-near 19  0.6165  0.7684    -0.1519 -0.2046 -0.0998          False
+  dice B2 st-none 19  0.7467  0.7594    -0.0128 -0.0178 -0.0079          False
+  dice B2 st-near 19  0.7467  0.7684    -0.0218 -0.0299 -0.0139          False
+  dice B3 st-none 19  0.7543  0.7594    -0.0051 -0.0091 -0.0004           True
+  dice B3 st-near 19  0.7543  0.7684    -0.0141 -0.0210 -0.0075          False
+  nsd5 B1 st-none 19  0.5781  0.8589    -0.2807 -0.3634 -0.1952          False
+  nsd5 B1 st-near 19  0.5781  0.8675    -0.2894 -0.3701 -0.2063          False
+  nsd5 B2 st-none 19  0.8452  0.8589    -0.0137 -0.0201 -0.0075          False
+  nsd5 B2 st-near 19  0.8452  0.8675    -0.0224 -0.0319 -0.0132          False
+  nsd5 B3 st-none 19  0.8532  0.8589    -0.0056 -0.0110  0.0005          False
+  nsd5 B3 st-near 19  0.8532  0.8675    -0.0143 -0.0224 -0.0067          False
+
+M&Ms vendorA test: per-case Dice (mean over 3 structures) at each arm's fair threshold (source validation) and at 0.5
+       arm     t_per_seed  fair_dice  dice_at_05  n_cases
+        B1 0.25 0.40 0.20     0.5130      0.6165       19
+        B2 0.10 0.10 0.10     0.7554      0.7467       19
+        B3 0.20 0.15 0.20     0.7596      0.7543       19
+   teacher 0.15 0.15 0.10     0.7641      0.7572       19
+   st-none 0.15 0.20 0.10     0.7660      0.7594       19
+st-posonly 0.35 0.40 0.25     0.7780      0.7836       19
+   st-near 0.35 0.35 0.25     0.7701      0.7684       19
+
+second backbone (DeepLabV3-ResNet50, IDRiD test, per-image EX AP)
+         a          b  n  mean_a  mean_b  mean_diff   ci_lo   ci_hi
+dl st-near dl st-none 27  0.5703  0.5586     0.0117  0.0028  0.0210
+dl st-near dl teacher 27  0.5703  0.5910    -0.0208 -0.0302 -0.0121
+dl st-none dl teacher 27  0.5586  0.5910    -0.0324 -0.0401 -0.0261
+  sign of st-near - st-none: U-Net +0.0235, DeepLabV3 +0.0117 -> same sign
+
+pseudo-labels on the pools (fundus: EX channel; M&Ms: 3 structures), seeds pooled; shares of true pixels, and of background for false_ignore; prior = B1 nnPU class prior; b2 shares achieved (A1.3); b3 medians per seed (A1.4)
+    pool  arm  true_label  true_ignore  true_background  false_ignore_of_background  prior  b2_label_share  b2_bg_share                     b3_median
+   idrid   b2      0.3192       0.3386           0.3422                      0.0021 0.0064          0.5223       0.9976                              
+   idrid   b3      0.3469       0.3414           0.3117                      0.0027 0.0064             NaN          NaN                   [0] [0] [0]
+   idrid near      0.5412       0.2567           0.2021                      0.0201 0.0064             NaN          NaN                              
+   idrid none      0.5412       0.0000           0.4588                      0.0000 0.0064             NaN          NaN                              
+ eophtha   b2      0.2548       0.3153           0.4300                      0.0005 0.0012          0.4876       0.9995                              
+ eophtha   b3      0.2709       0.3354           0.3936                      0.0007 0.0012             NaN          NaN                   [0] [0] [0]
+ eophtha none      0.4530       0.0000           0.5470                      0.0000 0.0012             NaN          NaN                              
+  heimed   b2      0.4202       0.3554           0.2244                      0.0020 0.0021          0.4206       0.9987                              
+  heimed   b3      0.4152       0.3928           0.1920                      0.0027 0.0021             NaN          NaN                   [0] [0] [0]
+  heimed near      0.6679       0.2123           0.1198                      0.0060 0.0021             NaN          NaN                              
+  heimed none      0.6679       0.0000           0.3321                      0.0000 0.0021             NaN          NaN                              
+    mnms   b2      0.6291       0.2267           0.1442                      0.0033 0.0176          0.7338       0.9966                              
+    mnms   b3      0.5965       0.2929           0.1106                      0.0044 0.0176             NaN          NaN [0, 0, 0] [0, 0, 0] [0, 0, 0]
+    mnms none      0.7858       0.0000           0.2142                      0.0000 0.0176             NaN          NaN                              
+dl_idrid near      0.5317       0.2683           0.2001                      0.0164 0.0068             NaN          NaN                              
+dl_idrid none      0.5317       0.0000           0.4683                      0.0000 0.0068             NaN          NaN                              

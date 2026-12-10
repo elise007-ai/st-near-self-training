@@ -1,0 +1,19 @@
+{
+ "n_images": 27,
+ "pmin": 2.670584787001733e-27,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.29064062498902776,
+  "HE": 0.4845439630004712,
+  "EX": 0.7029910113925073,
+  "SE": 0.002178757279007523
+ },
+ "ckpt_sha256": "4e64d7d8037d43578fce4356799a035d4612fe2290502675d85096f3339034dd",
+ "run": "/opt/data/private/SynFoC/code_1/r2s0_out/runs/st-recall_oracle_seed0",
+ "ds": "idrid",
+ "split": "test",
+ "tag": "st-recall_oracle",
+ "dump": null,
+ "seconds": 19.7
+}

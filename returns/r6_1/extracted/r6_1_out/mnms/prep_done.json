@@ -1,0 +1,24 @@
+{
+ "r5_out": "/opt/data/private/SynFoC/code_1/r5_1_out",
+ "prep_index_sha256": "32214d49b0c1567e314932b6891c59b50c3506314260048aac76b8a4735354ba",
+ "counts": {
+  "source_train": 2197,
+  "source_val": 220,
+  "source_test": 589,
+  "pool": 1030,
+  "target_test": 274
+ },
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "link": {
+  "source_train": "symlink",
+  "source_val": "symlink",
+  "source_test": "symlink",
+  "pool": "symlink",
+  "target_test": "symlink"
+ },
+ "script_sha256": "0f33e0c8e57b616d4bfd5a25bb37174b0b4825b5cfcae22b0bd58a1a8b3be38b"
+}

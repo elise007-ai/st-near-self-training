@@ -1,0 +1,27 @@
+{
+ "mode": "student",
+ "seed": 2,
+ "torch_seed": 102,
+ "iters": 6000,
+ "ckpt": "/opt/data/private/SynFoC/code_1/r6_1_out/mnms/dumps/ckpt/st-b1_seed2.pt",
+ "ckpt_sha256": "09f5a0ba801304146fd3b31dce1dfc36e5b620d52f5d9518d2020261b2c3d47f",
+ "selected_it": 6000,
+ "best_val_score": -1.0,
+ "init_ckpt_sha256": "ca5b9f9907c54e0d449803781738fbe27afd09f19106fea4105a25a867ee5069",
+ "pseudo": "/opt/data/private/SynFoC/code_1/r6_1_out/mnms/dumps/pseudo/mnms_none_seed2",
+ "n_pseudo_per_batch": 4,
+ "n_ddr": 2197,
+ "n_idrid": 1030,
+ "limit": 0,
+ "script_sha256": "9c57a374be474f3140e5e50eae6f16d209e9e748252e27ca2dcf5dab8b8a7484",
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+ "config_sha256": "cc024c781464fa5007ea6b041f7b45233947f1f73689b2be05f52d6919d3a251",
+ "seconds": 428.5,
+ "arch": "unet",
+ "nnpu_priors": [
+  0.02136449824820855,
+  0.01691325814812171,
+  0.013494854700165456,
+  0.0
+ ]
+}

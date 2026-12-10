@@ -1,0 +1,27 @@
+{
+ "prereg": "PREREG/PREREG_R2S2.md sha256 ed32e67e3f54eb6f0a97833c5acebf63b15dbf65928772bf141c8462c175164e",
+ "step": "S2-1 (students)",
+ "seeds": [0, 1, 2],
+ "teacher_sha256": {
+  "0": "d6d01359ca713ece7d50e35ff39ef0da26c8fa76bc4c505eee7cebbdee7e87e3",
+  "1": "66c7e8063f7b0658036685d869a83757f2d7fb5f7eb2349fcb182707ded6fc72",
+  "2": "917ec3cc24a7228f7e181dcbca4a960b503779423be74f45fe8cdad0044d8616"
+ },
+ "pins": {
+  "r1_core.py": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+  "r1_torch_s2.py": "6c816c3da24110eacb58fd6658d48b38ca8d345973d6c33f6349064b230e33e4",
+  "r1_config.json": "3a1a5940f0cc3587bf996bfafa0659638dd12a29d77a72748ef83af54dd59b36",
+  "pack_s62h.py": "53797a8479494cb13d08a9a662461c4585e73be46bc442181dfe3ed75a1dc74f",
+  "r4_core.py": "c8fcdd558e50b165bae85e91945068b6c37e39dfb622655d2a16f6ad19bbc1b1",
+  "retina_inventory.py": "a06cf0913eacd3ad61ebea13ba59504f9db4f87d66100fba485ffa803f8f1796",
+  "eophtha_split.csv": "c718de671a096e27407f2b46b6ce34237a75dbc5f041883dfd10dac56b1e1bfd",
+  "eophtha_data_manifest.csv": "e6d150bf2e85ce4b81be9c0a6a1417836d3629e6bd6f59aeba7e9e1eed839723"
+ },
+ "arms": ["none", "posonly"],
+ "expected_images": {"eophtha_pool": 42, "eophtha_test": 40},
+ "expected_ex": {"eophtha_pool": 23, "eophtha_test": 24},
+ "expected_ddr": {"train": 383, "test": 225},
+ "expected_test_images": {"eophtha": 40, "ddr": 225},
+ "destab_margin": 0.05,
+ "n_check": 2
+}

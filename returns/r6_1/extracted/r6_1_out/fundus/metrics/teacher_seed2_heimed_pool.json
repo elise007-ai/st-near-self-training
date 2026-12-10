@@ -1,0 +1,14 @@
+{
+ "n_images": 84,
+ "pmin": 9.61714581436524e-27,
+ "pmax": 1.0,
+ "labelled": false,
+ "pooled_ap": {},
+ "ckpt_sha256": "917ec3cc24a7228f7e181dcbca4a960b503779423be74f45fe8cdad0044d8616",
+ "run": "/opt/data/private/SynFoC/code_1/r1_out/runs/teacher_seed2",
+ "ds": "heimed",
+ "split": "pool",
+ "tag": "teacher",
+ "dump": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/dumps/prob/teacher_seed2/heimed_pool",
+ "seconds": 43.1
+}

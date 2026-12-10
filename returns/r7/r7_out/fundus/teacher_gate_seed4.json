@@ -1,0 +1,9 @@
+{
+ "kind": "fundus",
+ "seed": 4,
+ "value": 0.5385675186636214,
+ "threshold": 0.4823,
+ "valid": true,
+ "source": "/opt/data/private/SynFoC/code_1/r7_out/fundus/metrics/teacher_seed4_ddr_valid.json",
+ "ckpt_sha256": "12c336b08843083a88374ecd4f98732da0f0ef752f2b4204b56c3894b5fbec1c"
+}

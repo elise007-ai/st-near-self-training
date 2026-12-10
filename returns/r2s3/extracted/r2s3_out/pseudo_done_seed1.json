@@ -1,0 +1,15 @@
+{
+ "seed": 1,
+ "limit": 0,
+ "n_pool": 1342,
+ "check_stems": [
+  "vendorB_train_000002",
+  "vendorB_train_000003"
+ ],
+ "arms": [
+  "none",
+  "posonly"
+ ],
+ "core_sha256": "c8fcdd558e50b165bae85e91945068b6c37e39dfb622655d2a16f6ad19bbc1b1",
+ "script_sha256": "b28df162cd5e10b05333249b4673a05b51fbdefe506b60168ea4c63ff74f54c6"
+}

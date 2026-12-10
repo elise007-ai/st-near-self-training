@@ -1,0 +1,61 @@
+﻿== 1. manifests
+PASS return MANIFEST 91/91
+PASS package MANIFEST equals the shipped one
+PASS config used equals the shipped r2s2_config.json
+
+== 2. integrity
+PASS prep: 129 files matched the pinned manifest; pool {'n_images': 42, 'n_with_ex': 23}, test {'n_images': 40, 'n_with_ex': 24}; DDR {'train': 'symlink', 'test': 'symlink'}
+PASS pseudo-labels: seeds [0, 1, 2], 42 pool images, no --limit
+PASS runs present: ['st-none_seed0', 'st-none_seed1', 'st-none_seed2', 'st-posonly_seed0', 'st-posonly_seed1', 'st-posonly_seed2']
+PASS all 6 students initialised from their pinned own-seed teacher, on their own arm's pseudo-labels []
+PASS no run used --limit
+PASS every student read the 42 e-ophtha pool images as its target half
+PASS 18 inference outputs (expected 18)
+PASS probabilities in [0, 1] in every inference
+PASS all 6 teacher inferences used the pinned checkpoints
+PASS every student inference used its run's checkpoint []
+PASS image counts: e-ophtha pool 42, test 40, DDR test 225
+
+== 3. recomputation of the check pseudo-labels
+PASS check pseudo-labels byte-identical: 12/12
+PASS 6/6 R1 teacher DDR-test files match the R1 MANIFEST
+
+== 4. confirmatory (EX, per-image AP, e-ophtha test images holding EX, seed mean per image)
+ test          a       b  n  n_nonzero  mean_a  mean_b  mean_diff  median_diff  ci_lo  ci_hi      p  p_holm  supported
+H-S2a st-posonly teacher 24         24  0.5642  0.5295     0.0348       0.0311 0.0206 0.0506 0.0000  0.0000       True
+H-S2b st-posonly st-none 24         24  0.5642  0.5091     0.0552       0.0535 0.0380 0.0729 0.0000  0.0000       True
+H-S2a st-posonly > teacher: SUPPORTED
+H-S2b st-posonly > st-none: SUPPORTED
+
+Pre-stated reading (�5): the R4 exudate result REPLICATES on an independent domain.
+
+Destabilisation rule (EX, seed-mean per-image AP, teacher minus arm > 0.05):
+  eophtha st-none: 0.5091 vs teacher 0.5295 (diff -0.0204) -> ok
+  eophtha st-posonly: 0.5642 vs teacher 0.5295 (diff +0.0348) -> ok
+  ddr     st-none: 0.6083 vs teacher 0.6174 (diff -0.0091) -> ok
+  ddr     st-posonly: 0.6195 vs teacher 0.6174 (diff +0.0022) -> ok
+
+== 5. descriptive
+pooled EX AP over all 40 e-ophtha test images (healthy included, false positives count), seed mean
+                 arm  pooled_ap_all40   ci_lo   ci_hi
+             teacher           0.4492     NaN     NaN
+             st-none           0.4114     NaN     NaN
+          st-posonly           0.4958     NaN     NaN
+st-posonly - teacher           0.0466  0.0203  0.0664
+st-posonly - st-none           0.0845  0.0573  0.1047
+   st-none - teacher          -0.0379 -0.0482 -0.0233
+
+EX on e-ophtha test, per-image means (AP over EX images; F1 and Dice over all 40, healthy images count)
+metric         ap   dice     f1  f1_gran
+arm                                     
+st-none    0.5091 0.5335 0.5778   0.5961
+st-posonly 0.5642 0.4806 0.5127   0.5238
+teacher    0.5295 0.5530 0.5923   0.6101
+
+pseudo-label quality on the e-ophtha pool, EX, seeds pooled (miss = true pixels with teacher p < 0.1; IDRiD: 0.42)
+         miss_share  true_label_share  true_ignore_share  true_background_share  false_label  false_ignore
+arm                                                                                                       
+none         0.5113            0.4530             0.0000                 0.5470        35593             0
+posonly      0.5113            0.4530             0.5470                 0.0000        35593     131808938
+
+RESULT: PASS

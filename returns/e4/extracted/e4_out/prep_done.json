@@ -1,0 +1,29 @@
+{
+ "limit": 0,
+ "size": 256,
+ "n_manifest": 4000,
+ "roles": {
+  "source_train": 989,
+  "source_val": 109,
+  "source_test": 274,
+  "pool": 504,
+  "target_test": 124
+ },
+ "prepared": {
+  "source_train": 989,
+  "source_val": 109,
+  "source_test": 274,
+  "pool": 504,
+  "target_test": 124
+ },
+ "split_seed": "12345",
+ "split_key": "sha256(\"12345:\" + file name with extension), smallest 10 % (floor) of nevus train = source_val",
+ "source_domain": "nevus",
+ "domains": [
+  "melanoma",
+  "seborrheic_keratosis",
+  "nevus"
+ ],
+ "data_manifest_sha256": "9de8b83a7a088651fd63e6b8eff463abdb6b29592333c81a27a6f9d8343811a2",
+ "script_sha256": "161adb4c22eeae9f5d4fc6fc45e4577254f501807daed79834834a5f956143c5"
+}

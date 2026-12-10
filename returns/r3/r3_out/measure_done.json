@@ -1,0 +1,21 @@
+{
+ "result": "done",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "ens_seeds": [
+  0,
+  1,
+  2
+ ],
+ "limit": 0,
+ "n_rows": 9744,
+ "check_stems": [
+  "idrid_01",
+  "idrid_02"
+ ],
+ "core_sha256": "baca933210a1b11fac46e003eb3f4a51f6a8bde928a0adbef4cf4136b80a8372",
+ "script_sha256": "58cc90080fa7410e41715dcb3f2e7d3ee7db7375a156176a07401f0087b26b85"
+}

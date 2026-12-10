@@ -1,0 +1,19 @@
+{
+ "n_images": 274,
+ "pmin": 1.983992963906233e-16,
+ "pmax": 0.999997615814209,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.9803982036327104,
+  "HE": NaN,
+  "EX": NaN,
+  "SE": NaN
+ },
+ "ckpt_sha256": "ef6c1ce359b1799ad8ee5ad7e027f73a9d381982b30bca93c2de9e81a2efdcbf",
+ "run": "/opt/data/private/SynFoC/source/e4_out/runs/st-near_seed1",
+ "ds": "isic",
+ "split": "source_test",
+ "tag": "st-near",
+ "dump": "/opt/data/private/SynFoC/source/e4_out/dumps/prob/st-near_seed1/source_test",
+ "seconds": 12.1
+}

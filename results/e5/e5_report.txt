@@ -1,0 +1,51 @@
+E5 config prereg: PREREG/PREREG_E5.md sha256 a5010f7ac4095ff27d242dcc8f60f8a80f6bb0c1eb76432d3874bb0355d1d41f
+E5 config amendment: PREREG/PREREG_E5_A1.md sha256 dc1af6da354778879ae3d19bf5c2278bf149b9814db0cae5b4931a3336a90dc1
+gate 1: 40 of 40 checkpoints match their R7-V pins; trainer and core pins agree
+gate 2 (A1): 40 of 40 runs hold only float32 parameters and floating buffers, amp off, not test mode
+gate 3: every exact AP of both returns agrees with its ap_server to 1e-12
+gate 4: 40 of 40 runs have more distinct values >= 0.999 under fp32 than fp16 (need 36); largest per-image fp32 count 5487 (need > 892): PASS
+
+H-E5.1 fp32 (Holm over 5)
+  vs teacher  +0.0298 [+0.0140, +0.0496]  p 0.0002125  p_Holm 0.0007628  holds
+  vs st-none  +0.0129 [+0.0071, +0.0195]  p 0.0001907  p_Holm 0.0007628  holds
+  vs st-b1    +0.0556 [+0.0278, +0.0868]  p 0.0005861  p_Holm 0.001172  holds
+  vs st-b2    +0.0150 [+0.0069, +0.0227]  p 9.684e-05  p_Holm 0.0004842  holds
+  vs st-b3    +0.0091 [+0.0015, +0.0173]  p 0.00203  p_Holm 0.00203  holds
+  5 of 5 hold -> SUPPORTED
+
+H-E5.2 fp32 (Holm over 3)
+  vs st-rand  +0.0125 [+0.0063, +0.0197]  p 0.001022  p_Holm 0.002043  holds
+  vs st-mt    +0.0299 [+0.0047, +0.0626]  p 0.04728  p_Holm 0.04728  holds
+  2 of 2 hold -> SUPPORTED
+
+H-E5.1 fp16 (Holm over 5)
+  vs teacher  +0.0297 [+0.0140, +0.0495]  p 0.0001907  p_Holm 0.0007628  holds
+  vs st-none  +0.0129 [+0.0072, +0.0195]  p 0.0001907  p_Holm 0.0007628  holds
+  vs st-b1    +0.0555 [+0.0278, +0.0868]  p 0.0006446  p_Holm 0.001289  holds
+  vs st-b2    +0.0150 [+0.0069, +0.0228]  p 9.684e-05  p_Holm 0.0004842  holds
+  vs st-b3    +0.0093 [+0.0017, +0.0175]  p 0.002203  p_Holm 0.002203  holds
+  5 of 5 hold (fp16 reproduction of the locked result)
+
+H-E5.2 fp16 (Holm over 3)
+  vs st-rand  +0.0125 [+0.0063, +0.0196]  p 0.001022  p_Holm 0.002043  holds
+  vs st-mt    +0.0299 [+0.0047, +0.0627]  p 0.04964  p_Holm 0.04964  holds
+  2 of 2 hold (fp16 reproduction of the locked result)
+
+Descriptive (no correction)
+  st-near  fp32 - fp16 per-image AP: mean +0.00013, max |d| 0.00101; mean distinct >= 0.999 per image fp16 341.1, fp32 1234.1
+  teacher  fp32 - fp16 per-image AP: mean +0.00008, max |d| 0.00233; mean distinct >= 0.999 per image fp16 261.5, fp32 841.2
+  st-none  fp32 - fp16 per-image AP: mean +0.00014, max |d| 0.00093; mean distinct >= 0.999 per image fp16 326.6, fp32 1077.6
+  st-b1    fp32 - fp16 per-image AP: mean +0.00009, max |d| 0.00146; mean distinct >= 0.999 per image fp16 51.3, fp32 164.5
+  st-b2    fp32 - fp16 per-image AP: mean +0.00020, max |d| 0.00080; mean distinct >= 0.999 per image fp16 316.2, fp32 944.7
+  st-b3    fp32 - fp16 per-image AP: mean +0.00035, max |d| 0.00145; mean distinct >= 0.999 per image fp16 312.4, fp32 989.0
+  st-rand  fp32 - fp16 per-image AP: mean +0.00012, max |d| 0.00105; mean distinct >= 0.999 per image fp16 329.2, fp32 1078.3
+  st-mt    fp32 - fp16 per-image AP: mean +0.00012, max |d| 0.00122; mean distinct >= 0.999 per image fp16 215.0, fp32 767.0
+
+Inside each seed (fp32, locked rule per seed, uncorrected):
+  vs teacher  5 of 5 seeds
+  vs st-none  4 of 5 seeds
+  vs st-b1    4 of 5 seeds
+  vs st-b2    4 of 5 seeds
+  vs st-b3    1 of 5 seeds
+  vs st-rand  3 of 5 seeds
+  vs st-mt    1 of 5 seeds

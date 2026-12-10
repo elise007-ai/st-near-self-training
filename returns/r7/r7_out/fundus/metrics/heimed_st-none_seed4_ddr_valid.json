@@ -1,0 +1,19 @@
+{
+ "n_images": 149,
+ "pmin": 0.0,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.24891837215679463,
+  "HE": 0.49294283546787654,
+  "EX": 0.5159959016444687,
+  "SE": 0.0013667113028916736
+ },
+ "ckpt_sha256": "1f71af9d600aa6959771fd2d7afb2e553563ddbda9b8b79362772dea50d509de",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/heimed_st-none_seed4",
+ "ds": "ddr",
+ "split": "valid",
+ "tag": "st-none",
+ "dump": null,
+ "seconds": 92.6
+}

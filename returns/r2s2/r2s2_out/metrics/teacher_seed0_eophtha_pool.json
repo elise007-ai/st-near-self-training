@@ -1,0 +1,14 @@
+{
+ "n_images": 42,
+ "pmin": 2.0736014415381835e-21,
+ "pmax": 1.0,
+ "labelled": false,
+ "pooled_ap": {},
+ "ckpt_sha256": "d6d01359ca713ece7d50e35ff39ef0da26c8fa76bc4c505eee7cebbdee7e87e3",
+ "run": "/opt/data/private/SynFoC/code_1/r1_out/runs/teacher_seed0",
+ "ds": "eophtha",
+ "split": "pool",
+ "tag": "teacher",
+ "dump": "/opt/data/private/SynFoC/code_1/r2s2_out/dumps/prob/teacher_seed0/eophtha_pool",
+ "seconds": 6.5
+}

@@ -1,0 +1,28 @@
+﻿SENSITIVITY (five seeds, HEI-MED test, 28 images holding EX; no Holm, nothing decided)
+ test       b                             resolution  n   near  other    diff   ci_lo  ci_hi  p_one_sided
+H-R7a st-rand exact (locked endpoint, server tables) 28 0.4777 0.4652  0.0125  0.0063 0.0196       0.0010
+H-R7a st-rand    1001-bin histogram (returned files) 28 0.3738 0.3700  0.0038 -0.0040 0.0116       0.1636
+H-R7b   st-mt exact (locked endpoint, server tables) 28 0.4777 0.4478  0.0299  0.0047 0.0627       0.0496
+H-R7b   st-mt    1001-bin histogram (returned files) 28 0.3738 0.3741 -0.0003 -0.0218 0.0288       0.9686
+H-R6a teacher exact (locked endpoint, server tables) 28 0.4777 0.4480  0.0297  0.0140 0.0495       0.0002
+H-R6a teacher    1001-bin histogram (returned files) 28 0.3738 0.3825 -0.0087 -0.0252 0.0106       0.9593
+H-R6b st-none exact (locked endpoint, server tables) 28 0.4777 0.4648  0.0129  0.0072 0.0195       0.0002
+H-R6b st-none    1001-bin histogram (returned files) 28 0.3738 0.3716  0.0022 -0.0053 0.0097       0.2538
+H-R6c   st-b1 exact (locked endpoint, server tables) 28 0.4777 0.4222  0.0555  0.0278 0.0868       0.0006
+H-R6c   st-b1    1001-bin histogram (returned files) 28 0.3738 0.3607  0.0131 -0.0121 0.0414       0.4509
+H-R6d   st-b2 exact (locked endpoint, server tables) 28 0.4777 0.4626  0.0150  0.0069 0.0228       0.0001
+H-R6d   st-b2    1001-bin histogram (returned files) 28 0.3738 0.3532  0.0206  0.0082 0.0328       0.0026
+H-R6e   st-b3 exact (locked endpoint, server tables) 28 0.4777 0.4684  0.0093  0.0017 0.0175       0.0022
+H-R6e   st-b3    1001-bin histogram (returned files) 28 0.3738 0.3606  0.0132  0.0029 0.0237       0.0116
+
+share of EX pixels below p 0.001 and 0.01 (mean over images holding EX and seeds)
+         pos_lt_0001  pos_lt_001  neg_lt_0001
+arm                                          
+st-b1         0.4437      0.5016       0.9971
+st-b2         0.5110      0.5497       0.9984
+st-b3         0.4863      0.5258       0.9981
+st-mt         0.4443      0.4947       0.9971
+st-near       0.4072      0.4433       0.9967
+st-none       0.4563      0.4936       0.9978
+st-rand       0.4585      0.4948       0.9978
+teacher       0.4324      0.4865       0.9968

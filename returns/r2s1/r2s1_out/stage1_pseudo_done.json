@@ -1,0 +1,29 @@
+{
+ "result": "PASS",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "limit": 0,
+ "g0": {
+  "0": {
+   "n_images": 54,
+   "n_mismatch": 0,
+   "first": []
+  },
+  "1": {
+   "n_images": 54,
+   "n_mismatch": 0,
+   "first": []
+  },
+  "2": {
+   "n_images": 54,
+   "n_mismatch": 0,
+   "first": []
+  }
+ },
+ "n_pool": 54,
+ "n_ddr_valid": 149,
+ "script_sha256": "fff46b537eff1f3dc84aeab8c14e93783ea2178af22cb560f56703d7ca0d672e"
+}

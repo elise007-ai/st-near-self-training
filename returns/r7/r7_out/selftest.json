@@ -1,0 +1,94 @@
+{
+ "consistency": {
+  "numpy": 0.2655359187022764,
+  "torch": 0.2655359208583832,
+  "ok": true
+ },
+ "ema": {
+  "rows": [
+   {
+    "step": 0,
+    "alpha": 0.0,
+    "max_abs_err": 0.0,
+    "ok": true
+   },
+   {
+    "step": 1,
+    "alpha": 0.5,
+    "max_abs_err": 5.960464477539063e-08,
+    "ok": true
+   },
+   {
+    "step": 2,
+    "alpha": 0.6666666666666667,
+    "max_abs_err": 3.973642981325298e-08,
+    "ok": true
+   },
+   {
+    "step": 50,
+    "alpha": 0.9803921568627451,
+    "max_abs_err": 6.62273830220883e-08,
+    "ok": true
+   },
+   {
+    "step": 500,
+    "alpha": 0.99,
+    "max_abs_err": 1.0104740355565411e-07,
+    "ok": true
+   }
+  ],
+  "ok": true
+ },
+ "weight": {
+  "rows": [
+   {
+    "it": 0,
+    "weight": 0.0006737946999085467,
+    "expected": 0.0006737946999085467,
+    "ok": true
+   },
+   {
+    "it": 149,
+    "weight": 0.0006737946999085467,
+    "expected": 0.0006737946999085467,
+    "ok": true
+   },
+   {
+    "it": 150,
+    "weight": 0.0008624700856245928,
+    "expected": 0.0008624700856245928,
+    "ok": true
+   },
+   {
+    "it": 3000,
+    "weight": 0.028650479686019012,
+    "expected": 0.028650479686019012,
+    "ok": true
+   },
+   {
+    "it": 5999,
+    "weight": 0.09968798777302082,
+    "expected": 0.09968798777302082,
+    "ok": true
+   },
+   {
+    "it": 6000,
+    "weight": 0.1,
+    "expected": 0.1,
+    "ok": true
+   },
+   {
+    "it": 9000,
+    "weight": 0.1,
+    "expected": 0.1,
+    "ok": true
+   }
+  ],
+  "ok": true
+ },
+ "noise": {
+  "max_abs": 0.20000000298023224,
+  "ok": true
+ },
+ "all_ok": true
+}

@@ -1,0 +1,19 @@
+{
+ "n_images": 220,
+ "pmin": 1.2190074455230697e-21,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.9856656325304358,
+  "HE": 0.9514062514562988,
+  "EX": 0.9469260569339004,
+  "SE": NaN
+ },
+ "ckpt_sha256": "84d331221a09b097fc073ae73ad5b237b023f39e25e945bf3c487ecabd164b85",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/mnms/runs/st-gt_seed4",
+ "ds": "mnms",
+ "split": "source_val",
+ "tag": "st-gt",
+ "dump": null,
+ "seconds": 10.9
+}

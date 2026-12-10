@@ -1,0 +1,19 @@
+{
+ "n_images": 27,
+ "pmin": 2.220668071453639e-33,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.26359012051640274,
+  "HE": 0.44241538570784367,
+  "EX": 0.6761607317360627,
+  "SE": 0.002178757279007523
+ },
+ "ckpt_sha256": "64a8aef9f33915bba712ddbdf7312e9bfa761679c9907c73567d621b0ab2aa49",
+ "run": "/opt/data/private/SynFoC/code_1/r2s1_out/runs/st-band_seed2",
+ "ds": "idrid",
+ "split": "test",
+ "tag": "st-band",
+ "dump": null,
+ "seconds": 18.6
+}

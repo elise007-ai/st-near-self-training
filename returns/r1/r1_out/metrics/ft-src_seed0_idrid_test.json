@@ -1,0 +1,19 @@
+{
+ "n_images": 27,
+ "pmin": 3.8798332909040614e-24,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.2870981480038022,
+  "HE": 0.4924075861063247,
+  "EX": 0.7141640056337939,
+  "SE": 0.002178757279007523
+ },
+ "ckpt_sha256": "f7538276be2fd5cea0b4ec2772e06148bba1ae4ec44354701b0e585a0dba1ad8",
+ "run": "/opt/data/private/SynFoC/code_1/r1_out/runs/ft-src_seed0",
+ "ds": "idrid",
+ "split": "test",
+ "tag": "ft-src",
+ "dump": null,
+ "seconds": 21.7
+}

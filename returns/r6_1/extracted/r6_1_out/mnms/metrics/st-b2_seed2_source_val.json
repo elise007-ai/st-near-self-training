@@ -1,0 +1,19 @@
+{
+ "n_images": 220,
+ "pmin": 6.935247691767095e-19,
+ "pmax": 0.9999998807907104,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.9836900618372649,
+  "HE": 0.9329899959557064,
+  "EX": 0.9469669688598061,
+  "SE": NaN
+ },
+ "ckpt_sha256": "3771d22daac907324e5f3ec26cd08a4295d7160ca9ddef9b235ed09c6bc10ae5",
+ "run": "/opt/data/private/SynFoC/code_1/r6_1_out/mnms/runs/st-b2_seed2",
+ "ds": "mnms",
+ "split": "source_val",
+ "tag": "st-b2",
+ "dump": null,
+ "seconds": 9.8
+}

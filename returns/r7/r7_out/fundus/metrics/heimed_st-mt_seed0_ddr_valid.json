@@ -1,0 +1,19 @@
+{
+ "n_images": 149,
+ "pmin": 7.972893909552326e-27,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.26091755009572015,
+  "HE": 0.5571316801512533,
+  "EX": 0.5583980706005423,
+  "SE": 0.0013667113028916736
+ },
+ "ckpt_sha256": "400bb9169032f239dc2a53cb4b6393369a523e136bef0c5d75940c19a66eda23",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/heimed_st-mt_seed0",
+ "ds": "ddr",
+ "split": "valid",
+ "tag": "st-mt",
+ "dump": null,
+ "seconds": 85.6
+}

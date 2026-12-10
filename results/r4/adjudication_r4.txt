@@ -1,0 +1,175 @@
+== 1. manifests
+PASS return MANIFEST 89/89
+PASS package MANIFEST equals the shipped one
+PASS config used equals the shipped r4_config.json
+
+== 2. integrity
+PASS G0: R1 none pseudo-labels reproduced for seeds [0, 1, 2]; 54 pool and 149 DDR-valid images; no --limit
+PASS runs present: ['st-cand_seed0', 'st-cand_seed1', 'st-cand_seed2', 'st-posonly_seed0', 'st-posonly_seed1', 'st-posonly_seed2'] (gate cand_runs=True)
+PASS all 6 students initialised from their pinned own-seed R1 teacher []
+PASS no run used --limit
+PASS 12 inference outputs (expected 12)
+PASS probabilities in [0, 1] in every inference
+PASS every inference used its run's checkpoint []
+PASS image counts 27 (IDRiD test) and 225 (DDR test)
+
+== 3. recomputation
+PASS thresholds refitted from the histograms: bright 4, dark 5 (budget 0.15, 120124613 non-lesion fundus pixels)
+PASS check images: 6 masks and 12 pseudo-labels byte-identical, 48 count rows equal
+PASS gate recomputed from counts_r4.csv: cand_runs True
+
+== 4. gate G-R4 and the coverage / cost of both arms
+    arm          ds lesion  n_seeds  coverage   cost  miss_share
+   cand   ddr_valid     EX        3    0.7639 0.1454      0.3536
+   cand   ddr_valid     HE        3    0.3635 0.1246      0.4058
+   cand   ddr_valid     MA        3    0.5965 0.1249      0.5760
+   cand   ddr_valid     SE        3    0.9147 0.1457      1.0000
+   cand idrid_train     EX        3    0.6309 0.1596      0.4227
+   cand idrid_train     HE        3    0.2725 0.1360      0.5294
+   cand idrid_train     MA        3    0.6363 0.1370      0.6794
+   cand idrid_train     SE        3    0.8019 0.1607      1.0000
+posonly   ddr_valid     EX        3    1.0000 0.9997      0.3536
+posonly   ddr_valid     HE        3    1.0000 0.9992      0.4058
+posonly   ddr_valid     MA        3    1.0000 0.9998      0.5760
+posonly   ddr_valid     SE        3    1.0000 1.0000      1.0000
+posonly idrid_train     EX        3    1.0000 0.9989      0.4227
+posonly idrid_train     HE        3    1.0000 0.9977      0.5294
+posonly idrid_train     MA        3    1.0000 0.9998      0.6794
+posonly idrid_train     SE        3    1.0000 1.0000      1.0000
+
+G-R4 (cand, EX, pool): coverage 0.6309 (>= 0.4), cost 0.1596 (<= 0.2) -> st-cand ran
+
+== 5. convention check (descriptive)
+         ds lesion           group        n  median_area  q25_area  share_le16  share_le64  mean_contrast
+idrid_train     EX    all labelled 7415.000       23.000    11.000       0.385       0.772          7.356
+idrid_train     EX    fully missed 4075.000       13.000       NaN       0.617       0.959          2.940
+idrid_train     EX partly detected 3340.000       56.667       NaN       0.101       0.543         12.740
+idrid_train     HE    all labelled 1366.000      158.500    76.000       0.015       0.197          2.255
+idrid_train     HE    fully missed  559.333       80.500       NaN       0.036       0.388         -0.005
+idrid_train     HE partly detected  806.667      255.333       NaN       0.000       0.065          3.827
+idrid_train     MA    all labelled 2413.000       25.000    16.000       0.265       0.919          5.469
+idrid_train     MA    fully missed 1466.333       20.333       NaN       0.368       0.935          4.006
+idrid_train     MA partly detected  946.667       32.000       NaN       0.105       0.894          7.745
+  ddr_valid     EX    all labelled 1957.000       21.000     7.000       0.443       0.751          8.900
+  ddr_valid     EX    fully missed  911.000        8.000       NaN       0.726       0.909          4.912
+  ddr_valid     EX partly detected 1046.000       45.333       NaN       0.197       0.613         12.399
+  ddr_valid     HE    all labelled 1396.000       81.500    37.000       0.126       0.420          2.946
+  ddr_valid     HE    fully missed  644.000       42.333       NaN       0.240       0.663         -3.118
+  ddr_valid     HE partly detected  752.000      136.667       NaN       0.028       0.213          8.145
+  ddr_valid     MA    all labelled 2599.000       15.000     7.000       0.542       0.964          5.035
+  ddr_valid     MA    fully missed 1306.333       10.333       NaN       0.672       0.970          1.768
+  ddr_valid     MA partly detected 1292.667       19.333       NaN       0.411       0.957          8.327
+
+Pre-stated reading: pool fully-missed EX median area 13.0 px vs DDR-valid labelled EX 25th percentile 7.0 px -> convention interpretation not supported
+
+== 6. comparators and confirmatory tests (EX, per-image AP, IDRiD test, seed mean per image)
+PASS 24/24 R1 comparator files match the R1 MANIFEST []
+PASS 12/12 stage 1 comparator files match the stage 1 MANIFEST []
+PASS 24/24 stage 0 comparator files match the stage 0 MANIFEST []
+ test        arm       b  n  n_nonzero  mean_a  mean_b  mean_diff  median_diff  ci_lo  ci_hi      p  p_holm  supported
+H-R4a st-posonly st-none 27         27  0.7107  0.6727     0.0380       0.0264 0.0216 0.0562 0.0000  0.0001       True
+H-R4b st-posonly st-band 27         27  0.7107  0.6757     0.0350       0.0231 0.0190 0.0529 0.0000  0.0001       True
+H-R4c st-posonly teacher 27         27  0.7107  0.6875     0.0232       0.0081 0.0070 0.0427 0.0131  0.0262       True
+H-R4a    st-cand st-none 27         27  0.7091  0.6727     0.0364       0.0300 0.0245 0.0490 0.0000  0.0000       True
+H-R4b    st-cand st-band 27         27  0.7091  0.6757     0.0334       0.0268 0.0224 0.0453 0.0000  0.0000       True
+H-R4c    st-cand teacher 27         27  0.7091  0.6875     0.0217       0.0030 0.0081 0.0374 0.0170  0.0262       True
+H-R4a st-posonly > st-none: SUPPORTED
+H-R4b st-posonly > st-band: SUPPORTED
+H-R4c st-posonly > teacher: SUPPORTED
+H-R4a st-cand > st-none: SUPPORTED
+H-R4b st-cand > st-band: SUPPORTED
+H-R4c st-cand > teacher: SUPPORTED
+
+Destabilisation rule (DDR test, EX, seed-mean per-image AP, teacher minus arm > 0.05):
+  st-posonly: 0.6149 vs teacher 0.6174 (diff -0.0024) -> ok
+  st-cand: 0.6030 vs teacher 0.6174 (diff -0.0143) -> ok
+
+Carry-forward (§5): st-posonly (H-R4c holds, not destabilised)
+
+== 7. descriptive
+mean per-image AP per arm (teacher, st-none from R1; st-band from stage 1; oracles from stage 0)
+arm           teacher  st-none  st-band  st-posonly  st-cand  st-recall_oracle  st-truelabel
+ds    lesion                                                                                
+ddr   EX       0.6174   0.5961   0.5961      0.6149   0.6030            0.5996        0.5858
+      HE       0.4615   0.4453   0.4465      0.4567   0.4531            0.4485        0.4597
+      MA       0.3574   0.3201   0.3192      0.3295   0.3204            0.3213        0.3298
+idrid EX       0.6875   0.6727   0.6757      0.7107   0.7091            0.7001        0.7708
+      HE       0.4601   0.4525   0.4526      0.4607   0.4473            0.4661        0.5573
+      MA       0.3453   0.3177   0.3203      0.3824   0.3628            0.3383        0.4492
+
+paired differences, descriptive, unadjusted
+   ds          a                b lesion   n  mean_diff   ci_lo   ci_hi  p_greater_unadjusted
+idrid st-posonly          teacher     MA  27     0.0370  0.0231  0.0511                0.0000
+idrid st-posonly          teacher     HE  27     0.0006 -0.0182  0.0196                0.5517
+idrid st-posonly          teacher     EX  27     0.0232  0.0070  0.0427                0.0131
+idrid st-posonly          st-none     MA  27     0.0646  0.0504  0.0800                0.0000
+idrid st-posonly          st-none     HE  27     0.0082 -0.0070  0.0251                0.2574
+idrid st-posonly          st-none     EX  27     0.0380  0.0216  0.0562                0.0000
+idrid st-posonly          st-band     MA  27     0.0620  0.0484  0.0765                0.0000
+idrid st-posonly          st-band     HE  27     0.0081 -0.0073  0.0248                0.2730
+idrid st-posonly          st-band     EX  27     0.0350  0.0190  0.0529                0.0000
+idrid st-posonly st-recall_oracle     MA  27     0.0441  0.0316  0.0571                0.0000
+idrid st-posonly st-recall_oracle     HE  27    -0.0055 -0.0202  0.0103                0.8132
+idrid st-posonly st-recall_oracle     EX  27     0.0106 -0.0027  0.0251                0.2972
+idrid    st-cand          teacher     MA  27     0.0175  0.0097  0.0250                0.0001
+idrid    st-cand          teacher     HE  27    -0.0128 -0.0282  0.0031                0.9634
+idrid    st-cand          teacher     EX  27     0.0217  0.0081  0.0374                0.0170
+idrid    st-cand          st-none     MA  27     0.0451  0.0363  0.0541                0.0000
+idrid    st-cand          st-none     HE  27    -0.0051 -0.0159  0.0059                0.8989
+idrid    st-cand          st-none     EX  27     0.0364  0.0245  0.0490                0.0000
+idrid    st-cand          st-band     MA  27     0.0425  0.0343  0.0510                0.0000
+idrid    st-cand          st-band     HE  27    -0.0053 -0.0154  0.0048                0.8901
+idrid    st-cand          st-band     EX  27     0.0334  0.0224  0.0453                0.0000
+idrid    st-cand st-recall_oracle     MA  27     0.0245  0.0167  0.0327                0.0000
+idrid    st-cand st-recall_oracle     HE  27    -0.0188 -0.0285 -0.0089                0.9995
+idrid    st-cand st-recall_oracle     EX  27     0.0091  0.0011  0.0180                0.0674
+  ddr st-posonly          teacher     MA 124    -0.0279 -0.0402 -0.0154                1.0000
+  ddr st-posonly          teacher     HE 194    -0.0048 -0.0112  0.0015                0.8966
+  ddr st-posonly          teacher     EX 171    -0.0024 -0.0102  0.0050                0.8922
+  ddr st-posonly          st-none     MA 124     0.0094 -0.0009  0.0197                0.0162
+  ddr st-posonly          st-none     HE 194     0.0114  0.0043  0.0186                0.0000
+  ddr st-posonly          st-none     EX 171     0.0188  0.0116  0.0258                0.0000
+  ddr st-posonly          st-band     MA 124     0.0103  0.0005  0.0202                0.0093
+  ddr st-posonly          st-band     HE 194     0.0102  0.0033  0.0174                0.0000
+  ddr st-posonly          st-band     EX 171     0.0189  0.0121  0.0255                0.0000
+  ddr st-posonly st-recall_oracle     MA 124     0.0082 -0.0005  0.0167                0.0090
+  ddr st-posonly st-recall_oracle     HE 194     0.0082  0.0014  0.0151                0.0001
+  ddr st-posonly st-recall_oracle     EX 171     0.0153  0.0088  0.0213                0.0000
+  ddr    st-cand          teacher     MA 124    -0.0371 -0.0489 -0.0254                1.0000
+  ddr    st-cand          teacher     HE 194    -0.0084 -0.0140 -0.0023                0.9993
+  ddr    st-cand          teacher     EX 171    -0.0143 -0.0211 -0.0073                1.0000
+  ddr    st-cand          st-none     MA 124     0.0003 -0.0080  0.0080                0.4871
+  ddr    st-cand          st-none     HE 194     0.0078  0.0032  0.0128                0.0001
+  ddr    st-cand          st-none     EX 171     0.0069  0.0015  0.0123                0.0018
+  ddr    st-cand          st-band     MA 124     0.0011 -0.0067  0.0085                0.3533
+  ddr    st-cand          st-band     HE 194     0.0066  0.0021  0.0111                0.0001
+  ddr    st-cand          st-band     EX 171     0.0070  0.0021  0.0118                0.0006
+  ddr    st-cand st-recall_oracle     MA 124    -0.0009 -0.0076  0.0053                0.5209
+  ddr    st-cand st-recall_oracle     HE 194     0.0046  0.0002  0.0093                0.0023
+  ddr    st-cand st-recall_oracle     EX 171     0.0034 -0.0010  0.0075                0.0106
+
+gap closed on IDRiD test: (arm - st-none) / (oracle - st-none), case bootstrap
+       arm           oracle lesion  gap_closed   ci_lo  ci_hi  oracle_minus_none
+st-posonly st-recall_oracle     EX      1.3883  0.8962 1.8524             0.0273
+st-posonly st-recall_oracle     HE      0.6011 -0.5669 1.7305             0.0137
+st-posonly st-recall_oracle     MA      3.1395  2.6009 3.7106             0.0206
+st-posonly     st-truelabel     EX      0.3872  0.2525 0.5245             0.0980
+st-posonly     st-truelabel     HE      0.0784 -0.0704 0.2397             0.1048
+st-posonly     st-truelabel     MA      0.4915  0.3915 0.5998             0.1315
+   st-cand st-recall_oracle     EX      1.3316  1.0461 1.6069             0.0273
+   st-cand st-recall_oracle     HE     -0.3751 -1.3587 0.3968             0.0137
+   st-cand st-recall_oracle     MA      2.1893  1.7982 2.6645             0.0206
+   st-cand     st-truelabel     EX      0.3713  0.2818 0.4852             0.0980
+   st-cand     st-truelabel     HE     -0.0489 -0.1621 0.0535             0.1048
+   st-cand     st-truelabel     MA      0.3428  0.2842 0.4061             0.1315
+
+pseudo-label quality on the IDRiD pool, seeds pooled
+lesion     arm  true_label_share  true_ignore_share  true_background_share  fundus_background_ignored_share  false_label  false_ignore
+    EX    cand            0.5412             0.3029                 0.1560                           0.1596       169362      21858217
+    EX posonly            0.5412             0.4588                 0.0000                           0.9989       169362     168003678
+    HE    cand            0.4394             0.1755                 0.3851                           0.1360       362847      18471992
+    HE posonly            0.4394             0.5606                 0.0000                           0.9977       362847     167420970
+    MA    cand            0.2888             0.4641                 0.2470                           0.1370        46273      19437373
+    MA posonly            0.2888             0.7112                 0.0000                           0.9998        46273     169597238
+    SE    cand            0.0000             0.8019                 0.1981                           0.1607            0      23112390
+    SE posonly            0.0000             1.0000                 0.0000                           1.0000            0     169466448

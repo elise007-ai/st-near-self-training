@@ -1,0 +1,19 @@
+{
+ "n_images": 40,
+ "pmin": 7.427117493241133e-31,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": NaN,
+  "HE": NaN,
+  "EX": 0.44069732659134053,
+  "SE": NaN
+ },
+ "ckpt_sha256": "d12d9d023a52eb53dc95ed094ae0a46e4be680c52eb113b947f6fc859c29e192",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/eophtha_st-near32_seed2",
+ "ds": "eophtha",
+ "split": "test",
+ "tag": "st-near32",
+ "dump": null,
+ "seconds": 17.1
+}

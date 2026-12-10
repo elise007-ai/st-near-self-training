@@ -1,0 +1,19 @@
+{
+ "n_images": 220,
+ "pmin": 2.27740553704643e-21,
+ "pmax": 0.9999998807907104,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.9824004448129899,
+  "HE": 0.9373022384640041,
+  "EX": 0.9501073825332635,
+  "SE": NaN
+ },
+ "ckpt_sha256": "efaa4f9ce27e355996d150750891c430c7b3c4a5cb15651a321ab78802a43d69",
+ "run": "/opt/data/private/SynFoC/code_1/r5_1_out/mnms/runs/st-near_seed0",
+ "ds": "mnms",
+ "split": "source_val",
+ "tag": "r5_st-near",
+ "dump": null,
+ "seconds": 11.0
+}

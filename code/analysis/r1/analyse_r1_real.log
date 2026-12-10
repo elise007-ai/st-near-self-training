@@ -1,0 +1,176 @@
+﻿== 1. manifests
+PASS return MANIFEST 172/172
+PASS package MANIFEST equals the shipped one
+PASS config used equals the shipped r1_config.json
+seeds [0, 1, 2]; decision go
+
+== 2. integrity
+PASS probabilities in [0, 1] in all 42 inference outputs (min 8.36e-38, max 1)
+PASS every inference used its run's checkpoint (42 checked) []
+PASS all 15 students initialised from their own-seed teacher []
+PASS no run used --limit (limits [0])
+PASS image counts equal the expected split sizes []
+PASS all expected runs present (18)
+
+== 3. refit of the operators from the returned DDR-valid tables
+PASS MA: size A 4, sel threshold 0.3, headroom 0.1593
+PASS HE: size A 64, sel threshold 0.5, headroom 0.2544
+PASS EX: size A 32, sel threshold 0.6, headroom 0.3808
+PASS SE: size A 4, sel not fitted (A2), headroom 0.0000
+max |coef diff| 6.66e-16
+PASS decision recomputed: go
+A1 seed-mean pooled AP, DDR valid: MA 0.265, HE 0.543, EX 0.560, SE 0.001
+G headroom (oracle minus none, lesion F1, DDR valid): EX 0.381, HE 0.254
+operators: {"MA": {"size_A": 4, "f1_none": 0.5837, "f1_size": 0.5905, "f1_sel": 0.5918, "f1_oracle": 0.743}, "HE": {"size_A": 64, "f1_none": 0.5167, "f1_size": 0.5673, "f1_sel": 0.5947, "f1_oracle": 0.7711}, "EX": {"size_A": 32, "f1_none": 0.456, "f1_size": 0.5658, "f1_sel": 0.6452, "f1_oracle": 0.8368}, "SE": {"size_A": 4, "f1_none": 0.4228, "f1_size": 0.4228, "f1_sel": NaN, "f1_oracle": 0.4228}}
+
+== 4. confirmatory (per-image AP, IDRiD test, images holding the lesion, seed mean per image)
+PASS every image scored for every seed []
+ test lesion       a       b  n  n_nonzero  mean_a  mean_b  mean_diff  median_diff   ci_lo   ci_hi      p  pass
+C-R a     EX st-none teacher 27         27  0.6727  0.6875    -0.0147      -0.0159 -0.0254 -0.0007 0.9995 False
+C-R a     HE st-none teacher 27         27  0.4525  0.4601    -0.0077      -0.0154 -0.0174  0.0035 0.9673 False
+C-R b     EX  ft-src teacher 27         27  0.6934  0.6875     0.0059       0.0027  0.0017  0.0103 0.0123  True
+C-R b     HE  ft-src teacher 27         27  0.4696  0.4601     0.0095       0.0046  0.0009  0.0193 0.0583 False
+
+test lesion      a       b  n  n_nonzero  mean_a  mean_b  mean_diff  median_diff   ci_lo   ci_hi      p  p_holm  supported  C-R_pass  read_as_evidence
+H-R1     EX st-sel st-none 27         27  0.6702  0.6727    -0.0025      -0.0022 -0.0036 -0.0016 1.0000  1.0000      False      True              True
+H-R1     HE st-sel st-none 27         27  0.4533  0.4525     0.0009       0.0015 -0.0004  0.0022 0.0555  0.1666      False     False             False
+H-R2     EX st-sel st-size 27         27  0.6702  0.6624     0.0078       0.0045  0.0039  0.0119 0.0002  0.0010       True      True              True
+H-R2     HE st-sel st-size 27         27  0.4533  0.4519     0.0014       0.0010 -0.0011  0.0047 0.1868  0.3735      False     False             False
+H-R1 EX: NOT supported
+H-R1 HE: NOT supported (C-R failed for this lesion: reported, not interpreted as evidence about filtering)
+H-R2 EX: SUPPORTED
+H-R2 HE: NOT supported (C-R failed for this lesion: reported, not interpreted as evidence about filtering)
+
+== 5. descriptive
+   ds               arm lesion  n_img_with_lesion  ap_per_image  ap_pooled   dice  lesion_f1  lesion_f1_gran  ap_pooled_ci_lo  ap_pooled_ci_hi
+idrid           teacher     MA            27.0000        0.3453     0.2800 0.3702     0.5220          0.5299              NaN              NaN
+idrid           teacher     HE            27.0000        0.4601     0.4597 0.4806     0.4845          0.4868              NaN              NaN
+idrid           teacher     EX            27.0000        0.6875     0.6932 0.6121     0.6154          0.6215              NaN              NaN
+idrid           teacher     SE            14.0000        0.3231     0.0022 0.4815     0.4815          0.4815              NaN              NaN
+idrid            ft-src     MA            27.0000        0.3413     0.2755 0.3710     0.5187          0.5261              NaN              NaN
+idrid            ft-src     HE            27.0000        0.4696     0.4674 0.4927     0.5050          0.5074              NaN              NaN
+idrid            ft-src     EX            27.0000        0.6934     0.6970 0.6163     0.6207          0.6262              NaN              NaN
+idrid            ft-src     SE            14.0000        0.3705     0.0022 0.4815     0.4815          0.4815              NaN              NaN
+idrid           st-none     MA            27.0000        0.3177     0.2596 0.3736     0.5125          0.5218              NaN              NaN
+idrid           st-none     HE            27.0000        0.4525     0.4462 0.5004     0.5104          0.5133              NaN              NaN
+idrid           st-none     EX            27.0000        0.6727     0.6627 0.6153     0.6089          0.6149              NaN              NaN
+idrid           st-none     SE            14.0000        0.3424     0.0022 0.4815     0.4815          0.4815              NaN              NaN
+idrid           st-size     MA            27.0000        0.3148     0.2579 0.3726     0.5100          0.5191              NaN              NaN
+idrid           st-size     HE            27.0000        0.4519     0.4465 0.4987     0.5091          0.5120              NaN              NaN
+idrid           st-size     EX            27.0000        0.6624     0.6519 0.6030     0.5603          0.5592              NaN              NaN
+idrid           st-size     SE            14.0000        0.3417     0.0022 0.4815     0.4815          0.4815              NaN              NaN
+idrid            st-sel     MA            27.0000        0.3152     0.2581 0.3728     0.5107          0.5199              NaN              NaN
+idrid            st-sel     HE            27.0000        0.4533     0.4446 0.4991     0.5104          0.5132              NaN              NaN
+idrid            st-sel     EX            27.0000        0.6702     0.6577 0.6121     0.5990          0.6029              NaN              NaN
+idrid            st-sel     SE            14.0000        0.3396     0.0022 0.4815     0.4815          0.4815              NaN              NaN
+idrid         st-oracle     MA            27.0000        0.3090     0.2500 0.3616     0.5070          0.5164              NaN              NaN
+idrid         st-oracle     HE            27.0000        0.4550     0.4366 0.4982     0.5314          0.5339              NaN              NaN
+idrid         st-oracle     EX            27.0000        0.6704     0.6606 0.6113     0.6052          0.6087              NaN              NaN
+idrid         st-oracle     SE            14.0000        0.3406     0.0022 0.4815     0.4815          0.4815              NaN              NaN
+idrid  st-sel - st-none     MA                NaN           NaN    -0.0015    NaN        NaN             NaN          -0.0020          -0.0010
+idrid  st-sel - st-none     HE                NaN           NaN    -0.0016    NaN        NaN             NaN          -0.0031           0.0008
+idrid  st-sel - st-none     EX                NaN           NaN    -0.0050    NaN        NaN             NaN          -0.0077          -0.0024
+idrid  st-sel - st-none     SE                NaN           NaN     0.0000    NaN        NaN             NaN           0.0000           0.0000
+idrid  st-sel - st-size     MA                NaN           NaN     0.0002    NaN        NaN             NaN          -0.0005           0.0009
+idrid  st-sel - st-size     HE                NaN           NaN    -0.0019    NaN        NaN             NaN          -0.0034          -0.0002
+idrid  st-sel - st-size     EX                NaN           NaN     0.0057    NaN        NaN             NaN          -0.0007           0.0141
+idrid  st-sel - st-size     SE                NaN           NaN     0.0000    NaN        NaN             NaN           0.0000           0.0000
+idrid st-none - teacher     MA                NaN           NaN    -0.0204    NaN        NaN             NaN          -0.0258          -0.0146
+idrid st-none - teacher     HE                NaN           NaN    -0.0136    NaN        NaN             NaN          -0.0243           0.0024
+idrid st-none - teacher     EX                NaN           NaN    -0.0305    NaN        NaN             NaN          -0.0408          -0.0198
+idrid st-none - teacher     SE                NaN           NaN     0.0000    NaN        NaN             NaN           0.0000           0.0000
+idrid  ft-src - teacher     MA                NaN           NaN    -0.0045    NaN        NaN             NaN          -0.0077          -0.0016
+idrid  ft-src - teacher     HE                NaN           NaN     0.0076    NaN        NaN             NaN           0.0004           0.0170
+idrid  ft-src - teacher     EX                NaN           NaN     0.0039    NaN        NaN             NaN          -0.0030           0.0093
+idrid  ft-src - teacher     SE                NaN           NaN     0.0000    NaN        NaN             NaN           0.0000           0.0000
+  ddr           teacher     MA           124.0000        0.3574     0.1380 0.2567     0.3405          0.3436              NaN              NaN
+  ddr           teacher     HE           194.0000        0.4615     0.3052 0.4123     0.4452          0.4582              NaN              NaN
+  ddr           teacher     EX           171.0000        0.6174     0.4495 0.4989     0.5202          0.5346              NaN              NaN
+  ddr           teacher     SE            42.0000        0.3228     0.0004 0.8133     0.8133          0.8133              NaN              NaN
+  ddr            ft-src     MA           124.0000        0.3579     0.1364 0.2587     0.3451          0.3481              NaN              NaN
+  ddr            ft-src     HE           194.0000        0.4717     0.3127 0.4268     0.4530          0.4665              NaN              NaN
+  ddr            ft-src     EX           171.0000        0.6278     0.4630 0.5058     0.5219          0.5352              NaN              NaN
+  ddr            ft-src     SE            42.0000        0.3660     0.0004 0.8133     0.8133          0.8133              NaN              NaN
+  ddr           st-none     MA           124.0000        0.3201     0.1181 0.2638     0.3403          0.3437              NaN              NaN
+  ddr           st-none     HE           194.0000        0.4453     0.3049 0.4121     0.4445          0.4589              NaN              NaN
+  ddr           st-none     EX           171.0000        0.5961     0.4246 0.5053     0.5198          0.5352              NaN              NaN
+  ddr           st-none     SE            42.0000        0.3221     0.0004 0.8133     0.8133          0.8133              NaN              NaN
+  ddr           st-size     MA           124.0000        0.3198     0.1180 0.2622     0.3386          0.3421              NaN              NaN
+  ddr           st-size     HE           194.0000        0.4413     0.3028 0.4213     0.4475          0.4608              NaN              NaN
+  ddr           st-size     EX           171.0000        0.5920     0.4253 0.5122     0.5102          0.5245              NaN              NaN
+  ddr           st-size     SE            42.0000        0.3163     0.0004 0.8133     0.8133          0.8133              NaN              NaN
+  ddr            st-sel     MA           124.0000        0.3209     0.1181 0.2626     0.3411          0.3445              NaN              NaN
+  ddr            st-sel     HE           194.0000        0.4452     0.3069 0.4179     0.4500          0.4640              NaN              NaN
+  ddr            st-sel     EX           171.0000        0.5943     0.4248 0.5112     0.5239          0.5395              NaN              NaN
+  ddr            st-sel     SE            42.0000        0.3186     0.0004 0.8133     0.8133          0.8133              NaN              NaN
+  ddr         st-oracle     MA           124.0000        0.3174     0.1179 0.2660     0.3440          0.3473              NaN              NaN
+  ddr         st-oracle     HE           194.0000        0.4363     0.2967 0.4137     0.4385          0.4544              NaN              NaN
+  ddr         st-oracle     EX           171.0000        0.5930     0.4220 0.5092     0.5216          0.5371              NaN              NaN
+  ddr         st-oracle     SE            42.0000        0.3163     0.0004 0.8133     0.8133          0.8133              NaN              NaN
+  ddr  st-sel - st-none     MA                NaN           NaN     0.0000    NaN        NaN             NaN          -0.0005           0.0005
+  ddr  st-sel - st-none     HE                NaN           NaN     0.0021    NaN        NaN             NaN          -0.0009           0.0054
+  ddr  st-sel - st-none     EX                NaN           NaN     0.0003    NaN        NaN             NaN          -0.0015           0.0025
+  ddr  st-sel - st-none     SE                NaN           NaN     0.0000    NaN        NaN             NaN           0.0000           0.0000
+  ddr  st-sel - st-size     MA                NaN           NaN     0.0001    NaN        NaN             NaN          -0.0004           0.0005
+  ddr  st-sel - st-size     HE                NaN           NaN     0.0041    NaN        NaN             NaN           0.0013           0.0076
+  ddr  st-sel - st-size     EX                NaN           NaN    -0.0004    NaN        NaN             NaN          -0.0017           0.0010
+  ddr  st-sel - st-size     SE                NaN           NaN     0.0000    NaN        NaN             NaN           0.0000           0.0000
+  ddr st-none - teacher     MA                NaN           NaN    -0.0200    NaN        NaN             NaN          -0.0273          -0.0136
+  ddr st-none - teacher     HE                NaN           NaN    -0.0004    NaN        NaN             NaN          -0.0267           0.0329
+  ddr st-none - teacher     EX                NaN           NaN    -0.0249    NaN        NaN             NaN          -0.0310          -0.0197
+  ddr st-none - teacher     SE                NaN           NaN     0.0000    NaN        NaN             NaN           0.0000           0.0000
+  ddr  ft-src - teacher     MA                NaN           NaN    -0.0017    NaN        NaN             NaN          -0.0038           0.0003
+  ddr  ft-src - teacher     HE                NaN           NaN     0.0075    NaN        NaN             NaN          -0.0020           0.0187
+  ddr  ft-src - teacher     EX                NaN           NaN     0.0135    NaN        NaN             NaN           0.0054           0.0246
+  ddr  ft-src - teacher     SE                NaN           NaN     0.0000    NaN        NaN             NaN           0.0000           0.0000
+
+gap closed on per-image AP, IDRiD test: (st-sel - st-none) / (st-oracle - st-none), case bootstrap
+lesion  gap_closed   ci_lo  ci_hi  oracle_minus_none
+    MA      0.2904  0.1948 0.4892            -0.0087
+    HE      0.3440 -3.2827 3.7092             0.0026
+    EX      1.0698 -8.6814 6.6625            -0.0024
+    SE      1.5429 -8.0265 8.9989            -0.0018
+
+mask-level filtering of the teacher, IDRiD test (seed mean per image, then mean)
+lesion     op     f1  f1_gran   dice  ap_removed0
+    EX    lcc 0.0389   0.0339 0.1839       0.1161
+    EX   none 0.6154   0.6215 0.6121       0.4880
+    EX oracle 0.6511   0.6575 0.6334       0.5103
+    EX    sel 0.5773   0.5793 0.6010       0.4797
+    EX   size 0.4450   0.4383 0.5807       0.4524
+    HE    lcc 0.1303   0.1300 0.2445       0.1694
+    HE   none 0.4845   0.4868 0.4806       0.3315
+    HE oracle 0.7518   0.7558 0.5751       0.4390
+    HE    sel 0.5049   0.5073 0.4809       0.3303
+    HE   size 0.5202   0.5215 0.4815       0.3275
+    MA    lcc 0.0513   0.0521 0.0721       0.0388
+    MA   none 0.5220   0.5299 0.3702       0.2022
+    MA oracle 0.5897   0.5996 0.4035       0.2481
+    MA    sel 0.5144   0.5227 0.3693       0.2015
+    MA   size 0.4953   0.5039 0.3685       0.2013
+    SE    lcc 0.4815   0.4815 0.4815       0.0042
+    SE   none 0.4815   0.4815 0.4815       0.0042
+    SE oracle 0.4815   0.4815 0.4815       0.0042
+    SE    sel 0.4815   0.4815 0.4815       0.0042
+    SE   size 0.4815   0.4815 0.4815       0.0042
+
+pseudo-label quality on IDRiD train (labels read only here), seeds pooled
+lesion    arm  lesion_precision  lesion_recall  pixel_precision  true_pixels_ignored
+    EX   none            0.9044         0.4504           0.8442               0.0000
+    EX oracle            1.0000         0.4504           0.8770               0.0000
+    EX    sel            0.9187         0.4255           0.8452               0.0037
+    EX   size            0.9595         0.2772           0.8479               0.0314
+    HE   none            0.5943         0.5905           0.7163               0.0000
+    HE oracle            1.0000         0.5905           0.8637               0.0000
+    HE    sel            0.6362         0.5493           0.7191               0.0016
+    HE   size            0.7077         0.4685           0.7268               0.0077
+    MA   none            0.7145         0.3923           0.5850               0.0000
+    MA oracle            1.0000         0.3923           0.7724               0.0000
+    MA    sel            0.7302         0.3766           0.5868               0.0018
+    MA   size            0.7258         0.3692           0.5851               0.0013
+    SE   none               NaN         0.0000              NaN               0.0000
+    SE oracle               NaN         0.0000              NaN               0.0000
+    SE    sel               NaN         0.0000              NaN               0.0000
+    SE   size               NaN         0.0000              NaN               0.0000
+
+RESULT: PASS

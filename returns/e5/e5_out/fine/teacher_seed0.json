@@ -1,0 +1,29 @@
+{
+ "tag": "teacher",
+ "seed": 0,
+ "run": "/opt/data/private/SynFoC/code_1/r1_out/runs/teacher_seed0",
+ "ckpt_sha256": "d6d01359ca713ece7d50e35ff39ef0da26c8fa76bc4c505eee7cebbdee7e87e3",
+ "n_images_test": 85,
+ "n_images_ex": 28,
+ "n_groups": 225443,
+ "amp": false,
+ "precision": "float32",
+ "param_dtypes": {
+  "torch.float32": 100
+ },
+ "top": 0.999,
+ "n_distinct_top_mean": 966.8928571428571,
+ "n_distinct_top_max": 4726,
+ "test_mode": false,
+ "seconds": 42.8,
+ "numpy": "2.4.4",
+ "npz_sha256": "db72f4d2d4b90d496b592f71eb374687d99b5fb08f001a9682a2062193a6956e",
+ "script_sha256": "84aac53a7befbecbc5e439d8241d1b1848d551c4e0bc867aad64f8daca41744c",
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+ "torch": "2.5.1+cu121",
+ "trainer_sha256": "9c57a374be474f3140e5e50eae6f16d209e9e748252e27ca2dcf5dab8b8a7484",
+ "gpu": "NVIDIA GeForce RTX 3090",
+ "integer_buffers": {
+  "torch.int64": 18
+ }
+}

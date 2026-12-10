@@ -1,0 +1,19 @@
+{
+ "n_images": 274,
+ "pmin": 7.61687915469894e-19,
+ "pmax": 0.9999994039535522,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.9664097710264623,
+  "HE": 0.8424112033686554,
+  "EX": 0.6521537146194828,
+  "SE": NaN
+ },
+ "ckpt_sha256": "899100c5a991c15619836310195b8089a9fbb265e9163a1474622c841358b1c1",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/mnms/runs/st-mt_seed4",
+ "ds": "mnms",
+ "split": "target_test",
+ "tag": "st-mt",
+ "dump": "/opt/data/private/SynFoC/code_1/r7_out/mnms/dumps/prob/st-mt_seed4/target_test",
+ "seconds": 19.2
+}

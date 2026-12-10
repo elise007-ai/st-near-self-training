@@ -1,0 +1,19 @@
+{
+ "n_images": 85,
+ "pmin": 3.4632673150113924e-26,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": NaN,
+  "HE": NaN,
+  "EX": 0.4662641471405391,
+  "SE": NaN
+ },
+ "ckpt_sha256": "917ec3cc24a7228f7e181dcbca4a960b503779423be74f45fe8cdad0044d8616",
+ "run": "/opt/data/private/SynFoC/code_1/r1_out/runs/teacher_seed2",
+ "ds": "heimed",
+ "split": "test",
+ "tag": "hd_teacher",
+ "dump": "/opt/data/private/SynFoC/code_1/r7_out/fundus/dumps/prob/hd_teacher_seed2/heimed_test",
+ "seconds": 32.1
+}

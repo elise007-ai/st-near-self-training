@@ -1,0 +1,19 @@
+{
+ "tag": "st-none",
+ "seed": 0,
+ "run": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/runs/heimed_st-none_seed0",
+ "ckpt_sha256": "1582696f8cd978d2d0c7f6a0928af0f14f896a49390d9000078da9c59c97f4af",
+ "n_images_test": 85,
+ "n_images_ex": 28,
+ "n_groups": 59852,
+ "amp": true,
+ "test_mode": false,
+ "seconds": 11.8,
+ "numpy": "2.4.4",
+ "npz_sha256": "83514888a123f8c2c4f4f0af75f73a8b60cd53db0b488e455f4bdabfbe4a7866",
+ "script_sha256": "94b9acdac13b8fbb7646196157282f4f14496b8802f2e5e0288fe187c2be333d",
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+ "torch": "2.5.1+cu121",
+ "trainer_sha256": "9c57a374be474f3140e5e50eae6f16d209e9e748252e27ca2dcf5dab8b8a7484",
+ "gpu": "NVIDIA GeForce RTX 3090"
+}

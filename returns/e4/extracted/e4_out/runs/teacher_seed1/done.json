@@ -1,0 +1,20 @@
+{
+ "mode": "teacher",
+ "seed": 1,
+ "torch_seed": 1,
+ "iters": 20000,
+ "ckpt": "/opt/data/private/SynFoC/source/e4_out/dumps/ckpt/teacher_seed1.pt",
+ "ckpt_sha256": "d43911641688f186ce0860166311e12f8c41dd238de1eea99eb626b62a031c8c",
+ "selected_it": 10000,
+ "best_val_score": 0.9762305955217586,
+ "init_ckpt_sha256": null,
+ "pseudo": null,
+ "n_pseudo_per_batch": 0,
+ "n_ddr": 989,
+ "n_idrid": 0,
+ "limit": 0,
+ "script_sha256": "2ed322746fa2b8b3e0d7270f980268892076ded7fbf032c37741a01476cc60ab",
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+ "config_sha256": "b7b9ba91df085746d8a041e012c100208a9beff12fda90abefc398228a314722",
+ "seconds": 802.5
+}

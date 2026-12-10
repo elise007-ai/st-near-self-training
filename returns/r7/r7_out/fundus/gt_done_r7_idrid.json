@@ -1,0 +1,23 @@
+{
+ "name": "idrid",
+ "ds": "idrid",
+ "split": "train",
+ "limit": 0,
+ "n_pool": 54,
+ "label_dir": "/opt/data/private/SynFoC/code_1/r7_out/fundus/dumps/pseudo/idrid_gt",
+ "positive_pixels": {
+  "MA": 75267,
+  "HE": 695165,
+  "EX": 565424,
+  "SE": 134288
+ },
+ "images_with_channel": {
+  "MA": 54,
+  "HE": 53,
+  "EX": 54,
+  "SE": 26
+ },
+ "unannotated_channels": [],
+ "script_sha256": "6c75cb679237d40ffad26f3943e203c5f66210465fd540c1e663f97b79ec0575",
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351"
+}

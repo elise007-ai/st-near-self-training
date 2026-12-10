@@ -1,0 +1,5 @@
+lesion,fitted,tau,pool_candidates,pool_true,pool_promoted,pool_promoted_precision,ddr_valid_promoted_precision,ddr_valid_confident_precision
+MA,True,0.55,478,219,0,,1.0,0.6822842998585573
+HE,False,,0,0,0,,,0.653276955602537
+EX,True,0.7,1245,829,2,1.0,0.75,0.7035934996566721
+SE,False,,0,0,0,,,

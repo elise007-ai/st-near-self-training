@@ -1,0 +1,19 @@
+{
+ "n_images": 85,
+ "pmin": 5.119969264862197e-37,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": NaN,
+  "HE": NaN,
+  "EX": 0.4264520483504981,
+  "SE": NaN
+ },
+ "ckpt_sha256": "eef55480cd532b62ce508f53bee0404ac0c4111c1de95de407736114d09992ca",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/heimed_st-rand_seed2",
+ "ds": "heimed",
+ "split": "test",
+ "tag": "st-rand",
+ "dump": "/opt/data/private/SynFoC/code_1/r7_out/fundus/dumps/prob/heimed_st-rand_seed2/heimed_test",
+ "seconds": 30.9
+}

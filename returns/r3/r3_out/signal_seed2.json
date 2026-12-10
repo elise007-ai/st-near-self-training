@@ -1,0 +1,98 @@
+{
+ "seed": 2,
+ "limit": 0,
+ "adabn": {
+  "n_bn": 18,
+  "num_batches_tracked": [
+   54
+  ],
+  "n_pool": 54,
+  "weights_identical": true,
+  "finite": true,
+  "var_nonneg": true,
+  "reproduce_max_rel_diff": 0.0,
+  "max_abs_change_vs_teacher": 568.5205078125,
+  "state_path": "/opt/data/private/SynFoC/code_1/r3_out/dumps/adabn/adabn_seed2.pt",
+  "state_sha256": "eb9befa8b67e5c3eb5eb711446dc58d917a54c77af5368048755d5c7c8f9f404"
+ },
+ "splits": {
+  "idrid_train": {
+   "n_images": 54,
+   "tta_identity_max_abs_diff": 0.0,
+   "r1_dump_max_level_diff": 1,
+   "r1_dump_share_pixels_diff": 5.726902573196976e-05,
+   "prob_range": {
+    "tta": [
+     1.8952126227191126e-23,
+     1.0
+    ],
+    "adabn": [
+     1.1583043464308232e-23,
+     1.0
+    ],
+    "adabn+tta": [
+     3.1537988311055194e-23,
+     1.0
+    ]
+   }
+  },
+  "ddr_valid": {
+   "n_images": 149,
+   "tta_identity_max_abs_diff": 0.0,
+   "r1_dump_max_level_diff": 1,
+   "r1_dump_share_pixels_diff": 1.4154703025049812e-05,
+   "prob_range": {
+    "tta": [
+     9.285933534548618e-24,
+     1.0
+    ],
+    "adabn": [
+     7.639845217015132e-25,
+     1.0
+    ],
+    "adabn+tta": [
+     1.0195200000436363e-22,
+     1.0
+    ]
+   }
+  }
+ },
+ "teacher_ckpt_sha256": "917ec3cc24a7228f7e181dcbca4a960b503779423be74f45fe8cdad0044d8616",
+ "tta_views": [
+  [
+   0,
+   0
+  ],
+  [
+   1,
+   0
+  ],
+  [
+   2,
+   0
+  ],
+  [
+   3,
+   0
+  ],
+  [
+   0,
+   1
+  ],
+  [
+   1,
+   1
+  ],
+  [
+   2,
+   1
+  ],
+  [
+   3,
+   1
+  ]
+ ],
+ "cudnn_deterministic": true,
+ "seconds": 321.8,
+ "script_sha256": "af5348c5148dd88f1a4e987b502a5ef1413784f90bc3f580b49c891908ce8211"
+}

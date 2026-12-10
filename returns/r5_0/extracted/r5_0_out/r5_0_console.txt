@@ -1,0 +1,10 @@
+[f0] idrid_train: 54 images x seeds [0, 1, 2]
+[f0] eophtha_pool: 42 images x seeds [0, 1, 2]
+[f0] vendorB_pool: 1342 images x seeds [0, 1, 2]
+[gate] IDRiD EX f = 1/128: coverage 0.5237, cost 0.0245 qualifies
+[gate] IDRiD EX f = 1/64 : coverage 0.6517, cost 0.0553 qualifies
+[gate] IDRiD EX f = 1/32 : coverage 0.7543, cost 0.1152 qualifies
+[gate] IDRiD EX f = 1/16 : coverage 0.8734, cost 0.2325 
+[gate] IDRiD EX f = 1/8  : coverage 0.9711, cost 0.4512 
+[gate] G-R5: f* = 1/128 -> F-1 may run
+[r5_0] R1, stage 2 and stage 3 output folders unchanged

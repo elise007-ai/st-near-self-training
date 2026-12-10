@@ -1,0 +1,19 @@
+{
+ "n_images": 274,
+ "pmin": 1.0635546457969298e-19,
+ "pmax": 0.9999995231628418,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.9906957910411238,
+  "HE": 0.9313593581103411,
+  "EX": 0.9603928896752494,
+  "SE": NaN
+ },
+ "ckpt_sha256": "c13c6b094f0ae6a420dc1cb4cf5ef5f5d8f7a68a3a46768ed78e8fb34748e885",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/mnms/runs/st-gt_seed1",
+ "ds": "mnms",
+ "split": "target_test",
+ "tag": "st-gt",
+ "dump": "/opt/data/private/SynFoC/code_1/r7_out/mnms/dumps/prob/st-gt_seed1/target_test",
+ "seconds": 19.9
+}

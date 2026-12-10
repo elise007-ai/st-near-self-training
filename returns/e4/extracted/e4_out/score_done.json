@@ -1,0 +1,25 @@
+{
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "limit": 0,
+ "n_images": {
+  "target_test": 124,
+  "source_test": 274
+ },
+ "tags": [
+  "teacher",
+  "st-none",
+  "st-near",
+  "st-posonly"
+ ],
+ "check_stems": [
+  "melanoma_test_ISIC_0000040",
+  "melanoma_test_ISIC_0000147"
+ ],
+ "metric_family_sha256": "84411d3836638ee11d3b7ea8bc18cd2e568a39c99c97deba1d43758f05c22c5c",
+ "metric_family_version": "1.0 (s57, 2026-10-15)",
+ "script_sha256": "46bbb4ae76676d709034148b7b0269ef53c7624ff9cb6ffa40e4ecb5de90717b"
+}

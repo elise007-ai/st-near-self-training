@@ -1,0 +1,19 @@
+{
+ "n_images": 149,
+ "pmin": 5.1476867999304355e-27,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.21968336742121444,
+  "HE": 0.5041213905855597,
+  "EX": 0.5365098714270237,
+  "SE": 0.0013667113028916736
+ },
+ "ckpt_sha256": "b2793ebb70953c4bcd46e63a559981517c97be48929b8741dbaf22c16ed479ff",
+ "run": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/runs/idrid_st-near_seed0",
+ "ds": "ddr",
+ "split": "valid",
+ "tag": "st-near",
+ "dump": null,
+ "seconds": 92.4
+}

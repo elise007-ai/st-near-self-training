@@ -1,0 +1,2116 @@
+[r2s3] 2026-11-17T01:43:23+08:00 start; package /opt/data/private/SynFoC/code_1/r2s3_pkg; M&Ms /opt/data/private/data/mnms (read only); output /opt/data/private/SynFoC/code_1/r2s3_out; seeds 0 1 2; GPUs 0 1
+[r2s3] 2026-11-17T01:43:23+08:00 smoke phase in /tmp/r2s3_smoke.2EfCUU
+[env] {"torch": "2.5.1+cu121", "cuda": "12.1", "cudnn": 90100, "gpu": "NVIDIA GeForce RTX 3090", "n_gpu": 1, "numpy": "2.4.4", "python": "3.11.15"}
+[env] {"torch": "2.5.1+cu121", "cuda": "12.1", "cudnn": 90100, "gpu": "NVIDIA GeForce RTX 3090", "n_gpu": 1, "numpy": "2.4.4", "python": "3.11.15"}
+[r2s3] 2026-11-17T01:43:28+08:00 prep
+[prep] M&Ms: 8620 files match the pinned manifest
+[prep] M&Ms at 288 px: source_train 4 slices / 1 cases, source_val 4 slices / 1 cases, source_test 4 slices / 1 cases, pool 4 slices / 1 cases, target_test 4 slices / 1 cases
+[gpu0] [r2s3] 2026-11-17T01:44:00+08:00 gpu 0: start teacher_seed0
+[gpu0]   teacher_seed0 it=20 loss=1.634 lr=1.26e-05 sec=3.7 val_ap_MA=0.1218 val_ap_HE=0.01532 val_ap_EX=0.02244 val_ap_SE=nan val_score=0.0532
+[gpu0] [train] /tmp/r2s3_smoke.2EfCUU/runs/teacher_seed0: done, checkpoint it 20, 4 s
+[gpu0] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu0]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu0] [infer] teacher seed 0 mnms pool: 4 images, p in [0.389, 0.607] 
+[gpu0] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu0]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu0] [infer] teacher seed 0 mnms target_test: 4 images, p in [0.342, 0.661] MA=0.016 HE=0.005 EX=0.006 SE=nan
+[gpu0] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu0]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu0] [infer] teacher seed 0 mnms source_test: 4 images, p in [0.411, 0.603] MA=0.008 HE=0.016 EX=0.007 SE=nan
+[gpu0] [pseudo] none seed 0: 4 pool slices
+[gpu0] [pseudo] posonly seed 0: 4 pool slices
+[gpu0] [pseudo] seed 0: share of true pool pixels (3 structures) with teacher p < 0.1: 0.000
+[gpu0] [r2s3] 2026-11-17T01:44:20+08:00 gpu 0: done teacher_seed0 in 20 s
+[gpu0] [r2s3] 2026-11-17T01:44:20+08:00 gpu 0: start st-none_seed0
+[gpu0] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu0]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu0]   st-none_seed0 it=20 loss=1.382 lr=6.156e-07 sec=3.9
+[gpu0] [train] /tmp/r2s3_smoke.2EfCUU/runs/st-none_seed0: done, checkpoint it 20, 4 s
+[gpu0] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu0]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu0] [infer] st-none seed 0 mnms target_test: 4 images, p in [0.0335, 0.997] MA=0.038 HE=0.009 EX=0.005 SE=nan
+[gpu1] [r2s3] 2026-11-17T01:44:30+08:00 gpu 1: start st-posonly_seed0
+[gpu0] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu0]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu1] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu1]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu0] [infer] st-none seed 0 mnms source_test: 4 images, p in [0.128, 0.989] MA=0.008 HE=0.020 EX=0.006 SE=nan
+[gpu0] [r2s3] 2026-11-17T01:44:34+08:00 gpu 0: done st-none_seed0 in 14 s
+[gpu0] [r2s3] 2026-11-17T01:44:34+08:00 gpu 0: no jobs left
+[gpu1]   st-posonly_seed0 it=20 loss=1.34 lr=6.156e-07 sec=4.4
+[gpu1] [train] /tmp/r2s3_smoke.2EfCUU/runs/st-posonly_seed0: done, checkpoint it 20, 4 s
+[gpu1] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu1]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu1] [infer] st-posonly seed 0 mnms target_test: 4 images, p in [0.0351, 0.993] MA=0.031 HE=0.006 EX=0.004 SE=nan
+[gpu1] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu1]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu1] [infer] st-posonly seed 0 mnms source_test: 4 images, p in [0.189, 0.962] MA=0.007 HE=0.009 EX=0.006 SE=nan
+[gpu1] [r2s3] 2026-11-17T01:44:45+08:00 gpu 1: done st-posonly_seed0 in 15 s
+[gpu1] [r2s3] 2026-11-17T01:44:45+08:00 gpu 1: no jobs left
+[r2s3] 2026-11-17T01:44:45+08:00 score
+[score] teacher seed 0 target_test: 4 slices
+[score] st-none seed 0 target_test: 4 slices
+[score] st-posonly seed 0 target_test: 4 slices
+[score] teacher seed 0 source_test: 4 slices
+[score] st-none seed 0 source_test: 4 slices
+[score] st-posonly seed 0 source_test: 4 slices
+[r2s3] 2026-11-17T01:44:49+08:00 smoke phase OK
+[env] {"torch": "2.5.1+cu121", "cuda": "12.1", "cudnn": 90100, "gpu": "NVIDIA GeForce RTX 3090", "n_gpu": 1, "numpy": "2.4.4", "python": "3.11.15"}
+[env] {"torch": "2.5.1+cu121", "cuda": "12.1", "cudnn": 90100, "gpu": "NVIDIA GeForce RTX 3090", "n_gpu": 1, "numpy": "2.4.4", "python": "3.11.15"}
+[r2s3] 2026-11-17T01:44:54+08:00 prep
+[prep] M&Ms: 8620 files match the pinned manifest
+[prep] M&Ms at 288 px: source_train 1890 slices / 140 cases, source_val 215 slices / 16 cases, source_test 538 slices / 39 cases, pool 1342 slices / 100 cases, target_test 325 slices / 25 cases
+[gpu1] [r2s3] 2026-11-17T01:45:59+08:00 gpu 1: start teacher_seed0
+[gpu0] [r2s3] 2026-11-17T01:45:59+08:00 gpu 0: start teacher_seed1
+[gpu0]   teacher_seed1 it=50 loss=1.626 lr=3.06e-05 sec=25.7
+[gpu1]   teacher_seed0 it=50 loss=1.68 lr=3.06e-05 sec=26
+[gpu0]   teacher_seed1 it=100 loss=1.566 lr=6.06e-05 sec=28.6
+[gpu1]   teacher_seed0 it=100 loss=1.611 lr=6.06e-05 sec=29
+[gpu0]   teacher_seed1 it=150 loss=1.506 lr=9.06e-05 sec=31.6
+[gpu1]   teacher_seed0 it=150 loss=1.58 lr=9.06e-05 sec=31.9
+[gpu0]   teacher_seed1 it=200 loss=1.479 lr=0.0001206 sec=34.4
+[gpu1]   teacher_seed0 it=200 loss=1.547 lr=0.0001206 sec=34.8
+[gpu0]   teacher_seed1 it=250 loss=1.449 lr=0.0001506 sec=37.3
+[gpu1]   teacher_seed0 it=250 loss=1.521 lr=0.0001506 sec=37.8
+[gpu0]   teacher_seed1 it=300 loss=1.414 lr=0.0001806 sec=40.1
+[gpu1]   teacher_seed0 it=300 loss=1.481 lr=0.0001806 sec=40.7
+[gpu0]   teacher_seed1 it=350 loss=1.357 lr=0.0002106 sec=42.9
+[gpu1]   teacher_seed0 it=350 loss=1.427 lr=0.0002106 sec=43.7
+[gpu0]   teacher_seed1 it=400 loss=1.335 lr=0.0002406 sec=45.7
+[gpu1]   teacher_seed0 it=400 loss=1.38 lr=0.0002406 sec=46.8
+[gpu0]   teacher_seed1 it=450 loss=1.285 lr=0.0002706 sec=48.7
+[gpu1]   teacher_seed0 it=450 loss=1.332 lr=0.0002706 sec=49.7
+[gpu0]   teacher_seed1 it=500 loss=1.234 lr=0.0003 sec=51.6
+[gpu1]   teacher_seed0 it=500 loss=1.274 lr=0.0003 sec=52.8
+[gpu0]   teacher_seed1 it=550 loss=1.191 lr=0.0003 sec=54.5
+[gpu1]   teacher_seed0 it=550 loss=1.229 lr=0.0003 sec=55.8
+[gpu0]   teacher_seed1 it=600 loss=1.156 lr=0.0003 sec=57.3
+[gpu1]   teacher_seed0 it=600 loss=1.194 lr=0.0003 sec=58.8
+[gpu0]   teacher_seed1 it=650 loss=1.079 lr=0.0003 sec=60.2
+[gpu1]   teacher_seed0 it=650 loss=1.144 lr=0.0003 sec=61.8
+[gpu0]   teacher_seed1 it=700 loss=1.029 lr=0.0002999 sec=63.1
+[gpu1]   teacher_seed0 it=700 loss=1.071 lr=0.0002999 sec=64.8
+[gpu0]   teacher_seed1 it=750 loss=1.003 lr=0.0002999 sec=65.9
+[gpu1]   teacher_seed0 it=750 loss=1.009 lr=0.0002999 sec=67.7
+[gpu0]   teacher_seed1 it=800 loss=0.9614 lr=0.0002998 sec=68.7
+[gpu1]   teacher_seed0 it=800 loss=0.9538 lr=0.0002998 sec=70.6
+[gpu0]   teacher_seed1 it=850 loss=0.9218 lr=0.0002998 sec=71.6
+[gpu1]   teacher_seed0 it=850 loss=0.9749 lr=0.0002998 sec=73.6
+[gpu0]   teacher_seed1 it=900 loss=0.7844 lr=0.0002997 sec=74.4
+[gpu1]   teacher_seed0 it=900 loss=0.8846 lr=0.0002997 sec=76.6
+[gpu0]   teacher_seed1 it=950 loss=0.6915 lr=0.0002996 sec=77.3
+[gpu1]   teacher_seed0 it=950 loss=0.7563 lr=0.0002996 sec=79.6
+[gpu0]   teacher_seed1 it=1000 loss=0.7144 lr=0.0002995 sec=80.1 val_ap_MA=0.7216 val_ap_HE=0.4177 val_ap_EX=0.5068 val_ap_SE=nan val_score=0.5487
+[gpu1]   teacher_seed0 it=1000 loss=0.7895 lr=0.0002995 sec=82.6 val_ap_MA=0.8688 val_ap_HE=0.6189 val_ap_EX=0.3215 val_ap_SE=nan val_score=0.6031
+[gpu0]   teacher_seed1 it=1050 loss=0.6337 lr=0.0002994 sec=85.4
+[gpu1]   teacher_seed0 it=1050 loss=0.7399 lr=0.0002994 sec=87.7
+[gpu0]   teacher_seed1 it=1100 loss=0.6027 lr=0.0002993 sec=88.3
+[gpu1]   teacher_seed0 it=1100 loss=0.6418 lr=0.0002993 sec=90.7
+[gpu0]   teacher_seed1 it=1150 loss=0.5487 lr=0.0002992 sec=91.2
+[gpu1]   teacher_seed0 it=1150 loss=0.5611 lr=0.0002992 sec=93.6
+[gpu0]   teacher_seed1 it=1200 loss=0.5162 lr=0.000299 sec=94
+[gpu1]   teacher_seed0 it=1200 loss=0.6044 lr=0.000299 sec=96.6
+[gpu0]   teacher_seed1 it=1250 loss=0.523 lr=0.0002989 sec=96.9
+[gpu1]   teacher_seed0 it=1250 loss=0.5088 lr=0.0002989 sec=99.6
+[gpu0]   teacher_seed1 it=1300 loss=0.5266 lr=0.0002988 sec=99.8
+[gpu1]   teacher_seed0 it=1300 loss=0.4482 lr=0.0002988 sec=102.6
+[gpu0]   teacher_seed1 it=1350 loss=0.5612 lr=0.0002986 sec=102.7
+[gpu1]   teacher_seed0 it=1350 loss=0.4656 lr=0.0002986 sec=105.6
+[gpu0]   teacher_seed1 it=1400 loss=0.4195 lr=0.0002984 sec=105.6
+[gpu0]   teacher_seed1 it=1450 loss=0.3967 lr=0.0002982 sec=108.5
+[gpu1]   teacher_seed0 it=1400 loss=0.4564 lr=0.0002984 sec=108.6
+[gpu0]   teacher_seed1 it=1500 loss=0.4014 lr=0.0002981 sec=111.4
+[gpu1]   teacher_seed0 it=1450 loss=0.4016 lr=0.0002982 sec=111.5
+[gpu0]   teacher_seed1 it=1550 loss=0.4787 lr=0.0002979 sec=114.2
+[gpu1]   teacher_seed0 it=1500 loss=0.4052 lr=0.0002981 sec=114.4
+[gpu0]   teacher_seed1 it=1600 loss=0.4533 lr=0.0002976 sec=117.1
+[gpu1]   teacher_seed0 it=1550 loss=0.4111 lr=0.0002979 sec=117.4
+[gpu0]   teacher_seed1 it=1650 loss=0.4072 lr=0.0002974 sec=119.9
+[gpu1]   teacher_seed0 it=1600 loss=0.4276 lr=0.0002976 sec=120.4
+[gpu0]   teacher_seed1 it=1700 loss=0.4154 lr=0.0002972 sec=122.7
+[gpu1]   teacher_seed0 it=1650 loss=0.4135 lr=0.0002974 sec=123.4
+[gpu0]   teacher_seed1 it=1750 loss=0.4519 lr=0.000297 sec=125.5
+[gpu1]   teacher_seed0 it=1700 loss=0.375 lr=0.0002972 sec=126.3
+[gpu0]   teacher_seed1 it=1800 loss=0.4542 lr=0.0002967 sec=128.2
+[gpu1]   teacher_seed0 it=1750 loss=0.3576 lr=0.000297 sec=129.2
+[gpu0]   teacher_seed1 it=1850 loss=0.3918 lr=0.0002965 sec=131.1
+[gpu1]   teacher_seed0 it=1800 loss=0.4268 lr=0.0002967 sec=132.2
+[gpu0]   teacher_seed1 it=1900 loss=0.3949 lr=0.0002962 sec=133.9
+[gpu1]   teacher_seed0 it=1850 loss=0.392 lr=0.0002965 sec=135.2
+[gpu0]   teacher_seed1 it=1950 loss=0.4022 lr=0.0002959 sec=136.7
+[gpu1]   teacher_seed0 it=1900 loss=0.3832 lr=0.0002962 sec=138.1
+[gpu1]   teacher_seed0 it=1950 loss=0.3853 lr=0.0002959 sec=141.1
+[gpu0]   teacher_seed1 it=2000 loss=0.4245 lr=0.0002956 sec=139.5 val_ap_MA=0.9688 val_ap_HE=0.8378 val_ap_EX=0.8266 val_ap_SE=nan val_score=0.8777
+[gpu0]   teacher_seed1 it=2050 loss=0.3651 lr=0.0002953 sec=144.4
+[gpu1]   teacher_seed0 it=2000 loss=0.4228 lr=0.0002956 sec=144 val_ap_MA=0.9619 val_ap_HE=0.8588 val_ap_EX=0.828 val_ap_SE=nan val_score=0.8829
+[gpu0]   teacher_seed1 it=2100 loss=0.3592 lr=0.000295 sec=147.2
+[gpu1]   teacher_seed0 it=2050 loss=0.3572 lr=0.0002953 sec=149.4
+[gpu0]   teacher_seed1 it=2150 loss=0.3372 lr=0.0002947 sec=150.1
+[gpu1]   teacher_seed0 it=2100 loss=0.3622 lr=0.000295 sec=152.4
+[gpu0]   teacher_seed1 it=2200 loss=0.3711 lr=0.0002944 sec=152.9
+[gpu1]   teacher_seed0 it=2150 loss=0.364 lr=0.0002947 sec=155.4
+[gpu0]   teacher_seed1 it=2250 loss=0.3851 lr=0.0002941 sec=155.7
+[gpu1]   teacher_seed0 it=2200 loss=0.4336 lr=0.0002944 sec=158.5
+[gpu0]   teacher_seed1 it=2300 loss=0.3924 lr=0.0002937 sec=158.5
+[gpu0]   teacher_seed1 it=2350 loss=0.3568 lr=0.0002934 sec=161.3
+[gpu1]   teacher_seed0 it=2250 loss=0.3456 lr=0.0002941 sec=161.5
+[gpu0]   teacher_seed1 it=2400 loss=0.3833 lr=0.000293 sec=164.1
+[gpu1]   teacher_seed0 it=2300 loss=0.3599 lr=0.0002937 sec=164.4
+[gpu0]   teacher_seed1 it=2450 loss=0.3358 lr=0.0002927 sec=167
+[gpu1]   teacher_seed0 it=2350 loss=0.3508 lr=0.0002934 sec=167.4
+[gpu0]   teacher_seed1 it=2500 loss=0.3707 lr=0.0002923 sec=169.8
+[gpu1]   teacher_seed0 it=2400 loss=0.4054 lr=0.000293 sec=170.4
+[gpu0]   teacher_seed1 it=2550 loss=0.382 lr=0.0002919 sec=172.6
+[gpu1]   teacher_seed0 it=2450 loss=0.3702 lr=0.0002927 sec=173.4
+[gpu0]   teacher_seed1 it=2600 loss=0.3717 lr=0.0002915 sec=175.5
+[gpu1]   teacher_seed0 it=2500 loss=0.3627 lr=0.0002923 sec=176.3
+[gpu0]   teacher_seed1 it=2650 loss=0.3749 lr=0.0002911 sec=178.3
+[gpu1]   teacher_seed0 it=2550 loss=0.4966 lr=0.0002919 sec=179.2
+[gpu0]   teacher_seed1 it=2700 loss=0.3628 lr=0.0002907 sec=181.1
+[gpu1]   teacher_seed0 it=2600 loss=0.394 lr=0.0002915 sec=182.2
+[gpu0]   teacher_seed1 it=2750 loss=0.4055 lr=0.0002902 sec=183.8
+[gpu1]   teacher_seed0 it=2650 loss=0.3538 lr=0.0002911 sec=185.1
+[gpu0]   teacher_seed1 it=2800 loss=0.3707 lr=0.0002898 sec=186.7
+[gpu1]   teacher_seed0 it=2700 loss=0.3519 lr=0.0002907 sec=188.1
+[gpu0]   teacher_seed1 it=2850 loss=0.3541 lr=0.0002894 sec=189.5
+[gpu1]   teacher_seed0 it=2750 loss=0.3653 lr=0.0002902 sec=191
+[gpu0]   teacher_seed1 it=2900 loss=0.3517 lr=0.0002889 sec=192.2
+[gpu1]   teacher_seed0 it=2800 loss=0.3748 lr=0.0002898 sec=194
+[gpu0]   teacher_seed1 it=2950 loss=0.341 lr=0.0002885 sec=195
+[gpu1]   teacher_seed0 it=2850 loss=0.3406 lr=0.0002894 sec=196.9
+[gpu0]   teacher_seed1 it=3000 loss=0.3414 lr=0.000288 sec=197.8 val_ap_MA=0.9529 val_ap_HE=0.8146 val_ap_EX=0.8392 val_ap_SE=nan val_score=0.8689
+[gpu1]   teacher_seed0 it=2900 loss=0.3509 lr=0.0002889 sec=199.8
+[gpu0]   teacher_seed1 it=3050 loss=0.3535 lr=0.0002875 sec=202.3
+[gpu1]   teacher_seed0 it=2950 loss=0.3459 lr=0.0002885 sec=202.7
+[gpu0]   teacher_seed1 it=3100 loss=0.3652 lr=0.000287 sec=205.1
+[gpu0]   teacher_seed1 it=3150 loss=0.3777 lr=0.0002865 sec=207.9
+[gpu1]   teacher_seed0 it=3000 loss=0.3555 lr=0.000288 sec=205.7 val_ap_MA=0.9664 val_ap_HE=0.8776 val_ap_EX=0.8662 val_ap_SE=nan val_score=0.9034
+[gpu0]   teacher_seed1 it=3200 loss=0.3426 lr=0.000286 sec=210.7
+[gpu1]   teacher_seed0 it=3050 loss=0.3812 lr=0.0002875 sec=210.9
+[gpu0]   teacher_seed1 it=3250 loss=0.3339 lr=0.0002855 sec=213.5
+[gpu1]   teacher_seed0 it=3100 loss=0.4212 lr=0.000287 sec=213.9
+[gpu0]   teacher_seed1 it=3300 loss=0.3369 lr=0.000285 sec=216.4
+[gpu1]   teacher_seed0 it=3150 loss=0.3459 lr=0.0002865 sec=216.8
+[gpu0]   teacher_seed1 it=3350 loss=0.3338 lr=0.0002845 sec=219.1
+[gpu1]   teacher_seed0 it=3200 loss=0.3708 lr=0.000286 sec=219.7
+[gpu0]   teacher_seed1 it=3400 loss=0.3427 lr=0.0002839 sec=221.9
+[gpu1]   teacher_seed0 it=3250 loss=0.352 lr=0.0002855 sec=222.7
+[gpu0]   teacher_seed1 it=3450 loss=0.3357 lr=0.0002834 sec=224.7
+[gpu1]   teacher_seed0 it=3300 loss=0.3343 lr=0.000285 sec=225.7
+[gpu0]   teacher_seed1 it=3500 loss=0.3476 lr=0.0002828 sec=227.5
+[gpu1]   teacher_seed0 it=3350 loss=0.3313 lr=0.0002845 sec=228.7
+[gpu0]   teacher_seed1 it=3550 loss=0.351 lr=0.0002822 sec=230.3
+[gpu1]   teacher_seed0 it=3400 loss=0.3627 lr=0.0002839 sec=231.7
+[gpu0]   teacher_seed1 it=3600 loss=0.3622 lr=0.0002817 sec=233.1
+[gpu1]   teacher_seed0 it=3450 loss=0.3457 lr=0.0002834 sec=234.7
+[gpu0]   teacher_seed1 it=3650 loss=0.3518 lr=0.0002811 sec=235.9
+[gpu1]   teacher_seed0 it=3500 loss=0.3463 lr=0.0002828 sec=237.6
+[gpu0]   teacher_seed1 it=3700 loss=0.35 lr=0.0002805 sec=238.6
+[gpu1]   teacher_seed0 it=3550 loss=0.3422 lr=0.0002822 sec=240.6
+[gpu0]   teacher_seed1 it=3750 loss=0.3675 lr=0.0002799 sec=241.4
+[gpu1]   teacher_seed0 it=3600 loss=0.3667 lr=0.0002817 sec=243.6
+[gpu0]   teacher_seed1 it=3800 loss=0.3389 lr=0.0002793 sec=244.2
+[gpu1]   teacher_seed0 it=3650 loss=0.3867 lr=0.0002811 sec=246.6
+[gpu0]   teacher_seed1 it=3850 loss=0.3396 lr=0.0002787 sec=247
+[gpu1]   teacher_seed0 it=3700 loss=0.3431 lr=0.0002805 sec=249.6
+[gpu0]   teacher_seed1 it=3900 loss=0.347 lr=0.000278 sec=249.8
+[gpu1]   teacher_seed0 it=3750 loss=0.3373 lr=0.0002799 sec=252.5
+[gpu0]   teacher_seed1 it=3950 loss=0.3745 lr=0.0002774 sec=252.7
+[gpu1]   teacher_seed0 it=3800 loss=0.3357 lr=0.0002793 sec=255.6
+[gpu0]   teacher_seed1 it=4000 loss=0.3546 lr=0.0002768 sec=255.5 val_ap_MA=0.9806 val_ap_HE=0.8944 val_ap_EX=0.8997 val_ap_SE=nan val_score=0.9249
+[gpu1]   teacher_seed0 it=3850 loss=0.3511 lr=0.0002787 sec=258.6
+[gpu0]   teacher_seed1 it=4050 loss=0.3213 lr=0.0002761 sec=260.5
+[gpu1]   teacher_seed0 it=3900 loss=0.3581 lr=0.000278 sec=261.4
+[gpu0]   teacher_seed1 it=4100 loss=0.4011 lr=0.0002755 sec=263.3
+[gpu1]   teacher_seed0 it=3950 loss=0.3505 lr=0.0002774 sec=264.4
+[gpu0]   teacher_seed1 it=4150 loss=0.3638 lr=0.0002748 sec=266
+[gpu0]   teacher_seed1 it=4200 loss=0.3669 lr=0.0002741 sec=268.8
+[gpu1]   teacher_seed0 it=4000 loss=0.3466 lr=0.0002768 sec=267.4 val_ap_MA=0.964 val_ap_HE=0.8734 val_ap_EX=0.8353 val_ap_SE=nan val_score=0.8909
+[gpu0]   teacher_seed1 it=4250 loss=0.3155 lr=0.0002734 sec=271.6
+[gpu1]   teacher_seed0 it=4050 loss=0.3999 lr=0.0002761 sec=272.3
+[gpu0]   teacher_seed1 it=4300 loss=0.3739 lr=0.0002727 sec=274.3
+[gpu1]   teacher_seed0 it=4100 loss=0.345 lr=0.0002755 sec=275.3
+[gpu0]   teacher_seed1 it=4350 loss=0.3588 lr=0.000272 sec=277
+[gpu1]   teacher_seed0 it=4150 loss=0.3183 lr=0.0002748 sec=278.2
+[gpu0]   teacher_seed1 it=4400 loss=0.3214 lr=0.0002713 sec=279.8
+[gpu1]   teacher_seed0 it=4200 loss=0.3301 lr=0.0002741 sec=281.2
+[gpu0]   teacher_seed1 it=4450 loss=0.3439 lr=0.0002706 sec=282.6
+[gpu1]   teacher_seed0 it=4250 loss=0.3277 lr=0.0002734 sec=284.1
+[gpu0]   teacher_seed1 it=4500 loss=0.3199 lr=0.0002699 sec=285.4
+[gpu1]   teacher_seed0 it=4300 loss=0.2552 lr=0.0002727 sec=287.1
+[gpu0]   teacher_seed1 it=4550 loss=0.3078 lr=0.0002692 sec=288.2
+[gpu1]   teacher_seed0 it=4350 loss=0.1751 lr=0.000272 sec=289.9
+[gpu0]   teacher_seed1 it=4600 loss=0.1328 lr=0.0002684 sec=290.9
+[gpu1]   teacher_seed0 it=4400 loss=0.1235 lr=0.0002713 sec=292.9
+[gpu0]   teacher_seed1 it=4650 loss=0.1489 lr=0.0002677 sec=293.8
+[gpu1]   teacher_seed0 it=4450 loss=0.1151 lr=0.0002706 sec=295.9
+[gpu0]   teacher_seed1 it=4700 loss=0.1686 lr=0.0002669 sec=296.5
+[gpu1]   teacher_seed0 it=4500 loss=0.1325 lr=0.0002699 sec=298.9
+[gpu0]   teacher_seed1 it=4750 loss=0.09845 lr=0.0002662 sec=299.3
+[gpu1]   teacher_seed0 it=4550 loss=0.1249 lr=0.0002692 sec=301.9
+[gpu0]   teacher_seed1 it=4800 loss=0.1118 lr=0.0002654 sec=302
+[gpu1]   teacher_seed0 it=4600 loss=0.1291 lr=0.0002684 sec=304.8
+[gpu0]   teacher_seed1 it=4850 loss=0.08787 lr=0.0002646 sec=304.8
+[gpu0]   teacher_seed1 it=4900 loss=0.1021 lr=0.0002638 sec=307.6
+[gpu1]   teacher_seed0 it=4650 loss=0.09916 lr=0.0002677 sec=307.7
+[gpu0]   teacher_seed1 it=4950 loss=0.08225 lr=0.0002631 sec=310.5
+[gpu1]   teacher_seed0 it=4700 loss=0.07718 lr=0.0002669 sec=310.7
+[gpu1]   teacher_seed0 it=4750 loss=0.09302 lr=0.0002662 sec=313.6
+[gpu0]   teacher_seed1 it=5000 loss=0.1001 lr=0.0002623 sec=313.3 val_ap_MA=0.9522 val_ap_HE=0.8395 val_ap_EX=0.8686 val_ap_SE=nan val_score=0.8868
+[gpu1]   teacher_seed0 it=4800 loss=0.07279 lr=0.0002654 sec=316.5
+[gpu0]   teacher_seed1 it=5050 loss=0.1283 lr=0.0002615 sec=317.8
+[gpu1]   teacher_seed0 it=4850 loss=0.08879 lr=0.0002646 sec=319.4
+[gpu0]   teacher_seed1 it=5100 loss=0.08378 lr=0.0002606 sec=320.6
+[gpu1]   teacher_seed0 it=4900 loss=0.08408 lr=0.0002638 sec=322.4
+[gpu0]   teacher_seed1 it=5150 loss=0.08679 lr=0.0002598 sec=323.4
+[gpu1]   teacher_seed0 it=4950 loss=0.1476 lr=0.0002631 sec=325.3
+[gpu0]   teacher_seed1 it=5200 loss=0.08859 lr=0.000259 sec=326.3
+[gpu0]   teacher_seed1 it=5250 loss=0.1078 lr=0.0002582 sec=329.1
+[gpu1]   teacher_seed0 it=5000 loss=0.118 lr=0.0002623 sec=328.3 val_ap_MA=0.9595 val_ap_HE=0.8676 val_ap_EX=0.8714 val_ap_SE=nan val_score=0.8995
+[gpu0]   teacher_seed1 it=5300 loss=0.1113 lr=0.0002573 sec=331.9
+[gpu1]   teacher_seed0 it=5050 loss=0.1329 lr=0.0002615 sec=333.2
+[gpu0]   teacher_seed1 it=5350 loss=0.08762 lr=0.0002565 sec=334.7
+[gpu1]   teacher_seed0 it=5100 loss=0.1257 lr=0.0002606 sec=336.2
+[gpu0]   teacher_seed1 it=5400 loss=0.07604 lr=0.0002556 sec=337.5
+[gpu1]   teacher_seed0 it=5150 loss=0.07544 lr=0.0002598 sec=339.3
+[gpu0]   teacher_seed1 it=5450 loss=0.08064 lr=0.0002548 sec=340.4
+[gpu1]   teacher_seed0 it=5200 loss=0.09886 lr=0.000259 sec=342.3
+[gpu0]   teacher_seed1 it=5500 loss=0.08239 lr=0.0002539 sec=343.2
+[gpu1]   teacher_seed0 it=5250 loss=0.1185 lr=0.0002582 sec=345.2
+[gpu0]   teacher_seed1 it=5550 loss=0.09924 lr=0.000253 sec=346
+[gpu1]   teacher_seed0 it=5300 loss=0.0832 lr=0.0002573 sec=348.2
+[gpu0]   teacher_seed1 it=5600 loss=0.08131 lr=0.0002521 sec=348.7
+[gpu1]   teacher_seed0 it=5350 loss=0.07823 lr=0.0002565 sec=351.2
+[gpu0]   teacher_seed1 it=5650 loss=0.08705 lr=0.0002512 sec=351.6
+[gpu1]   teacher_seed0 it=5400 loss=0.07263 lr=0.0002556 sec=354.2
+[gpu0]   teacher_seed1 it=5700 loss=0.09445 lr=0.0002504 sec=354.3
+[gpu1]   teacher_seed0 it=5450 loss=0.07878 lr=0.0002548 sec=357
+[gpu0]   teacher_seed1 it=5750 loss=0.08544 lr=0.0002495 sec=357.1
+[gpu0]   teacher_seed1 it=5800 loss=0.09839 lr=0.0002485 sec=359.8
+[gpu1]   teacher_seed0 it=5500 loss=0.07767 lr=0.0002539 sec=359.9
+[gpu0]   teacher_seed1 it=5850 loss=0.07261 lr=0.0002476 sec=362.7
+[gpu1]   teacher_seed0 it=5550 loss=0.07442 lr=0.000253 sec=362.8
+[gpu0]   teacher_seed1 it=5900 loss=0.07668 lr=0.0002467 sec=365.4
+[gpu1]   teacher_seed0 it=5600 loss=0.1068 lr=0.0002521 sec=365.8
+[gpu0]   teacher_seed1 it=5950 loss=0.1096 lr=0.0002458 sec=368.2
+[gpu1]   teacher_seed0 it=5650 loss=0.08826 lr=0.0002512 sec=368.8
+[gpu1]   teacher_seed0 it=5700 loss=0.09016 lr=0.0002504 sec=371.7
+[gpu0]   teacher_seed1 it=6000 loss=0.1592 lr=0.0002448 sec=371 val_ap_MA=0.9632 val_ap_HE=0.8624 val_ap_EX=0.886 val_ap_SE=nan val_score=0.9039
+[gpu1]   teacher_seed0 it=5750 loss=0.0808 lr=0.0002495 sec=374.6
+[gpu0]   teacher_seed1 it=6050 loss=0.1043 lr=0.0002439 sec=375.4
+[gpu1]   teacher_seed0 it=5800 loss=0.09943 lr=0.0002485 sec=377.6
+[gpu0]   teacher_seed1 it=6100 loss=0.08201 lr=0.000243 sec=378.2
+[gpu1]   teacher_seed0 it=5850 loss=0.07222 lr=0.0002476 sec=380.6
+[gpu0]   teacher_seed1 it=6150 loss=0.08875 lr=0.000242 sec=381.1
+[gpu1]   teacher_seed0 it=5900 loss=0.09724 lr=0.0002467 sec=383.5
+[gpu0]   teacher_seed1 it=6200 loss=0.08892 lr=0.0002411 sec=383.9
+[gpu1]   teacher_seed0 it=5950 loss=0.08869 lr=0.0002458 sec=386.5
+[gpu0]   teacher_seed1 it=6250 loss=0.1148 lr=0.0002401 sec=386.6
+[gpu0]   teacher_seed1 it=6300 loss=0.1175 lr=0.0002391 sec=389.5
+[gpu1]   teacher_seed0 it=6000 loss=0.07186 lr=0.0002448 sec=389.5 val_ap_MA=0.9604 val_ap_HE=0.8481 val_ap_EX=0.8713 val_ap_SE=nan val_score=0.8933
+[gpu0]   teacher_seed1 it=6350 loss=0.08256 lr=0.0002381 sec=392.5
+[gpu1]   teacher_seed0 it=6050 loss=0.08215 lr=0.0002439 sec=394.3
+[gpu0]   teacher_seed1 it=6400 loss=0.06936 lr=0.0002372 sec=395.3
+[gpu1]   teacher_seed0 it=6100 loss=0.08141 lr=0.000243 sec=397.3
+[gpu0]   teacher_seed1 it=6450 loss=0.1153 lr=0.0002362 sec=398.2
+[gpu1]   teacher_seed0 it=6150 loss=0.09551 lr=0.000242 sec=400.3
+[gpu0]   teacher_seed1 it=6500 loss=0.08067 lr=0.0002352 sec=401
+[gpu1]   teacher_seed0 it=6200 loss=0.06811 lr=0.0002411 sec=403.3
+[gpu0]   teacher_seed1 it=6550 loss=0.06643 lr=0.0002342 sec=403.7
+[gpu1]   teacher_seed0 it=6250 loss=0.07525 lr=0.0002401 sec=406.3
+[gpu0]   teacher_seed1 it=6600 loss=0.08698 lr=0.0002332 sec=406.5
+[gpu1]   teacher_seed0 it=6300 loss=0.09117 lr=0.0002391 sec=409.3
+[gpu0]   teacher_seed1 it=6650 loss=0.06872 lr=0.0002322 sec=409.4
+[gpu0]   teacher_seed1 it=6700 loss=0.0766 lr=0.0002312 sec=412.2
+[gpu1]   teacher_seed0 it=6350 loss=0.08024 lr=0.0002381 sec=412.3
+[gpu0]   teacher_seed1 it=6750 loss=0.09532 lr=0.0002301 sec=415
+[gpu1]   teacher_seed0 it=6400 loss=0.07359 lr=0.0002372 sec=415.3
+[gpu0]   teacher_seed1 it=6800 loss=0.08398 lr=0.0002291 sec=417.8
+[gpu1]   teacher_seed0 it=6450 loss=0.1057 lr=0.0002362 sec=418.2
+[gpu0]   teacher_seed1 it=6850 loss=0.08208 lr=0.0002281 sec=420.6
+[gpu1]   teacher_seed0 it=6500 loss=0.06755 lr=0.0002352 sec=421.1
+[gpu0]   teacher_seed1 it=6900 loss=0.08894 lr=0.0002271 sec=423.3
+[gpu1]   teacher_seed0 it=6550 loss=0.09862 lr=0.0002342 sec=424.1
+[gpu0]   teacher_seed1 it=6950 loss=0.09067 lr=0.000226 sec=426
+[gpu1]   teacher_seed0 it=6600 loss=0.06588 lr=0.0002332 sec=427.1
+[gpu1]   teacher_seed0 it=6650 loss=0.08236 lr=0.0002322 sec=430.1
+[gpu0]   teacher_seed1 it=7000 loss=0.08863 lr=0.000225 sec=428.8 val_ap_MA=0.9639 val_ap_HE=0.8645 val_ap_EX=0.8829 val_ap_SE=nan val_score=0.9038
+[gpu1]   teacher_seed0 it=6700 loss=0.105 lr=0.0002312 sec=433.1
+[gpu0]   teacher_seed1 it=7050 loss=0.0726 lr=0.0002239 sec=433.3
+[gpu0]   teacher_seed1 it=7100 loss=0.08667 lr=0.0002229 sec=436
+[gpu1]   teacher_seed0 it=6750 loss=0.08372 lr=0.0002301 sec=436.1
+[gpu0]   teacher_seed1 it=7150 loss=0.0947 lr=0.0002218 sec=438.8
+[gpu1]   teacher_seed0 it=6800 loss=0.07773 lr=0.0002291 sec=439
+[gpu0]   teacher_seed1 it=7200 loss=0.1069 lr=0.0002208 sec=441.6
+[gpu1]   teacher_seed0 it=6850 loss=0.1709 lr=0.0002281 sec=442
+[gpu0]   teacher_seed1 it=7250 loss=0.07661 lr=0.0002197 sec=444.3
+[gpu1]   teacher_seed0 it=6900 loss=0.09535 lr=0.0002271 sec=444.9
+[gpu0]   teacher_seed1 it=7300 loss=0.07496 lr=0.0002186 sec=447.1
+[gpu1]   teacher_seed0 it=6950 loss=0.07029 lr=0.000226 sec=447.9
+[gpu0]   teacher_seed1 it=7350 loss=0.08006 lr=0.0002175 sec=449.9
+[gpu0]   teacher_seed1 it=7400 loss=0.08038 lr=0.0002165 sec=452.7
+[gpu1]   teacher_seed0 it=7000 loss=0.07816 lr=0.000225 sec=450.9 val_ap_MA=0.9786 val_ap_HE=0.9028 val_ap_EX=0.9128 val_ap_SE=nan val_score=0.9314
+[gpu0]   teacher_seed1 it=7450 loss=0.07941 lr=0.0002154 sec=455.5
+[gpu1]   teacher_seed0 it=7050 loss=0.08391 lr=0.0002239 sec=456.1
+[gpu0]   teacher_seed1 it=7500 loss=0.05351 lr=0.0002143 sec=458.3
+[gpu1]   teacher_seed0 it=7100 loss=0.08039 lr=0.0002229 sec=459.1
+[gpu0]   teacher_seed1 it=7550 loss=0.09038 lr=0.0002132 sec=461.1
+[gpu1]   teacher_seed0 it=7150 loss=0.07083 lr=0.0002218 sec=462.1
+[gpu0]   teacher_seed1 it=7600 loss=0.08948 lr=0.0002121 sec=463.7
+[gpu1]   teacher_seed0 it=7200 loss=0.1147 lr=0.0002208 sec=464.9
+[gpu0]   teacher_seed1 it=7650 loss=0.07369 lr=0.000211 sec=466.3
+[gpu1]   teacher_seed0 it=7250 loss=0.0655 lr=0.0002197 sec=468
+[gpu0]   teacher_seed1 it=7700 loss=0.101 lr=0.0002099 sec=469.3
+[gpu1]   teacher_seed0 it=7300 loss=0.07387 lr=0.0002186 sec=470.9
+[gpu0]   teacher_seed1 it=7750 loss=0.07551 lr=0.0002088 sec=472.2
+[gpu1]   teacher_seed0 it=7350 loss=0.08987 lr=0.0002175 sec=473.8
+[gpu0]   teacher_seed1 it=7800 loss=0.08627 lr=0.0002077 sec=475
+[gpu1]   teacher_seed0 it=7400 loss=0.1075 lr=0.0002165 sec=476.9
+[gpu0]   teacher_seed1 it=7850 loss=0.06398 lr=0.0002065 sec=477.9
+[gpu1]   teacher_seed0 it=7450 loss=0.09504 lr=0.0002154 sec=479.9
+[gpu0]   teacher_seed1 it=7900 loss=0.07217 lr=0.0002054 sec=480.7
+[gpu1]   teacher_seed0 it=7500 loss=0.1061 lr=0.0002143 sec=482.8
+[gpu0]   teacher_seed1 it=7950 loss=0.0971 lr=0.0002043 sec=483.5
+[gpu1]   teacher_seed0 it=7550 loss=0.0803 lr=0.0002132 sec=485.7
+[gpu0]   teacher_seed1 it=8000 loss=0.08658 lr=0.0002032 sec=486.4 val_ap_MA=0.8987 val_ap_HE=0.7797 val_ap_EX=0.8183 val_ap_SE=nan val_score=0.8322
+[gpu1]   teacher_seed0 it=7600 loss=0.08382 lr=0.0002121 sec=488.6
+[gpu0]   teacher_seed1 it=8050 loss=0.07206 lr=0.000202 sec=490.9
+[gpu1]   teacher_seed0 it=7650 loss=0.07905 lr=0.000211 sec=491.6
+[gpu0]   teacher_seed1 it=8100 loss=0.07742 lr=0.0002009 sec=493.7
+[gpu1]   teacher_seed0 it=7700 loss=0.07422 lr=0.0002099 sec=494.6
+[gpu0]   teacher_seed1 it=8150 loss=0.07681 lr=0.0001998 sec=496.5
+[gpu1]   teacher_seed0 it=7750 loss=0.07332 lr=0.0002088 sec=497.5
+[gpu0]   teacher_seed1 it=8200 loss=0.08554 lr=0.0001986 sec=499.3
+[gpu1]   teacher_seed0 it=7800 loss=0.1288 lr=0.0002077 sec=500.5
+[gpu0]   teacher_seed1 it=8250 loss=0.07358 lr=0.0001975 sec=502.1
+[gpu1]   teacher_seed0 it=7850 loss=0.07766 lr=0.0002065 sec=503.4
+[gpu0]   teacher_seed1 it=8300 loss=0.07187 lr=0.0001963 sec=504.9
+[gpu1]   teacher_seed0 it=7900 loss=0.07679 lr=0.0002054 sec=506.3
+[gpu0]   teacher_seed1 it=8350 loss=0.06601 lr=0.0001952 sec=507.7
+[gpu1]   teacher_seed0 it=7950 loss=0.09182 lr=0.0002043 sec=509.3
+[gpu0]   teacher_seed1 it=8400 loss=0.08347 lr=0.000194 sec=510.6
+[gpu0]   teacher_seed1 it=8450 loss=0.08756 lr=0.0001929 sec=513.4
+[gpu1]   teacher_seed0 it=8000 loss=0.0744 lr=0.0002032 sec=512.2 val_ap_MA=0.9764 val_ap_HE=0.9003 val_ap_EX=0.944 val_ap_SE=nan val_score=0.9402
+[gpu0]   teacher_seed1 it=8500 loss=0.05766 lr=0.0001917 sec=516.2
+[gpu1]   teacher_seed0 it=8050 loss=0.08367 lr=0.000202 sec=517.3
+[gpu0]   teacher_seed1 it=8550 loss=0.08136 lr=0.0001905 sec=519.1
+[gpu1]   teacher_seed0 it=8100 loss=0.1212 lr=0.0002009 sec=520.2
+[gpu0]   teacher_seed1 it=8600 loss=0.07661 lr=0.0001894 sec=522
+[gpu1]   teacher_seed0 it=8150 loss=0.0673 lr=0.0001998 sec=523
+[gpu0]   teacher_seed1 it=8650 loss=0.08897 lr=0.0001882 sec=524.8
+[gpu1]   teacher_seed0 it=8200 loss=0.05952 lr=0.0001986 sec=525.8
+[gpu0]   teacher_seed1 it=8700 loss=0.08073 lr=0.000187 sec=527.7
+[gpu1]   teacher_seed0 it=8250 loss=0.05995 lr=0.0001975 sec=528.7
+[gpu0]   teacher_seed1 it=8750 loss=0.06603 lr=0.0001859 sec=530.5
+[gpu1]   teacher_seed0 it=8300 loss=0.0781 lr=0.0001963 sec=531.7
+[gpu0]   teacher_seed1 it=8800 loss=0.09295 lr=0.0001847 sec=533.3
+[gpu1]   teacher_seed0 it=8350 loss=0.07202 lr=0.0001952 sec=534.7
+[gpu0]   teacher_seed1 it=8850 loss=0.0701 lr=0.0001835 sec=536.1
+[gpu1]   teacher_seed0 it=8400 loss=0.06824 lr=0.000194 sec=537.7
+[gpu0]   teacher_seed1 it=8900 loss=0.06235 lr=0.0001823 sec=538.9
+[gpu1]   teacher_seed0 it=8450 loss=0.05908 lr=0.0001929 sec=540.7
+[gpu0]   teacher_seed1 it=8950 loss=0.06863 lr=0.0001812 sec=541.5
+[gpu1]   teacher_seed0 it=8500 loss=0.07284 lr=0.0001917 sec=543.7
+[gpu0]   teacher_seed1 it=9000 loss=0.07221 lr=0.00018 sec=544.3 val_ap_MA=0.9746 val_ap_HE=0.8974 val_ap_EX=0.9355 val_ap_SE=nan val_score=0.9358
+[gpu1]   teacher_seed0 it=8550 loss=0.0878 lr=0.0001905 sec=546.7
+[gpu0]   teacher_seed1 it=9050 loss=0.06791 lr=0.0001788 sec=549
+[gpu1]   teacher_seed0 it=8600 loss=0.08844 lr=0.0001894 sec=549.6
+[gpu0]   teacher_seed1 it=9100 loss=0.07987 lr=0.0001776 sec=551.8
+[gpu1]   teacher_seed0 it=8650 loss=0.105 lr=0.0001882 sec=552.6
+[gpu0]   teacher_seed1 it=9150 loss=0.0661 lr=0.0001764 sec=554.5
+[gpu1]   teacher_seed0 it=8700 loss=0.08158 lr=0.000187 sec=555.2
+[gpu0]   teacher_seed1 it=9200 loss=0.08081 lr=0.0001752 sec=557.5
+[gpu1]   teacher_seed0 it=8750 loss=0.08484 lr=0.0001859 sec=558.4
+[gpu0]   teacher_seed1 it=9250 loss=0.07704 lr=0.000174 sec=560.2
+[gpu1]   teacher_seed0 it=8800 loss=0.05818 lr=0.0001847 sec=561.8
+[gpu0]   teacher_seed1 it=9300 loss=0.09754 lr=0.0001728 sec=563.1
+[gpu1]   teacher_seed0 it=8850 loss=0.09294 lr=0.0001835 sec=565.1
+[gpu0]   teacher_seed1 it=9350 loss=0.07041 lr=0.0001716 sec=565.8
+[gpu1]   teacher_seed0 it=8900 loss=0.07376 lr=0.0001823 sec=568.3
+[gpu0]   teacher_seed1 it=9400 loss=0.07686 lr=0.0001705 sec=568.5
+[gpu0]   teacher_seed1 it=9450 loss=0.06446 lr=0.0001693 sec=571.3
+[gpu1]   teacher_seed0 it=8950 loss=0.0696 lr=0.0001812 sec=571.5
+[gpu0]   teacher_seed1 it=9500 loss=0.09386 lr=0.0001681 sec=574.1
+[gpu1]   teacher_seed0 it=9000 loss=0.06851 lr=0.00018 sec=574 val_ap_MA=0.9307 val_ap_HE=0.8455 val_ap_EX=0.8792 val_ap_SE=nan val_score=0.8851
+[gpu0]   teacher_seed1 it=9550 loss=0.07286 lr=0.0001669 sec=576.9
+[gpu1]   teacher_seed0 it=9050 loss=0.0671 lr=0.0001788 sec=579
+[gpu0]   teacher_seed1 it=9600 loss=0.07317 lr=0.0001657 sec=579.6
+[gpu1]   teacher_seed0 it=9100 loss=0.09087 lr=0.0001776 sec=582
+[gpu0]   teacher_seed1 it=9650 loss=0.07548 lr=0.0001645 sec=582.3
+[gpu1]   teacher_seed0 it=9150 loss=0.08651 lr=0.0001764 sec=584.9
+[gpu0]   teacher_seed1 it=9700 loss=0.07161 lr=0.0001632 sec=585.1
+[gpu1]   teacher_seed0 it=9200 loss=0.09837 lr=0.0001752 sec=587.8
+[gpu0]   teacher_seed1 it=9750 loss=0.07724 lr=0.000162 sec=587.9
+[gpu0]   teacher_seed1 it=9800 loss=0.1259 lr=0.0001608 sec=590.7
+[gpu1]   teacher_seed0 it=9250 loss=0.06735 lr=0.000174 sec=590.7
+[gpu0]   teacher_seed1 it=9850 loss=0.07269 lr=0.0001596 sec=593.5
+[gpu1]   teacher_seed0 it=9300 loss=0.07623 lr=0.0001728 sec=593.7
+[gpu0]   teacher_seed1 it=9900 loss=0.07887 lr=0.0001584 sec=596.3
+[gpu1]   teacher_seed0 it=9350 loss=0.1072 lr=0.0001716 sec=596.6
+[gpu0]   teacher_seed1 it=9950 loss=0.07959 lr=0.0001572 sec=599
+[gpu1]   teacher_seed0 it=9400 loss=0.0671 lr=0.0001705 sec=599.5
+[gpu1]   teacher_seed0 it=9450 loss=0.08482 lr=0.0001693 sec=602.5
+[gpu0]   teacher_seed1 it=10000 loss=0.07954 lr=0.000156 sec=601.8 val_ap_MA=0.9592 val_ap_HE=0.8887 val_ap_EX=0.9306 val_ap_SE=nan val_score=0.9262
+[gpu1]   teacher_seed0 it=9500 loss=0.08232 lr=0.0001681 sec=605.5
+[gpu0]   teacher_seed1 it=10050 loss=0.08503 lr=0.0001548 sec=606.4
+[gpu1]   teacher_seed0 it=9550 loss=0.08275 lr=0.0001669 sec=608.1
+[gpu0]   teacher_seed1 it=10100 loss=0.0812 lr=0.0001536 sec=608.9
+[gpu1]   teacher_seed0 it=9600 loss=0.06436 lr=0.0001657 sec=611.1
+[gpu0]   teacher_seed1 it=10150 loss=0.1022 lr=0.0001524 sec=611.7
+[gpu1]   teacher_seed0 it=9650 loss=0.06534 lr=0.0001645 sec=614.2
+[gpu0]   teacher_seed1 it=10200 loss=0.0697 lr=0.0001512 sec=614.4
+[gpu1]   teacher_seed0 it=9700 loss=0.07653 lr=0.0001632 sec=617.1
+[gpu0]   teacher_seed1 it=10250 loss=0.07661 lr=0.00015 sec=617.3
+[gpu1]   teacher_seed0 it=9750 loss=0.08901 lr=0.000162 sec=620.1
+[gpu0]   teacher_seed1 it=10300 loss=0.08951 lr=0.0001488 sec=620.1
+[gpu0]   teacher_seed1 it=10350 loss=0.07464 lr=0.0001476 sec=622.9
+[gpu1]   teacher_seed0 it=9800 loss=0.09289 lr=0.0001608 sec=623.1
+[gpu0]   teacher_seed1 it=10400 loss=0.09471 lr=0.0001464 sec=625.6
+[gpu1]   teacher_seed0 it=9850 loss=0.06888 lr=0.0001596 sec=626.1
+[gpu0]   teacher_seed1 it=10450 loss=0.07602 lr=0.0001451 sec=628.5
+[gpu1]   teacher_seed0 it=9900 loss=0.09038 lr=0.0001584 sec=629
+[gpu0]   teacher_seed1 it=10500 loss=0.078 lr=0.0001439 sec=631.3
+[gpu1]   teacher_seed0 it=9950 loss=0.08903 lr=0.0001572 sec=631.9
+[gpu0]   teacher_seed1 it=10550 loss=0.06095 lr=0.0001427 sec=634.1
+[gpu1]   teacher_seed0 it=10000 loss=0.07277 lr=0.000156 sec=634.9 val_ap_MA=0.9639 val_ap_HE=0.8699 val_ap_EX=0.9086 val_ap_SE=nan val_score=0.9141
+[gpu0]   teacher_seed1 it=10600 loss=0.06639 lr=0.0001415 sec=637
+[gpu1]   teacher_seed0 it=10050 loss=0.06309 lr=0.0001548 sec=639.8
+[gpu0]   teacher_seed1 it=10650 loss=0.0765 lr=0.0001403 sec=639.8
+[gpu0]   teacher_seed1 it=10700 loss=0.07646 lr=0.0001391 sec=642.5
+[gpu1]   teacher_seed0 it=10100 loss=0.1297 lr=0.0001536 sec=642.9
+[gpu0]   teacher_seed1 it=10750 loss=0.1009 lr=0.0001379 sec=645.4
+[gpu1]   teacher_seed0 it=10150 loss=0.06491 lr=0.0001524 sec=645.8
+[gpu0]   teacher_seed1 it=10800 loss=0.08296 lr=0.0001367 sec=648.2
+[gpu1]   teacher_seed0 it=10200 loss=0.0822 lr=0.0001512 sec=648.9
+[gpu0]   teacher_seed1 it=10850 loss=0.06827 lr=0.0001355 sec=651
+[gpu1]   teacher_seed0 it=10250 loss=0.08365 lr=0.00015 sec=651.9
+[gpu0]   teacher_seed1 it=10900 loss=0.05608 lr=0.0001343 sec=653.8
+[gpu1]   teacher_seed0 it=10300 loss=0.06053 lr=0.0001488 sec=654.9
+[gpu0]   teacher_seed1 it=10950 loss=0.1521 lr=0.0001331 sec=656.7
+[gpu1]   teacher_seed0 it=10350 loss=0.07515 lr=0.0001476 sec=657.8
+[gpu1]   teacher_seed0 it=10400 loss=0.08866 lr=0.0001464 sec=660.8
+[gpu0]   teacher_seed1 it=11000 loss=0.06313 lr=0.0001319 sec=659.5 val_ap_MA=0.969 val_ap_HE=0.885 val_ap_EX=0.9305 val_ap_SE=nan val_score=0.9282
+[gpu1]   teacher_seed0 it=10450 loss=0.06924 lr=0.0001451 sec=663.7
+[gpu0]   teacher_seed1 it=11050 loss=0.104 lr=0.0001307 sec=663.9
+[gpu0]   teacher_seed1 it=11100 loss=0.06692 lr=0.0001295 sec=666.7
+[gpu1]   teacher_seed0 it=10500 loss=0.07605 lr=0.0001439 sec=666.7
+[gpu0]   teacher_seed1 it=11150 loss=0.08525 lr=0.0001283 sec=669.5
+[gpu1]   teacher_seed0 it=10550 loss=0.08382 lr=0.0001427 sec=669.6
+[gpu0]   teacher_seed1 it=11200 loss=0.06444 lr=0.0001271 sec=672.3
+[gpu1]   teacher_seed0 it=10600 loss=0.06734 lr=0.0001415 sec=672.7
+[gpu0]   teacher_seed1 it=11250 loss=0.07522 lr=0.0001259 sec=675.1
+[gpu1]   teacher_seed0 it=10650 loss=0.07345 lr=0.0001403 sec=675.7
+[gpu0]   teacher_seed1 it=11300 loss=0.07509 lr=0.0001247 sec=677.9
+[gpu1]   teacher_seed0 it=10700 loss=0.08184 lr=0.0001391 sec=678.6
+[gpu0]   teacher_seed1 it=11350 loss=0.09782 lr=0.0001235 sec=680.7
+[gpu1]   teacher_seed0 it=10750 loss=0.0707 lr=0.0001379 sec=681.5
+[gpu0]   teacher_seed1 it=11400 loss=0.07018 lr=0.0001223 sec=683.5
+[gpu1]   teacher_seed0 it=10800 loss=0.06912 lr=0.0001367 sec=684.5
+[gpu0]   teacher_seed1 it=11450 loss=0.06839 lr=0.0001212 sec=686.4
+[gpu1]   teacher_seed0 it=10850 loss=0.1146 lr=0.0001355 sec=687.5
+[gpu0]   teacher_seed1 it=11500 loss=0.07053 lr=0.00012 sec=689.1
+[gpu1]   teacher_seed0 it=10900 loss=0.08272 lr=0.0001343 sec=690.4
+[gpu0]   teacher_seed1 it=11550 loss=0.07786 lr=0.0001188 sec=691.9
+[gpu1]   teacher_seed0 it=10950 loss=0.06193 lr=0.0001331 sec=693.4
+[gpu0]   teacher_seed1 it=11600 loss=0.07985 lr=0.0001176 sec=694.7
+[gpu0]   teacher_seed1 it=11650 loss=0.07023 lr=0.0001164 sec=697.5
+[gpu1]   teacher_seed0 it=11000 loss=0.09219 lr=0.0001319 sec=696.4 val_ap_MA=0.973 val_ap_HE=0.9102 val_ap_EX=0.9376 val_ap_SE=nan val_score=0.9402
+[gpu0]   teacher_seed1 it=11700 loss=0.06716 lr=0.0001153 sec=700.3
+[gpu1]   teacher_seed0 it=11050 loss=0.07212 lr=0.0001307 sec=701.6
+[gpu0]   teacher_seed1 it=11750 loss=0.05594 lr=0.0001141 sec=703.1
+[gpu1]   teacher_seed0 it=11100 loss=0.07174 lr=0.0001295 sec=704.5
+[gpu0]   teacher_seed1 it=11800 loss=0.06907 lr=0.0001129 sec=705.9
+[gpu1]   teacher_seed0 it=11150 loss=0.1115 lr=0.0001283 sec=707.5
+[gpu0]   teacher_seed1 it=11850 loss=0.06199 lr=0.0001117 sec=708.7
+[gpu1]   teacher_seed0 it=11200 loss=0.08389 lr=0.0001271 sec=710.4
+[gpu0]   teacher_seed1 it=11900 loss=0.09202 lr=0.0001106 sec=711.5
+[gpu1]   teacher_seed0 it=11250 loss=0.06499 lr=0.0001259 sec=713.4
+[gpu0]   teacher_seed1 it=11950 loss=0.08988 lr=0.0001094 sec=714.3
+[gpu1]   teacher_seed0 it=11300 loss=0.06455 lr=0.0001247 sec=716.3
+[gpu0]   teacher_seed1 it=12000 loss=0.09643 lr=0.0001082 sec=717.1 val_ap_MA=0.9683 val_ap_HE=0.9051 val_ap_EX=0.9164 val_ap_SE=nan val_score=0.9299
+[gpu1]   teacher_seed0 it=11350 loss=0.06143 lr=0.0001235 sec=719.2
+[gpu0]   teacher_seed1 it=12050 loss=0.08901 lr=0.0001071 sec=721.4
+[gpu1]   teacher_seed0 it=11400 loss=0.1098 lr=0.0001223 sec=722.2
+[gpu0]   teacher_seed1 it=12100 loss=0.07228 lr=0.0001059 sec=724.2
+[gpu1]   teacher_seed0 it=11450 loss=0.07168 lr=0.0001212 sec=725.1
+[gpu0]   teacher_seed1 it=12150 loss=0.07337 lr=0.0001048 sec=726.9
+[gpu1]   teacher_seed0 it=11500 loss=0.08581 lr=0.00012 sec=728.1
+[gpu0]   teacher_seed1 it=12200 loss=0.06375 lr=0.0001036 sec=729.7
+[gpu1]   teacher_seed0 it=11550 loss=0.07269 lr=0.0001188 sec=731
+[gpu0]   teacher_seed1 it=12250 loss=0.0622 lr=0.0001025 sec=732.5
+[gpu1]   teacher_seed0 it=11600 loss=0.07342 lr=0.0001176 sec=733.9
+[gpu0]   teacher_seed1 it=12300 loss=0.065 lr=0.0001013 sec=735.2
+[gpu1]   teacher_seed0 it=11650 loss=0.06973 lr=0.0001164 sec=737
+[gpu0]   teacher_seed1 it=12350 loss=0.07478 lr=0.0001002 sec=738
+[gpu1]   teacher_seed0 it=11700 loss=0.09449 lr=0.0001153 sec=740
+[gpu0]   teacher_seed1 it=12400 loss=0.0692 lr=9.905e-05 sec=740.8
+[gpu1]   teacher_seed0 it=11750 loss=0.07238 lr=0.0001141 sec=743
+[gpu0]   teacher_seed1 it=12450 loss=0.07002 lr=9.792e-05 sec=743.6
+[gpu1]   teacher_seed0 it=11800 loss=0.08175 lr=0.0001129 sec=745.9
+[gpu0]   teacher_seed1 it=12500 loss=0.07815 lr=9.679e-05 sec=746.3
+[gpu1]   teacher_seed0 it=11850 loss=0.07214 lr=0.0001117 sec=748.8
+[gpu0]   teacher_seed1 it=12550 loss=0.0717 lr=9.566e-05 sec=749.1
+[gpu1]   teacher_seed0 it=11900 loss=0.06565 lr=0.0001106 sec=751.8
+[gpu0]   teacher_seed1 it=12600 loss=0.0657 lr=9.453e-05 sec=751.9
+[gpu0]   teacher_seed1 it=12650 loss=0.06647 lr=9.341e-05 sec=754.6
+[gpu1]   teacher_seed0 it=11950 loss=0.06149 lr=0.0001094 sec=754.7
+[gpu0]   teacher_seed1 it=12700 loss=0.05227 lr=9.23e-05 sec=757.3
+[gpu1]   teacher_seed0 it=12000 loss=0.08627 lr=0.0001082 sec=757.7 val_ap_MA=0.9657 val_ap_HE=0.8955 val_ap_EX=0.9354 val_ap_SE=nan val_score=0.9322
+[gpu0]   teacher_seed1 it=12750 loss=0.07735 lr=9.118e-05 sec=760.1
+[gpu1]   teacher_seed0 it=12050 loss=0.07513 lr=0.0001071 sec=762.6
+[gpu0]   teacher_seed1 it=12800 loss=0.06252 lr=9.007e-05 sec=762.8
+[gpu0]   teacher_seed1 it=12850 loss=0.07698 lr=8.897e-05 sec=765.6
+[gpu1]   teacher_seed0 it=12100 loss=0.06698 lr=0.0001059 sec=765.6
+[gpu0]   teacher_seed1 it=12900 loss=0.06435 lr=8.787e-05 sec=768.4
+[gpu1]   teacher_seed0 it=12150 loss=0.06372 lr=0.0001048 sec=768.5
+[gpu0]   teacher_seed1 it=12950 loss=0.08289 lr=8.677e-05 sec=771.2
+[gpu1]   teacher_seed0 it=12200 loss=0.06487 lr=0.0001036 sec=771.5
+[gpu1]   teacher_seed0 it=12250 loss=0.0789 lr=0.0001025 sec=774.5
+[gpu0]   teacher_seed1 it=13000 loss=0.0614 lr=8.567e-05 sec=774 val_ap_MA=0.9711 val_ap_HE=0.8924 val_ap_EX=0.9411 val_ap_SE=nan val_score=0.9348
+[gpu1]   teacher_seed0 it=12300 loss=0.06026 lr=0.0001013 sec=777.4
+[gpu0]   teacher_seed1 it=13050 loss=0.06004 lr=8.458e-05 sec=778.5
+[gpu1]   teacher_seed0 it=12350 loss=0.1031 lr=0.0001002 sec=780.4
+[gpu0]   teacher_seed1 it=13100 loss=0.0598 lr=8.35e-05 sec=781.3
+[gpu1]   teacher_seed0 it=12400 loss=0.06608 lr=9.905e-05 sec=783.3
+[gpu0]   teacher_seed1 it=13150 loss=0.06505 lr=8.242e-05 sec=784.1
+[gpu1]   teacher_seed0 it=12450 loss=0.06825 lr=9.792e-05 sec=786.2
+[gpu0]   teacher_seed1 it=13200 loss=0.05879 lr=8.134e-05 sec=786.8
+[gpu1]   teacher_seed0 it=12500 loss=0.05585 lr=9.679e-05 sec=789.2
+[gpu0]   teacher_seed1 it=13250 loss=0.07622 lr=8.027e-05 sec=789.6
+[gpu1]   teacher_seed0 it=12550 loss=0.07902 lr=9.566e-05 sec=792.2
+[gpu0]   teacher_seed1 it=13300 loss=0.08307 lr=7.92e-05 sec=792.4
+[gpu0]   teacher_seed1 it=13350 loss=0.05879 lr=7.814e-05 sec=795
+[gpu1]   teacher_seed0 it=12600 loss=0.07309 lr=9.453e-05 sec=795.1
+[gpu0]   teacher_seed1 it=13400 loss=0.0882 lr=7.708e-05 sec=797.9
+[gpu1]   teacher_seed0 it=12650 loss=0.0944 lr=9.341e-05 sec=798.1
+[gpu0]   teacher_seed1 it=13450 loss=0.08018 lr=7.603e-05 sec=800.7
+[gpu1]   teacher_seed0 it=12700 loss=0.06306 lr=9.23e-05 sec=801
+[gpu0]   teacher_seed1 it=13500 loss=0.06002 lr=7.498e-05 sec=803.5
+[gpu1]   teacher_seed0 it=12750 loss=0.06711 lr=9.118e-05 sec=803.9
+[gpu0]   teacher_seed1 it=13550 loss=0.07895 lr=7.394e-05 sec=806.3
+[gpu1]   teacher_seed0 it=12800 loss=0.06263 lr=9.007e-05 sec=806.9
+[gpu0]   teacher_seed1 it=13600 loss=0.05502 lr=7.29e-05 sec=809.2
+[gpu1]   teacher_seed0 it=12850 loss=0.08138 lr=8.897e-05 sec=809.8
+[gpu0]   teacher_seed1 it=13650 loss=0.08246 lr=7.186e-05 sec=812
+[gpu1]   teacher_seed0 it=12900 loss=0.05893 lr=8.787e-05 sec=812.8
+[gpu0]   teacher_seed1 it=13700 loss=0.064 lr=7.083e-05 sec=814.8
+[gpu1]   teacher_seed0 it=12950 loss=0.07795 lr=8.677e-05 sec=815.8
+[gpu0]   teacher_seed1 it=13750 loss=0.07627 lr=6.981e-05 sec=817.6
+[gpu0]   teacher_seed1 it=13800 loss=0.06565 lr=6.879e-05 sec=820.4
+[gpu1]   teacher_seed0 it=13000 loss=0.07447 lr=8.567e-05 sec=818.8 val_ap_MA=0.9665 val_ap_HE=0.8989 val_ap_EX=0.944 val_ap_SE=nan val_score=0.9365
+[gpu0]   teacher_seed1 it=13850 loss=0.06709 lr=6.778e-05 sec=823.2
+[gpu1]   teacher_seed0 it=13050 loss=0.09871 lr=8.458e-05 sec=823.6
+[gpu0]   teacher_seed1 it=13900 loss=0.06069 lr=6.677e-05 sec=826.1
+[gpu1]   teacher_seed0 it=13100 loss=0.0756 lr=8.35e-05 sec=826.6
+[gpu0]   teacher_seed1 it=13950 loss=0.06899 lr=6.577e-05 sec=828.8
+[gpu1]   teacher_seed0 it=13150 loss=0.06733 lr=8.242e-05 sec=829.5
+[gpu1]   teacher_seed0 it=13200 loss=0.06456 lr=8.134e-05 sec=832.4
+[gpu0]   teacher_seed1 it=14000 loss=0.07232 lr=6.477e-05 sec=831.6 val_ap_MA=0.9704 val_ap_HE=0.9027 val_ap_EX=0.9472 val_ap_SE=nan val_score=0.9401
+[gpu1]   teacher_seed0 it=13250 loss=0.06154 lr=8.027e-05 sec=835.5
+[gpu0]   teacher_seed1 it=14050 loss=0.06241 lr=6.378e-05 sec=836.3
+[gpu1]   teacher_seed0 it=13300 loss=0.05953 lr=7.92e-05 sec=838.4
+[gpu0]   teacher_seed1 it=14100 loss=0.07362 lr=6.279e-05 sec=839.1
+[gpu1]   teacher_seed0 it=13350 loss=0.05706 lr=7.814e-05 sec=841.3
+[gpu0]   teacher_seed1 it=14150 loss=0.0765 lr=6.181e-05 sec=842
+[gpu1]   teacher_seed0 it=13400 loss=0.06492 lr=7.708e-05 sec=844.2
+[gpu0]   teacher_seed1 it=14200 loss=0.05261 lr=6.084e-05 sec=844.8
+[gpu1]   teacher_seed0 it=13450 loss=0.06309 lr=7.603e-05 sec=847.1
+[gpu0]   teacher_seed1 it=14250 loss=0.06461 lr=5.987e-05 sec=847.7
+[gpu1]   teacher_seed0 it=13500 loss=0.07389 lr=7.498e-05 sec=850
+[gpu0]   teacher_seed1 it=14300 loss=0.06241 lr=5.891e-05 sec=850.5
+[gpu1]   teacher_seed0 it=13550 loss=0.07519 lr=7.394e-05 sec=853.1
+[gpu0]   teacher_seed1 it=14350 loss=0.06224 lr=5.795e-05 sec=853.3
+[gpu1]   teacher_seed0 it=13600 loss=0.08261 lr=7.29e-05 sec=855.9
+[gpu0]   teacher_seed1 it=14400 loss=0.08319 lr=5.7e-05 sec=856.1
+[gpu0]   teacher_seed1 it=14450 loss=0.05694 lr=5.605e-05 sec=858.8
+[gpu1]   teacher_seed0 it=13650 loss=0.05726 lr=7.186e-05 sec=858.9
+[gpu0]   teacher_seed1 it=14500 loss=0.08829 lr=5.511e-05 sec=861.6
+[gpu1]   teacher_seed0 it=13700 loss=0.0816 lr=7.083e-05 sec=861.9
+[gpu0]   teacher_seed1 it=14550 loss=0.06143 lr=5.418e-05 sec=864.4
+[gpu1]   teacher_seed0 it=13750 loss=0.07644 lr=6.981e-05 sec=864.8
+[gpu0]   teacher_seed1 it=14600 loss=0.0854 lr=5.326e-05 sec=867.2
+[gpu1]   teacher_seed0 it=13800 loss=0.1312 lr=6.879e-05 sec=867.8
+[gpu0]   teacher_seed1 it=14650 loss=0.0719 lr=5.233e-05 sec=869.8
+[gpu1]   teacher_seed0 it=13850 loss=0.04722 lr=6.778e-05 sec=870.7
+[gpu0]   teacher_seed1 it=14700 loss=0.08504 lr=5.142e-05 sec=872.5
+[gpu1]   teacher_seed0 it=13900 loss=0.0833 lr=6.677e-05 sec=873.6
+[gpu0]   teacher_seed1 it=14750 loss=0.05394 lr=5.051e-05 sec=875.3
+[gpu1]   teacher_seed0 it=13950 loss=0.06547 lr=6.577e-05 sec=876.6
+[gpu0]   teacher_seed1 it=14800 loss=0.05453 lr=4.961e-05 sec=877.9
+[gpu0]   teacher_seed1 it=14850 loss=0.08835 lr=4.872e-05 sec=880.6
+[gpu1]   teacher_seed0 it=14000 loss=0.05666 lr=6.477e-05 sec=879.5 val_ap_MA=0.9723 val_ap_HE=0.9075 val_ap_EX=0.9366 val_ap_SE=nan val_score=0.9388
+[gpu0]   teacher_seed1 it=14900 loss=0.05814 lr=4.783e-05 sec=883.4
+[gpu1]   teacher_seed0 it=14050 loss=0.07143 lr=6.378e-05 sec=884.3
+[gpu0]   teacher_seed1 it=14950 loss=0.07314 lr=4.695e-05 sec=886.3
+[gpu1]   teacher_seed0 it=14100 loss=0.05503 lr=6.279e-05 sec=887.3
+[gpu1]   teacher_seed0 it=14150 loss=0.08579 lr=6.181e-05 sec=890.2
+[gpu0]   teacher_seed1 it=15000 loss=0.09955 lr=4.607e-05 sec=889.1 val_ap_MA=0.9669 val_ap_HE=0.8979 val_ap_EX=0.9436 val_ap_SE=nan val_score=0.9361
+[gpu1]   teacher_seed0 it=14200 loss=0.04879 lr=6.084e-05 sec=893.2
+[gpu0]   teacher_seed1 it=15050 loss=0.08683 lr=4.521e-05 sec=893.4
+[gpu1]   teacher_seed0 it=14250 loss=0.06143 lr=5.987e-05 sec=896.1
+[gpu0]   teacher_seed1 it=15100 loss=0.06688 lr=4.434e-05 sec=896.2
+[gpu0]   teacher_seed1 it=15150 loss=0.0652 lr=4.349e-05 sec=899
+[gpu1]   teacher_seed0 it=14300 loss=0.04691 lr=5.891e-05 sec=899.2
+[gpu0]   teacher_seed1 it=15200 loss=0.06104 lr=4.264e-05 sec=901.8
+[gpu1]   teacher_seed0 it=14350 loss=0.06549 lr=5.795e-05 sec=902.1
+[gpu0]   teacher_seed1 it=15250 loss=0.05698 lr=4.18e-05 sec=904.6
+[gpu1]   teacher_seed0 it=14400 loss=0.09139 lr=5.7e-05 sec=905.1
+[gpu0]   teacher_seed1 it=15300 loss=0.06729 lr=4.097e-05 sec=907.5
+[gpu1]   teacher_seed0 it=14450 loss=0.05613 lr=5.605e-05 sec=908
+[gpu0]   teacher_seed1 it=15350 loss=0.06495 lr=4.014e-05 sec=910.3
+[gpu1]   teacher_seed0 it=14500 loss=0.05564 lr=5.511e-05 sec=911.1
+[gpu0]   teacher_seed1 it=15400 loss=0.1441 lr=3.932e-05 sec=913
+[gpu1]   teacher_seed0 it=14550 loss=0.0664 lr=5.418e-05 sec=914
+[gpu0]   teacher_seed1 it=15450 loss=0.06146 lr=3.851e-05 sec=915.8
+[gpu1]   teacher_seed0 it=14600 loss=0.08305 lr=5.326e-05 sec=917
+[gpu0]   teacher_seed1 it=15500 loss=0.06099 lr=3.771e-05 sec=918.6
+[gpu1]   teacher_seed0 it=14650 loss=0.05995 lr=5.233e-05 sec=919.9
+[gpu0]   teacher_seed1 it=15550 loss=0.06346 lr=3.691e-05 sec=921.4
+[gpu1]   teacher_seed0 it=14700 loss=0.0723 lr=5.142e-05 sec=922.9
+[gpu0]   teacher_seed1 it=15600 loss=0.06224 lr=3.612e-05 sec=924.1
+[gpu1]   teacher_seed0 it=14750 loss=0.06464 lr=5.051e-05 sec=925.9
+[gpu0]   teacher_seed1 it=15650 loss=0.05938 lr=3.534e-05 sec=926.9
+[gpu1]   teacher_seed0 it=14800 loss=0.07681 lr=4.961e-05 sec=928.9
+[gpu0]   teacher_seed1 it=15700 loss=0.07045 lr=3.456e-05 sec=929.7
+[gpu1]   teacher_seed0 it=14850 loss=0.06718 lr=4.872e-05 sec=931.8
+[gpu0]   teacher_seed1 it=15750 loss=0.06826 lr=3.379e-05 sec=932.4
+[gpu1]   teacher_seed0 it=14900 loss=0.0682 lr=4.783e-05 sec=934.8
+[gpu0]   teacher_seed1 it=15800 loss=0.05739 lr=3.303e-05 sec=935.3
+[gpu1]   teacher_seed0 it=14950 loss=0.06618 lr=4.695e-05 sec=937.8
+[gpu0]   teacher_seed1 it=15850 loss=0.07818 lr=3.228e-05 sec=938.1
+[gpu0]   teacher_seed1 it=15900 loss=0.05959 lr=3.154e-05 sec=940.9
+[gpu1]   teacher_seed0 it=15000 loss=0.06763 lr=4.607e-05 sec=940.7 val_ap_MA=0.9735 val_ap_HE=0.9086 val_ap_EX=0.9425 val_ap_SE=nan val_score=0.9416
+[gpu0]   teacher_seed1 it=15950 loss=0.08183 lr=3.08e-05 sec=943.7
+[gpu1]   teacher_seed0 it=15050 loss=0.06599 lr=4.521e-05 sec=946.1
+[gpu0]   teacher_seed1 it=16000 loss=0.06048 lr=3.007e-05 sec=946.5 val_ap_MA=0.9664 val_ap_HE=0.8968 val_ap_EX=0.9442 val_ap_SE=nan val_score=0.9358
+[gpu1]   teacher_seed0 it=15100 loss=0.0698 lr=4.434e-05 sec=949.1
+[gpu0]   teacher_seed1 it=16050 loss=0.05517 lr=2.935e-05 sec=951
+[gpu1]   teacher_seed0 it=15150 loss=0.06668 lr=4.349e-05 sec=952
+[gpu0]   teacher_seed1 it=16100 loss=0.05511 lr=2.863e-05 sec=953.8
+[gpu1]   teacher_seed0 it=15200 loss=0.07875 lr=4.264e-05 sec=954.9
+[gpu0]   teacher_seed1 it=16150 loss=0.06862 lr=2.793e-05 sec=956.6
+[gpu1]   teacher_seed0 it=15250 loss=0.06789 lr=4.18e-05 sec=957.9
+[gpu0]   teacher_seed1 it=16200 loss=0.05664 lr=2.723e-05 sec=959.3
+[gpu1]   teacher_seed0 it=15300 loss=0.07157 lr=4.097e-05 sec=960.9
+[gpu0]   teacher_seed1 it=16250 loss=0.06355 lr=2.654e-05 sec=962.2
+[gpu1]   teacher_seed0 it=15350 loss=0.07248 lr=4.014e-05 sec=963.8
+[gpu0]   teacher_seed1 it=16300 loss=0.1106 lr=2.586e-05 sec=965.2
+[gpu1]   teacher_seed0 it=15400 loss=0.07267 lr=3.932e-05 sec=966.7
+[gpu0]   teacher_seed1 it=16350 loss=0.08538 lr=2.518e-05 sec=968
+[gpu1]   teacher_seed0 it=15450 loss=0.0581 lr=3.851e-05 sec=969.6
+[gpu0]   teacher_seed1 it=16400 loss=0.0637 lr=2.452e-05 sec=970.9
+[gpu1]   teacher_seed0 it=15500 loss=0.0762 lr=3.771e-05 sec=972.6
+[gpu0]   teacher_seed1 it=16450 loss=0.0697 lr=2.386e-05 sec=973.7
+[gpu1]   teacher_seed0 it=15550 loss=0.06146 lr=3.691e-05 sec=975.5
+[gpu0]   teacher_seed1 it=16500 loss=0.05289 lr=2.321e-05 sec=976.5
+[gpu1]   teacher_seed0 it=15600 loss=0.04778 lr=3.612e-05 sec=978.3
+[gpu0]   teacher_seed1 it=16550 loss=0.05368 lr=2.257e-05 sec=979.3
+[gpu1]   teacher_seed0 it=15650 loss=0.05295 lr=3.534e-05 sec=981.3
+[gpu0]   teacher_seed1 it=16600 loss=0.05513 lr=2.193e-05 sec=982.1
+[gpu1]   teacher_seed0 it=15700 loss=0.06398 lr=3.456e-05 sec=984.2
+[gpu0]   teacher_seed1 it=16650 loss=0.09297 lr=2.131e-05 sec=984.9
+[gpu1]   teacher_seed0 it=15750 loss=0.05689 lr=3.379e-05 sec=987.3
+[gpu0]   teacher_seed1 it=16700 loss=0.05676 lr=2.069e-05 sec=987.7
+[gpu1]   teacher_seed0 it=15800 loss=0.0634 lr=3.303e-05 sec=990.2
+[gpu0]   teacher_seed1 it=16750 loss=0.06297 lr=2.008e-05 sec=990.4
+[gpu0]   teacher_seed1 it=16800 loss=0.07264 lr=1.948e-05 sec=993.1
+[gpu1]   teacher_seed0 it=15850 loss=0.06579 lr=3.228e-05 sec=993.2
+[gpu0]   teacher_seed1 it=16850 loss=0.06094 lr=1.889e-05 sec=995.7
+[gpu1]   teacher_seed0 it=15900 loss=0.05778 lr=3.154e-05 sec=996.1
+[gpu0]   teacher_seed1 it=16900 loss=0.05155 lr=1.831e-05 sec=998.5
+[gpu1]   teacher_seed0 it=15950 loss=0.05885 lr=3.08e-05 sec=999
+[gpu0]   teacher_seed1 it=16950 loss=0.06326 lr=1.774e-05 sec=1002
+[gpu1]   teacher_seed0 it=16000 loss=0.07765 lr=3.007e-05 sec=1002 val_ap_MA=0.9726 val_ap_HE=0.9068 val_ap_EX=0.9444 val_ap_SE=nan val_score=0.9413
+[gpu0]   teacher_seed1 it=17000 loss=0.07414 lr=1.717e-05 sec=1004 val_ap_MA=0.9682 val_ap_HE=0.9009 val_ap_EX=0.9413 val_ap_SE=nan val_score=0.9368
+[gpu1]   teacher_seed0 it=16050 loss=0.06599 lr=2.935e-05 sec=1007
+[gpu0]   teacher_seed1 it=17050 loss=0.06844 lr=1.661e-05 sec=1008
+[gpu1]   teacher_seed0 it=16100 loss=0.07132 lr=2.863e-05 sec=1010
+[gpu0]   teacher_seed1 it=17100 loss=0.06847 lr=1.606e-05 sec=1011
+[gpu1]   teacher_seed0 it=16150 loss=0.1726 lr=2.793e-05 sec=1013
+[gpu0]   teacher_seed1 it=17150 loss=0.06145 lr=1.553e-05 sec=1014
+[gpu1]   teacher_seed0 it=16200 loss=0.05531 lr=2.723e-05 sec=1016
+[gpu0]   teacher_seed1 it=17200 loss=0.06354 lr=1.499e-05 sec=1017
+[gpu1]   teacher_seed0 it=16250 loss=0.05039 lr=2.654e-05 sec=1019
+[gpu0]   teacher_seed1 it=17250 loss=0.06271 lr=1.447e-05 sec=1020
+[gpu1]   teacher_seed0 it=16300 loss=0.06399 lr=2.586e-05 sec=1022
+[gpu0]   teacher_seed1 it=17300 loss=0.07317 lr=1.396e-05 sec=1022
+[gpu1]   teacher_seed0 it=16350 loss=0.06971 lr=2.518e-05 sec=1025
+[gpu0]   teacher_seed1 it=17350 loss=0.0523 lr=1.345e-05 sec=1025
+[gpu1]   teacher_seed0 it=16400 loss=0.06114 lr=2.452e-05 sec=1028
+[gpu0]   teacher_seed1 it=17400 loss=0.06731 lr=1.296e-05 sec=1028
+[gpu1]   teacher_seed0 it=16450 loss=0.06802 lr=2.386e-05 sec=1031
+[gpu0]   teacher_seed1 it=17450 loss=0.07782 lr=1.247e-05 sec=1031
+[gpu0]   teacher_seed1 it=17500 loss=0.05921 lr=1.199e-05 sec=1034
+[gpu1]   teacher_seed0 it=16500 loss=0.05007 lr=2.321e-05 sec=1034
+[gpu0]   teacher_seed1 it=17550 loss=0.06809 lr=1.152e-05 sec=1036
+[gpu1]   teacher_seed0 it=16550 loss=0.05842 lr=2.257e-05 sec=1036
+[gpu0]   teacher_seed1 it=17600 loss=0.0614 lr=1.106e-05 sec=1039
+[gpu1]   teacher_seed0 it=16600 loss=0.07029 lr=2.193e-05 sec=1039
+[gpu0]   teacher_seed1 it=17650 loss=0.06203 lr=1.061e-05 sec=1042
+[gpu1]   teacher_seed0 it=16650 loss=0.06037 lr=2.131e-05 sec=1042
+[gpu0]   teacher_seed1 it=17700 loss=0.05768 lr=1.017e-05 sec=1045
+[gpu1]   teacher_seed0 it=16700 loss=0.06947 lr=2.069e-05 sec=1045
+[gpu0]   teacher_seed1 it=17750 loss=0.07519 lr=9.739e-06 sec=1047
+[gpu1]   teacher_seed0 it=16750 loss=0.05939 lr=2.008e-05 sec=1048
+[gpu0]   teacher_seed1 it=17800 loss=0.07452 lr=9.315e-06 sec=1050
+[gpu1]   teacher_seed0 it=16800 loss=0.07885 lr=1.948e-05 sec=1051
+[gpu0]   teacher_seed1 it=17850 loss=0.1034 lr=8.901e-06 sec=1053
+[gpu1]   teacher_seed0 it=16850 loss=0.05283 lr=1.889e-05 sec=1054
+[gpu0]   teacher_seed1 it=17900 loss=0.06051 lr=8.495e-06 sec=1056
+[gpu1]   teacher_seed0 it=16900 loss=0.08308 lr=1.831e-05 sec=1057
+[gpu0]   teacher_seed1 it=17950 loss=0.06247 lr=8.099e-06 sec=1059
+[gpu1]   teacher_seed0 it=16950 loss=0.05701 lr=1.774e-05 sec=1060
+[gpu0]   teacher_seed1 it=18000 loss=0.07834 lr=7.712e-06 sec=1062 val_ap_MA=0.9681 val_ap_HE=0.9005 val_ap_EX=0.9458 val_ap_SE=nan val_score=0.9381
+[gpu1]   teacher_seed0 it=17000 loss=0.05386 lr=1.717e-05 sec=1063 val_ap_MA=0.975 val_ap_HE=0.9106 val_ap_EX=0.9443 val_ap_SE=nan val_score=0.9433
+[gpu0]   teacher_seed1 it=18050 loss=0.06893 lr=7.334e-06 sec=1066
+[gpu1]   teacher_seed0 it=17050 loss=0.0574 lr=1.661e-05 sec=1068
+[gpu0]   teacher_seed1 it=18100 loss=0.06487 lr=6.965e-06 sec=1069
+[gpu1]   teacher_seed0 it=17100 loss=0.04846 lr=1.606e-05 sec=1071
+[gpu0]   teacher_seed1 it=18150 loss=0.0894 lr=6.606e-06 sec=1072
+[gpu1]   teacher_seed0 it=17150 loss=0.072 lr=1.553e-05 sec=1074
+[gpu0]   teacher_seed1 it=18200 loss=0.0606 lr=6.256e-06 sec=1074
+[gpu1]   teacher_seed0 it=17200 loss=0.06505 lr=1.499e-05 sec=1077
+[gpu0]   teacher_seed1 it=18250 loss=0.08356 lr=5.916e-06 sec=1077
+[gpu0]   teacher_seed1 it=18300 loss=0.06124 lr=5.584e-06 sec=1080
+[gpu1]   teacher_seed0 it=17250 loss=0.06635 lr=1.447e-05 sec=1080
+[gpu0]   teacher_seed1 it=18350 loss=0.05809 lr=5.262e-06 sec=1083
+[gpu1]   teacher_seed0 it=17300 loss=0.07006 lr=1.396e-05 sec=1083
+[gpu0]   teacher_seed1 it=18400 loss=0.05526 lr=4.95e-06 sec=1086
+[gpu1]   teacher_seed0 it=17350 loss=0.09835 lr=1.345e-05 sec=1086
+[gpu0]   teacher_seed1 it=18450 loss=0.05092 lr=4.647e-06 sec=1089
+[gpu1]   teacher_seed0 it=17400 loss=0.05976 lr=1.296e-05 sec=1089
+[gpu0]   teacher_seed1 it=18500 loss=0.06008 lr=4.353e-06 sec=1091
+[gpu1]   teacher_seed0 it=17450 loss=0.05724 lr=1.247e-05 sec=1092
+[gpu0]   teacher_seed1 it=18550 loss=0.05665 lr=4.069e-06 sec=1094
+[gpu1]   teacher_seed0 it=17500 loss=0.07203 lr=1.199e-05 sec=1095
+[gpu0]   teacher_seed1 it=18600 loss=0.05809 lr=3.794e-06 sec=1097
+[gpu1]   teacher_seed0 it=17550 loss=0.1021 lr=1.152e-05 sec=1098
+[gpu0]   teacher_seed1 it=18650 loss=0.0568 lr=3.529e-06 sec=1100
+[gpu1]   teacher_seed0 it=17600 loss=0.06237 lr=1.106e-05 sec=1101
+[gpu0]   teacher_seed1 it=18700 loss=0.07234 lr=3.273e-06 sec=1102
+[gpu1]   teacher_seed0 it=17650 loss=0.07452 lr=1.061e-05 sec=1104
+[gpu0]   teacher_seed1 it=18750 loss=0.07486 lr=3.027e-06 sec=1105
+[gpu1]   teacher_seed0 it=17700 loss=0.06792 lr=1.017e-05 sec=1107
+[gpu0]   teacher_seed1 it=18800 loss=0.06027 lr=2.79e-06 sec=1108
+[gpu1]   teacher_seed0 it=17750 loss=0.08221 lr=9.739e-06 sec=1110
+[gpu0]   teacher_seed1 it=18850 loss=0.06092 lr=2.563e-06 sec=1111
+[gpu1]   teacher_seed0 it=17800 loss=0.05885 lr=9.315e-06 sec=1113
+[gpu0]   teacher_seed1 it=18900 loss=0.09416 lr=2.345e-06 sec=1114
+[gpu1]   teacher_seed0 it=17850 loss=0.07213 lr=8.901e-06 sec=1116
+[gpu0]   teacher_seed1 it=18950 loss=0.06044 lr=2.137e-06 sec=1116
+[gpu1]   teacher_seed0 it=17900 loss=0.05907 lr=8.495e-06 sec=1119
+[gpu0]   teacher_seed1 it=19000 loss=0.08001 lr=1.939e-06 sec=1119 val_ap_MA=0.9689 val_ap_HE=0.9 val_ap_EX=0.9436 val_ap_SE=nan val_score=0.9375
+[gpu1]   teacher_seed0 it=17950 loss=0.05573 lr=8.099e-06 sec=1122
+[gpu0]   teacher_seed1 it=19050 loss=0.06592 lr=1.75e-06 sec=1124
+[gpu0]   teacher_seed1 it=19100 loss=0.06279 lr=1.571e-06 sec=1126
+[gpu1]   teacher_seed0 it=18000 loss=0.06865 lr=7.712e-06 sec=1125 val_ap_MA=0.974 val_ap_HE=0.9128 val_ap_EX=0.9435 val_ap_SE=nan val_score=0.9434
+[gpu0]   teacher_seed1 it=19150 loss=0.06633 lr=1.401e-06 sec=1129
+[gpu1]   teacher_seed0 it=18050 loss=0.06493 lr=7.334e-06 sec=1130
+[gpu0]   teacher_seed1 it=19200 loss=0.07855 lr=1.241e-06 sec=1132
+[gpu1]   teacher_seed0 it=18100 loss=0.05433 lr=6.965e-06 sec=1133
+[gpu0]   teacher_seed1 it=19250 loss=0.07341 lr=1.091e-06 sec=1135
+[gpu1]   teacher_seed0 it=18150 loss=0.04913 lr=6.606e-06 sec=1136
+[gpu0]   teacher_seed1 it=19300 loss=0.06393 lr=9.501e-07 sec=1138
+[gpu1]   teacher_seed0 it=18200 loss=0.06273 lr=6.256e-06 sec=1139
+[gpu0]   teacher_seed1 it=19350 loss=0.07453 lr=8.192e-07 sec=1140
+[gpu1]   teacher_seed0 it=18250 loss=0.06204 lr=5.916e-06 sec=1142
+[gpu0]   teacher_seed1 it=19400 loss=0.04846 lr=6.979e-07 sec=1143
+[gpu1]   teacher_seed0 it=18300 loss=0.05472 lr=5.584e-06 sec=1145
+[gpu0]   teacher_seed1 it=19450 loss=0.05569 lr=5.863e-07 sec=1146
+[gpu1]   teacher_seed0 it=18350 loss=0.06029 lr=5.262e-06 sec=1148
+[gpu0]   teacher_seed1 it=19500 loss=0.07161 lr=4.845e-07 sec=1149
+[gpu1]   teacher_seed0 it=18400 loss=0.06125 lr=4.95e-06 sec=1151
+[gpu0]   teacher_seed1 it=19550 loss=0.06913 lr=3.923e-07 sec=1152
+[gpu1]   teacher_seed0 it=18450 loss=0.07869 lr=4.647e-06 sec=1154
+[gpu0]   teacher_seed1 it=19600 loss=0.06548 lr=3.098e-07 sec=1154
+[gpu1]   teacher_seed0 it=18500 loss=0.06737 lr=4.353e-06 sec=1157
+[gpu0]   teacher_seed1 it=19650 loss=0.07535 lr=2.37e-07 sec=1157
+[gpu1]   teacher_seed0 it=18550 loss=0.07649 lr=4.069e-06 sec=1160
+[gpu0]   teacher_seed1 it=19700 loss=0.05029 lr=1.74e-07 sec=1160
+[gpu1]   teacher_seed0 it=18600 loss=0.07261 lr=3.794e-06 sec=1163
+[gpu0]   teacher_seed1 it=19750 loss=0.06127 lr=1.207e-07 sec=1163
+[gpu1]   teacher_seed0 it=18650 loss=0.08075 lr=3.529e-06 sec=1166
+[gpu0]   teacher_seed1 it=19800 loss=0.05684 lr=7.708e-08 sec=1166
+[gpu0]   teacher_seed1 it=19850 loss=0.06875 lr=4.322e-08 sec=1168
+[gpu1]   teacher_seed0 it=18700 loss=0.07572 lr=3.273e-06 sec=1169
+[gpu0]   teacher_seed1 it=19900 loss=0.06171 lr=1.908e-08 sec=1171
+[gpu1]   teacher_seed0 it=18750 loss=0.05534 lr=3.027e-06 sec=1172
+[gpu0]   teacher_seed1 it=19950 loss=0.04425 lr=4.674e-09 sec=1174
+[gpu1]   teacher_seed0 it=18800 loss=0.094 lr=2.79e-06 sec=1175
+[gpu1]   teacher_seed0 it=18850 loss=0.0579 lr=2.563e-06 sec=1178
+[gpu0]   teacher_seed1 it=20000 loss=0.06659 lr=1.947e-12 sec=1177 val_ap_MA=0.9694 val_ap_HE=0.9001 val_ap_EX=0.9463 val_ap_SE=nan val_score=0.9386
+[gpu0] [train] /opt/data/private/SynFoC/code_1/r2s3_out/runs/teacher_seed1: done, checkpoint it 14000, 1180 s
+[gpu1]   teacher_seed0 it=18900 loss=0.07595 lr=2.345e-06 sec=1180
+[gpu0] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu0]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu1]   teacher_seed0 it=18950 loss=0.06479 lr=2.137e-06 sec=1184
+[gpu1]   teacher_seed0 it=19000 loss=0.06362 lr=1.939e-06 sec=1186 val_ap_MA=0.9733 val_ap_HE=0.9098 val_ap_EX=0.9468 val_ap_SE=nan val_score=0.9433
+[gpu1]   teacher_seed0 it=19050 loss=0.05002 lr=1.75e-06 sec=1191
+[gpu1]   teacher_seed0 it=19100 loss=0.08378 lr=1.571e-06 sec=1194
+[gpu1]   teacher_seed0 it=19150 loss=0.06749 lr=1.401e-06 sec=1197
+[gpu1]   teacher_seed0 it=19200 loss=0.05395 lr=1.241e-06 sec=1200
+[gpu1]   teacher_seed0 it=19250 loss=0.08743 lr=1.091e-06 sec=1203
+[gpu1]   teacher_seed0 it=19300 loss=0.04922 lr=9.501e-07 sec=1206
+[gpu1]   teacher_seed0 it=19350 loss=0.08066 lr=8.192e-07 sec=1209
+[gpu1]   teacher_seed0 it=19400 loss=0.0776 lr=6.979e-07 sec=1212
+[gpu1]   teacher_seed0 it=19450 loss=0.06101 lr=5.863e-07 sec=1215
+[gpu1]   teacher_seed0 it=19500 loss=0.05856 lr=4.845e-07 sec=1218
+[gpu1]   teacher_seed0 it=19550 loss=0.05658 lr=3.923e-07 sec=1222
+[gpu1]   teacher_seed0 it=19600 loss=0.05914 lr=3.098e-07 sec=1225
+[gpu1]   teacher_seed0 it=19650 loss=0.07727 lr=2.37e-07 sec=1228
+[gpu1]   teacher_seed0 it=19700 loss=0.05378 lr=1.74e-07 sec=1230
+[gpu1]   teacher_seed0 it=19750 loss=0.07205 lr=1.207e-07 sec=1233
+[gpu1]   teacher_seed0 it=19800 loss=0.0496 lr=7.708e-08 sec=1236
+[gpu0] [infer] teacher seed 1 mnms pool: 1342 images, p in [1.39e-17, 1] 
+[gpu1]   teacher_seed0 it=19850 loss=0.09289 lr=4.322e-08 sec=1239
+[gpu0] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu0]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu1]   teacher_seed0 it=19900 loss=0.05649 lr=1.908e-08 sec=1242
+[gpu1]   teacher_seed0 it=19950 loss=0.07122 lr=4.674e-09 sec=1245
+[gpu1]   teacher_seed0 it=20000 loss=0.06846 lr=1.947e-12 sec=1248 val_ap_MA=0.9717 val_ap_HE=0.9104 val_ap_EX=0.9426 val_ap_SE=nan val_score=0.9416
+[gpu1] [train] /opt/data/private/SynFoC/code_1/r2s3_out/runs/teacher_seed0: done, checkpoint it 18000, 1251 s
+[gpu1] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu1]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu0] [infer] teacher seed 1 mnms target_test: 325 images, p in [1.23e-17, 1] MA=0.975 HE=0.926 EX=0.949 SE=nan
+[gpu0] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu0]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu1] [infer] teacher seed 0 mnms pool: 1342 images, p in [1.42e-18, 1] 
+[gpu1] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu1]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu0] [infer] teacher seed 1 mnms source_test: 538 images, p in [4.97e-18, 1] MA=0.986 HE=0.932 EX=0.961 SE=nan
+[gpu1] [infer] teacher seed 0 mnms target_test: 325 images, p in [3.41e-18, 1] MA=0.976 HE=0.927 EX=0.947 SE=nan
+[gpu1] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu1]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu1] [infer] teacher seed 0 mnms source_test: 538 images, p in [9.57e-18, 1] MA=0.987 HE=0.928 EX=0.961 SE=nan
+[gpu0] [pseudo] none seed 1: 1342 pool slices
+[gpu0] [pseudo] posonly seed 1: 1342 pool slices
+[gpu0] [pseudo] seed 1: share of true pool pixels (3 structures) with teacher p < 0.1: 0.063
+[gpu0] [r2s3] 2026-11-17T02:09:12+08:00 gpu 0: done teacher_seed1 in 1393 s
+[gpu0] [r2s3] 2026-11-17T02:09:12+08:00 gpu 0: start teacher_seed2
+[gpu0]   teacher_seed2 it=50 loss=1.742 lr=3.06e-05 sec=21.3
+[gpu0]   teacher_seed2 it=100 loss=1.647 lr=6.06e-05 sec=24
+[gpu0]   teacher_seed2 it=150 loss=1.583 lr=9.06e-05 sec=26.9
+[gpu0]   teacher_seed2 it=200 loss=1.549 lr=0.0001206 sec=29.8
+[gpu0]   teacher_seed2 it=250 loss=1.524 lr=0.0001506 sec=32.6
+[gpu0]   teacher_seed2 it=300 loss=1.48 lr=0.0001806 sec=35.4
+[gpu0]   teacher_seed2 it=350 loss=1.433 lr=0.0002106 sec=38.2
+[gpu0]   teacher_seed2 it=400 loss=1.407 lr=0.0002406 sec=41
+[gpu0]   teacher_seed2 it=450 loss=1.366 lr=0.0002706 sec=43.9
+[gpu0]   teacher_seed2 it=500 loss=1.313 lr=0.0003 sec=46.8
+[gpu0]   teacher_seed2 it=550 loss=1.277 lr=0.0003 sec=49.7
+[gpu0]   teacher_seed2 it=600 loss=1.237 lr=0.0003 sec=52.6
+[gpu0]   teacher_seed2 it=650 loss=1.192 lr=0.0003 sec=55.5
+[gpu0]   teacher_seed2 it=700 loss=1.146 lr=0.0002999 sec=58.3
+[gpu1] [pseudo] none seed 0: 1342 pool slices
+[gpu1] [pseudo] posonly seed 0: 1342 pool slices
+[gpu1] [pseudo] seed 0: share of true pool pixels (3 structures) with teacher p < 0.1: 0.065
+[gpu1] [r2s3] 2026-11-17T02:10:15+08:00 gpu 1: done teacher_seed0 in 1456 s
+[gpu1] [r2s3] 2026-11-17T02:10:15+08:00 gpu 1: start st-none_seed0
+[gpu0]   teacher_seed2 it=750 loss=1.103 lr=0.0002999 sec=61.3
+[gpu0]   teacher_seed2 it=800 loss=1.044 lr=0.0002998 sec=64.3
+[gpu0]   teacher_seed2 it=850 loss=0.9948 lr=0.0002998 sec=67.2
+[gpu0]   teacher_seed2 it=900 loss=0.9413 lr=0.0002997 sec=70.2
+[gpu0]   teacher_seed2 it=950 loss=0.9188 lr=0.0002996 sec=73.2
+[gpu0]   teacher_seed2 it=1000 loss=0.824 lr=0.0002995 sec=76 val_ap_MA=0.7573 val_ap_HE=0.4405 val_ap_EX=0.2377 val_ap_SE=nan val_score=0.4785
+[gpu0]   teacher_seed2 it=1050 loss=0.8028 lr=0.0002994 sec=81.1
+[gpu1] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu1]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu0]   teacher_seed2 it=1100 loss=0.6592 lr=0.0002993 sec=84.1
+[gpu0]   teacher_seed2 it=1150 loss=0.6451 lr=0.0002992 sec=87.1
+[gpu1]   st-none_seed0 it=50 loss=0.04726 lr=9.998e-05 sec=24.5
+[gpu0]   teacher_seed2 it=1200 loss=0.6558 lr=0.000299 sec=90
+[gpu1]   st-none_seed0 it=100 loss=0.05278 lr=9.993e-05 sec=27.5
+[gpu0]   teacher_seed2 it=1250 loss=0.5668 lr=0.0002989 sec=92.7
+[gpu1]   st-none_seed0 it=150 loss=0.0616 lr=9.984e-05 sec=30.4
+[gpu0]   teacher_seed2 it=1300 loss=0.5619 lr=0.0002988 sec=95.5
+[gpu1]   st-none_seed0 it=200 loss=0.0558 lr=9.972e-05 sec=33.5
+[gpu0]   teacher_seed2 it=1350 loss=0.4669 lr=0.0002986 sec=98.5
+[gpu1]   st-none_seed0 it=250 loss=0.06736 lr=9.957e-05 sec=36.6
+[gpu0]   teacher_seed2 it=1400 loss=0.4445 lr=0.0002984 sec=101.3
+[gpu1]   st-none_seed0 it=300 loss=0.03833 lr=9.938e-05 sec=39.7
+[gpu0]   teacher_seed2 it=1450 loss=0.4572 lr=0.0002982 sec=104.3
+[gpu1]   st-none_seed0 it=350 loss=0.04135 lr=9.916e-05 sec=42.8
+[gpu0]   teacher_seed2 it=1500 loss=0.4479 lr=0.0002981 sec=107
+[gpu1]   st-none_seed0 it=400 loss=0.0515 lr=9.89e-05 sec=46
+[gpu0]   teacher_seed2 it=1550 loss=0.415 lr=0.0002979 sec=109.8
+[gpu1]   st-none_seed0 it=450 loss=0.04702 lr=9.861e-05 sec=49.1
+[gpu0]   teacher_seed2 it=1600 loss=0.4099 lr=0.0002976 sec=112.6
+[gpu1]   st-none_seed0 it=500 loss=0.06758 lr=9.829e-05 sec=52.2
+[gpu0]   teacher_seed2 it=1650 loss=0.4977 lr=0.0002974 sec=115.5
+[gpu1]   st-none_seed0 it=550 loss=0.05397 lr=9.793e-05 sec=55.3
+[gpu0]   teacher_seed2 it=1700 loss=0.4069 lr=0.0002972 sec=118.4
+[gpu1]   st-none_seed0 it=600 loss=0.03953 lr=9.754e-05 sec=58.3
+[gpu0]   teacher_seed2 it=1750 loss=0.4361 lr=0.000297 sec=121.3
+[gpu1]   st-none_seed0 it=650 loss=0.04368 lr=9.712e-05 sec=61.3
+[gpu0]   teacher_seed2 it=1800 loss=0.371 lr=0.0002967 sec=124.2
+[gpu0]   teacher_seed2 it=1850 loss=0.4094 lr=0.0002965 sec=127
+[gpu1]   st-none_seed0 it=700 loss=0.05736 lr=9.667e-05 sec=64.4
+[gpu0]   teacher_seed2 it=1900 loss=0.3743 lr=0.0002962 sec=129.9
+[gpu1]   st-none_seed0 it=750 loss=0.0526 lr=9.618e-05 sec=67.3
+[gpu0]   teacher_seed2 it=1950 loss=0.372 lr=0.0002959 sec=132.7
+[gpu1]   st-none_seed0 it=800 loss=0.04261 lr=9.567e-05 sec=70.3
+[gpu1]   st-none_seed0 it=850 loss=0.04493 lr=9.512e-05 sec=73.3
+[gpu0]   teacher_seed2 it=2000 loss=0.3568 lr=0.0002956 sec=135.6 val_ap_MA=0.9186 val_ap_HE=0.7418 val_ap_EX=0.7476 val_ap_SE=nan val_score=0.8026
+[gpu1]   st-none_seed0 it=900 loss=0.04328 lr=9.454e-05 sec=76.4
+[gpu0]   teacher_seed2 it=2050 loss=0.3794 lr=0.0002953 sec=140.6
+[gpu1]   st-none_seed0 it=950 loss=0.03164 lr=9.393e-05 sec=79.5
+[gpu0]   teacher_seed2 it=2100 loss=0.3529 lr=0.000295 sec=143.4
+[gpu1]   st-none_seed0 it=1000 loss=0.03059 lr=9.329e-05 sec=82.6
+[gpu0]   teacher_seed2 it=2150 loss=0.3487 lr=0.0002947 sec=146.3
+[gpu1]   st-none_seed0 it=1050 loss=0.05954 lr=9.262e-05 sec=85.7
+[gpu0]   teacher_seed2 it=2200 loss=0.3735 lr=0.0002944 sec=149.1
+[gpu1]   st-none_seed0 it=1100 loss=0.03543 lr=9.192e-05 sec=88.7
+[gpu0]   teacher_seed2 it=2250 loss=0.3948 lr=0.0002941 sec=151.9
+[gpu1]   st-none_seed0 it=1150 loss=0.07026 lr=9.119e-05 sec=91.7
+[gpu0]   teacher_seed2 it=2300 loss=0.3843 lr=0.0002937 sec=154.8
+[gpu1]   st-none_seed0 it=1200 loss=0.04117 lr=9.044e-05 sec=94.8
+[gpu0]   teacher_seed2 it=2350 loss=0.3569 lr=0.0002934 sec=157.6
+[gpu0]   teacher_seed2 it=2400 loss=0.3405 lr=0.000293 sec=160.5
+[gpu1]   st-none_seed0 it=1250 loss=0.04732 lr=8.965e-05 sec=97.9
+[gpu0]   teacher_seed2 it=2450 loss=0.355 lr=0.0002927 sec=163.3
+[gpu1]   st-none_seed0 it=1300 loss=0.0465 lr=8.884e-05 sec=101
+[gpu0]   teacher_seed2 it=2500 loss=0.3801 lr=0.0002923 sec=166.1
+[gpu1]   st-none_seed0 it=1350 loss=0.05621 lr=8.8e-05 sec=104.1
+[gpu0]   teacher_seed2 it=2550 loss=0.3543 lr=0.0002919 sec=168.9
+[gpu1]   st-none_seed0 it=1400 loss=0.05565 lr=8.714e-05 sec=107.1
+[gpu0]   teacher_seed2 it=2600 loss=0.395 lr=0.0002915 sec=171.7
+[gpu1]   st-none_seed0 it=1450 loss=0.05112 lr=8.625e-05 sec=110.2
+[gpu0]   teacher_seed2 it=2650 loss=0.3549 lr=0.0002911 sec=174.6
+[gpu1]   st-none_seed0 it=1500 loss=0.04144 lr=8.534e-05 sec=113.2
+[gpu0]   teacher_seed2 it=2700 loss=0.3667 lr=0.0002907 sec=177.4
+[gpu1]   st-none_seed0 it=1550 loss=0.03785 lr=8.44e-05 sec=116.3
+[gpu0]   teacher_seed2 it=2750 loss=0.3507 lr=0.0002902 sec=180.4
+[gpu1]   st-none_seed0 it=1600 loss=0.04517 lr=8.344e-05 sec=119.3
+[gpu0]   teacher_seed2 it=2800 loss=0.3458 lr=0.0002898 sec=183.2
+[gpu1]   st-none_seed0 it=1650 loss=0.04181 lr=8.245e-05 sec=122.4
+[gpu0]   teacher_seed2 it=2850 loss=0.3822 lr=0.0002894 sec=186
+[gpu1]   st-none_seed0 it=1700 loss=0.03846 lr=8.145e-05 sec=125.4
+[gpu0]   teacher_seed2 it=2900 loss=0.3714 lr=0.0002889 sec=188.9
+[gpu1]   st-none_seed0 it=1750 loss=0.05518 lr=8.042e-05 sec=128.4
+[gpu0]   teacher_seed2 it=2950 loss=0.3493 lr=0.0002885 sec=191.7
+[gpu1]   st-none_seed0 it=1800 loss=0.03726 lr=7.937e-05 sec=131.4
+[gpu0]   teacher_seed2 it=3000 loss=0.3317 lr=0.000288 sec=194.5 val_ap_MA=0.8938 val_ap_HE=0.7682 val_ap_EX=0.8661 val_ap_SE=nan val_score=0.8427
+[gpu1]   st-none_seed0 it=1850 loss=0.04558 lr=7.83e-05 sec=134.4
+[gpu0]   teacher_seed2 it=3050 loss=0.3557 lr=0.0002875 sec=199.4
+[gpu1]   st-none_seed0 it=1900 loss=0.03371 lr=7.721e-05 sec=137.5
+[gpu0]   teacher_seed2 it=3100 loss=0.3771 lr=0.000287 sec=202.3
+[gpu1]   st-none_seed0 it=1950 loss=0.05287 lr=7.61e-05 sec=140.6
+[gpu0]   teacher_seed2 it=3150 loss=0.339 lr=0.0002865 sec=205.2
+[gpu1]   st-none_seed0 it=2000 loss=0.0785 lr=7.498e-05 sec=143.6
+[gpu0]   teacher_seed2 it=3200 loss=0.3665 lr=0.000286 sec=208
+[gpu1]   st-none_seed0 it=2050 loss=0.04911 lr=7.383e-05 sec=146.6
+[gpu0]   teacher_seed2 it=3250 loss=0.337 lr=0.0002855 sec=210.8
+[gpu1]   st-none_seed0 it=2100 loss=0.06258 lr=7.268e-05 sec=149.7
+[gpu0]   teacher_seed2 it=3300 loss=0.3783 lr=0.000285 sec=213.7
+[gpu1]   st-none_seed0 it=2150 loss=0.04967 lr=7.15e-05 sec=152.8
+[gpu0]   teacher_seed2 it=3350 loss=0.3354 lr=0.0002845 sec=216.7
+[gpu1]   st-none_seed0 it=2200 loss=0.06386 lr=7.031e-05 sec=155.7
+[gpu0]   teacher_seed2 it=3400 loss=0.3563 lr=0.0002839 sec=219.5
+[gpu1]   st-none_seed0 it=2250 loss=0.05467 lr=6.911e-05 sec=158.8
+[gpu0]   teacher_seed2 it=3450 loss=0.3574 lr=0.0002834 sec=222.2
+[gpu1]   st-none_seed0 it=2300 loss=0.05421 lr=6.789e-05 sec=161.9
+[gpu0]   teacher_seed2 it=3500 loss=0.3322 lr=0.0002828 sec=224.9
+[gpu0]   teacher_seed2 it=3550 loss=0.3516 lr=0.0002822 sec=227.7
+[gpu1]   st-none_seed0 it=2350 loss=0.07044 lr=6.667e-05 sec=165
+[gpu0]   teacher_seed2 it=3600 loss=0.3776 lr=0.0002817 sec=230.5
+[gpu1]   st-none_seed0 it=2400 loss=0.04352 lr=6.543e-05 sec=168.1
+[gpu0]   teacher_seed2 it=3650 loss=0.35 lr=0.0002811 sec=233.4
+[gpu1]   st-none_seed0 it=2450 loss=0.05418 lr=6.418e-05 sec=171.1
+[gpu0]   teacher_seed2 it=3700 loss=0.4137 lr=0.0002805 sec=236.3
+[gpu1]   st-none_seed0 it=2500 loss=0.03298 lr=6.292e-05 sec=174.2
+[gpu0]   teacher_seed2 it=3750 loss=0.3664 lr=0.0002799 sec=239.2
+[gpu1]   st-none_seed0 it=2550 loss=0.05035 lr=6.165e-05 sec=177.3
+[gpu0]   teacher_seed2 it=3800 loss=0.3395 lr=0.0002793 sec=242.1
+[gpu1]   st-none_seed0 it=2600 loss=0.06126 lr=6.037e-05 sec=180.3
+[gpu0]   teacher_seed2 it=3850 loss=0.3444 lr=0.0002787 sec=244.9
+[gpu1]   st-none_seed0 it=2650 loss=0.05929 lr=5.909e-05 sec=183.4
+[gpu0]   teacher_seed2 it=3900 loss=0.3434 lr=0.000278 sec=247.9
+[gpu1]   st-none_seed0 it=2700 loss=0.04955 lr=5.78e-05 sec=186.5
+[gpu0]   teacher_seed2 it=3950 loss=0.3282 lr=0.0002774 sec=250.7
+[gpu1]   st-none_seed0 it=2750 loss=0.05629 lr=5.65e-05 sec=189.6
+[gpu1]   st-none_seed0 it=2800 loss=0.03414 lr=5.52e-05 sec=192.6
+[gpu0]   teacher_seed2 it=4000 loss=0.3394 lr=0.0002768 sec=253.5 val_ap_MA=0.9704 val_ap_HE=0.8631 val_ap_EX=0.9013 val_ap_SE=nan val_score=0.9116
+[gpu0]   teacher_seed2 it=4050 loss=0.3531 lr=0.0002761 sec=258.3
+[gpu1]   st-none_seed0 it=2850 loss=0.04347 lr=5.39e-05 sec=195.9
+[gpu0]   teacher_seed2 it=4100 loss=0.3649 lr=0.0002755 sec=261.2
+[gpu1]   st-none_seed0 it=2900 loss=0.05238 lr=5.259e-05 sec=199
+[gpu0]   teacher_seed2 it=4150 loss=0.388 lr=0.0002748 sec=264.1
+[gpu1]   st-none_seed0 it=2950 loss=0.05491 lr=5.128e-05 sec=202.2
+[gpu0]   teacher_seed2 it=4200 loss=0.3424 lr=0.0002741 sec=266.9
+[gpu1]   st-none_seed0 it=3000 loss=0.04426 lr=4.997e-05 sec=205.3
+[gpu0]   teacher_seed2 it=4250 loss=0.3655 lr=0.0002734 sec=269.7
+[gpu1]   st-none_seed0 it=3050 loss=0.04725 lr=4.866e-05 sec=208.3
+[gpu0]   teacher_seed2 it=4300 loss=0.314 lr=0.0002727 sec=272.6
+[gpu1]   st-none_seed0 it=3100 loss=0.03932 lr=4.736e-05 sec=211.5
+[gpu0]   teacher_seed2 it=4350 loss=0.356 lr=0.000272 sec=275.4
+[gpu1]   st-none_seed0 it=3150 loss=0.04852 lr=4.605e-05 sec=214.6
+[gpu0]   teacher_seed2 it=4400 loss=0.3323 lr=0.0002713 sec=278.2
+[gpu1]   st-none_seed0 it=3200 loss=0.04866 lr=4.475e-05 sec=217.7
+[gpu0]   teacher_seed2 it=4450 loss=0.3591 lr=0.0002706 sec=281.1
+[gpu1]   st-none_seed0 it=3250 loss=0.0387 lr=4.345e-05 sec=220.8
+[gpu0]   teacher_seed2 it=4500 loss=0.3692 lr=0.0002699 sec=284
+[gpu1]   st-none_seed0 it=3300 loss=0.06046 lr=4.215e-05 sec=223.9
+[gpu0]   teacher_seed2 it=4550 loss=0.3245 lr=0.0002692 sec=286.8
+[gpu1]   st-none_seed0 it=3350 loss=0.05927 lr=4.086e-05 sec=226.9
+[gpu0]   teacher_seed2 it=4600 loss=0.3558 lr=0.0002684 sec=289.6
+[gpu0]   teacher_seed2 it=4650 loss=0.3513 lr=0.0002677 sec=292.6
+[gpu1]   st-none_seed0 it=3400 loss=0.04109 lr=3.958e-05 sec=230
+[gpu0]   teacher_seed2 it=4700 loss=0.3328 lr=0.0002669 sec=295.4
+[gpu1]   st-none_seed0 it=3450 loss=0.04289 lr=3.83e-05 sec=233
+[gpu0]   teacher_seed2 it=4750 loss=0.3596 lr=0.0002662 sec=298.2
+[gpu1]   st-none_seed0 it=3500 loss=0.04462 lr=3.703e-05 sec=236
+[gpu0]   teacher_seed2 it=4800 loss=0.349 lr=0.0002654 sec=301.1
+[gpu1]   st-none_seed0 it=3550 loss=0.06806 lr=3.577e-05 sec=239.1
+[gpu0]   teacher_seed2 it=4850 loss=0.3379 lr=0.0002646 sec=303.9
+[gpu1]   st-none_seed0 it=3600 loss=0.04825 lr=3.452e-05 sec=242.3
+[gpu0]   teacher_seed2 it=4900 loss=0.3506 lr=0.0002638 sec=306.7
+[gpu1]   st-none_seed0 it=3650 loss=0.05656 lr=3.328e-05 sec=245.3
+[gpu0]   teacher_seed2 it=4950 loss=0.3374 lr=0.0002631 sec=309.5
+[gpu1]   st-none_seed0 it=3700 loss=0.06158 lr=3.206e-05 sec=248.5
+[gpu1]   st-none_seed0 it=3750 loss=0.04363 lr=3.084e-05 sec=251.5
+[gpu0]   teacher_seed2 it=5000 loss=0.3373 lr=0.0002623 sec=312.3 val_ap_MA=0.9797 val_ap_HE=0.8959 val_ap_EX=0.8621 val_ap_SE=nan val_score=0.9126
+[gpu0]   teacher_seed2 it=5050 loss=0.3488 lr=0.0002615 sec=317
+[gpu1]   st-none_seed0 it=3800 loss=0.05158 lr=2.964e-05 sec=254.5
+[gpu0]   teacher_seed2 it=5100 loss=0.3261 lr=0.0002606 sec=319.8
+[gpu1]   st-none_seed0 it=3850 loss=0.04624 lr=2.845e-05 sec=257.6
+[gpu0]   teacher_seed2 it=5150 loss=0.3284 lr=0.0002598 sec=322.8
+[gpu1]   st-none_seed0 it=3900 loss=0.06614 lr=2.728e-05 sec=260.7
+[gpu0]   teacher_seed2 it=5200 loss=0.3631 lr=0.000259 sec=325.7
+[gpu1]   st-none_seed0 it=3950 loss=0.04806 lr=2.612e-05 sec=263.6
+[gpu0]   teacher_seed2 it=5250 loss=0.2559 lr=0.0002582 sec=328.7
+[gpu1]   st-none_seed0 it=4000 loss=0.0349 lr=2.498e-05 sec=266.6
+[gpu0]   teacher_seed2 it=5300 loss=0.1505 lr=0.0002573 sec=331.5
+[gpu1]   st-none_seed0 it=4050 loss=0.03991 lr=2.385e-05 sec=269.6
+[gpu0]   teacher_seed2 it=5350 loss=0.08682 lr=0.0002565 sec=334.4
+[gpu1]   st-none_seed0 it=4100 loss=0.04858 lr=2.275e-05 sec=272.7
+[gpu0]   teacher_seed2 it=5400 loss=0.1171 lr=0.0002556 sec=337.3
+[gpu1]   st-none_seed0 it=4150 loss=0.03453 lr=2.166e-05 sec=275.8
+[gpu0]   teacher_seed2 it=5450 loss=0.09888 lr=0.0002548 sec=340.1
+[gpu1]   st-none_seed0 it=4200 loss=0.04346 lr=2.059e-05 sec=278.9
+[gpu0]   teacher_seed2 it=5500 loss=0.08189 lr=0.0002539 sec=343
+[gpu1]   st-none_seed0 it=4250 loss=0.04247 lr=1.954e-05 sec=281.9
+[gpu0]   teacher_seed2 it=5550 loss=0.08973 lr=0.000253 sec=345.8
+[gpu1]   st-none_seed0 it=4300 loss=0.05003 lr=1.851e-05 sec=284.9
+[gpu0]   teacher_seed2 it=5600 loss=0.08746 lr=0.0002521 sec=348.7
+[gpu1]   st-none_seed0 it=4350 loss=0.03789 lr=1.751e-05 sec=287.9
+[gpu0]   teacher_seed2 it=5650 loss=0.09818 lr=0.0002512 sec=351.5
+[gpu1]   st-none_seed0 it=4400 loss=0.03588 lr=1.652e-05 sec=290.9
+[gpu0]   teacher_seed2 it=5700 loss=0.1221 lr=0.0002504 sec=354.4
+[gpu1]   st-none_seed0 it=4450 loss=0.05341 lr=1.556e-05 sec=293.9
+[gpu0]   teacher_seed2 it=5750 loss=0.06714 lr=0.0002495 sec=357.3
+[gpu1]   st-none_seed0 it=4500 loss=0.05368 lr=1.463e-05 sec=296.9
+[gpu0]   teacher_seed2 it=5800 loss=0.103 lr=0.0002485 sec=360
+[gpu1]   st-none_seed0 it=4550 loss=0.04861 lr=1.371e-05 sec=299.9
+[gpu0]   teacher_seed2 it=5850 loss=0.1091 lr=0.0002476 sec=362.9
+[gpu1]   st-none_seed0 it=4600 loss=0.06305 lr=1.283e-05 sec=302.9
+[gpu0]   teacher_seed2 it=5900 loss=0.07195 lr=0.0002467 sec=365.7
+[gpu0]   teacher_seed2 it=5950 loss=0.06942 lr=0.0002458 sec=368.6
+[gpu1]   st-none_seed0 it=4650 loss=0.05315 lr=1.196e-05 sec=306
+[gpu1]   st-none_seed0 it=4700 loss=0.03893 lr=1.113e-05 sec=309.1
+[gpu0]   teacher_seed2 it=6000 loss=0.1211 lr=0.0002448 sec=371.5 val_ap_MA=0.968 val_ap_HE=0.8774 val_ap_EX=0.8879 val_ap_SE=nan val_score=0.9111
+[gpu1]   st-none_seed0 it=4750 loss=0.05208 lr=1.032e-05 sec=312.3
+[gpu0]   teacher_seed2 it=6050 loss=0.06572 lr=0.0002439 sec=376
+[gpu1]   st-none_seed0 it=4800 loss=0.04028 lr=9.534e-06 sec=315.6
+[gpu0]   teacher_seed2 it=6100 loss=0.1016 lr=0.000243 sec=378.9
+[gpu1]   st-none_seed0 it=4850 loss=0.05742 lr=8.779e-06 sec=318.6
+[gpu0]   teacher_seed2 it=6150 loss=0.09091 lr=0.000242 sec=381.8
+[gpu1]   st-none_seed0 it=4900 loss=0.03879 lr=8.052e-06 sec=321.6
+[gpu0]   teacher_seed2 it=6200 loss=0.07094 lr=0.0002411 sec=384.6
+[gpu1]   st-none_seed0 it=4950 loss=0.04278 lr=7.354e-06 sec=324.6
+[gpu0]   teacher_seed2 it=6250 loss=0.1273 lr=0.0002401 sec=387.5
+[gpu1]   st-none_seed0 it=5000 loss=0.04212 lr=6.686e-06 sec=327.5
+[gpu0]   teacher_seed2 it=6300 loss=0.06672 lr=0.0002391 sec=390.4
+[gpu1]   st-none_seed0 it=5050 loss=0.04858 lr=6.047e-06 sec=330.4
+[gpu0]   teacher_seed2 it=6350 loss=0.07848 lr=0.0002381 sec=393.2
+[gpu0]   teacher_seed2 it=6400 loss=0.08245 lr=0.0002372 sec=396.1
+[gpu1]   st-none_seed0 it=5100 loss=0.03991 lr=5.438e-06 sec=333.6
+[gpu0]   teacher_seed2 it=6450 loss=0.09708 lr=0.0002362 sec=399
+[gpu1]   st-none_seed0 it=5150 loss=0.03211 lr=4.859e-06 sec=337
+[gpu0]   teacher_seed2 it=6500 loss=0.06629 lr=0.0002352 sec=401.8
+[gpu1]   st-none_seed0 it=5200 loss=0.05459 lr=4.312e-06 sec=340.3
+[gpu0]   teacher_seed2 it=6550 loss=0.09211 lr=0.0002342 sec=404.6
+[gpu1]   st-none_seed0 it=5250 loss=0.0446 lr=3.796e-06 sec=343.6
+[gpu0]   teacher_seed2 it=6600 loss=0.06874 lr=0.0002332 sec=407.5
+[gpu1]   st-none_seed0 it=5300 loss=0.04142 lr=3.312e-06 sec=347
+[gpu0]   teacher_seed2 it=6650 loss=0.08145 lr=0.0002322 sec=410.3
+[gpu1]   st-none_seed0 it=5350 loss=0.06143 lr=2.859e-06 sec=349.6
+[gpu0]   teacher_seed2 it=6700 loss=0.06671 lr=0.0002312 sec=413.1
+[gpu1]   st-none_seed0 it=5400 loss=0.04176 lr=2.439e-06 sec=352.6
+[gpu0]   teacher_seed2 it=6750 loss=0.1218 lr=0.0002301 sec=415.8
+[gpu1]   st-none_seed0 it=5450 loss=0.0392 lr=2.052e-06 sec=355.7
+[gpu0]   teacher_seed2 it=6800 loss=0.1076 lr=0.0002291 sec=418.7
+[gpu1]   st-none_seed0 it=5500 loss=0.05741 lr=1.697e-06 sec=358.7
+[gpu0]   teacher_seed2 it=6850 loss=0.06976 lr=0.0002281 sec=421.5
+[gpu0]   teacher_seed2 it=6900 loss=0.07796 lr=0.0002271 sec=424.3
+[gpu1]   st-none_seed0 it=5550 loss=0.05121 lr=1.375e-06 sec=361.8
+[gpu0]   teacher_seed2 it=6950 loss=0.06559 lr=0.000226 sec=427
+[gpu1]   st-none_seed0 it=5600 loss=0.0486 lr=1.087e-06 sec=364.8
+[gpu1]   st-none_seed0 it=5650 loss=0.03892 lr=8.325e-07 sec=367.8
+[gpu0]   teacher_seed2 it=7000 loss=0.1494 lr=0.000225 sec=429.9 val_ap_MA=0.9591 val_ap_HE=0.8848 val_ap_EX=0.8679 val_ap_SE=nan val_score=0.9039
+[gpu1]   st-none_seed0 it=5700 loss=0.04821 lr=6.115e-07 sec=370.8
+[gpu0]   teacher_seed2 it=7050 loss=0.1046 lr=0.0002239 sec=434.4
+[gpu1]   st-none_seed0 it=5750 loss=0.03568 lr=4.243e-07 sec=373.8
+[gpu0]   teacher_seed2 it=7100 loss=0.07689 lr=0.0002229 sec=437.3
+[gpu1]   st-none_seed0 it=5800 loss=0.04676 lr=2.712e-07 sec=376.9
+[gpu0]   teacher_seed2 it=7150 loss=0.1057 lr=0.0002218 sec=440.1
+[gpu1]   st-none_seed0 it=5850 loss=0.05011 lr=1.521e-07 sec=379.8
+[gpu0]   teacher_seed2 it=7200 loss=0.1195 lr=0.0002208 sec=443
+[gpu1]   st-none_seed0 it=5900 loss=0.04246 lr=6.716e-08 sec=382.8
+[gpu0]   teacher_seed2 it=7250 loss=0.07771 lr=0.0002197 sec=445.8
+[gpu0]   teacher_seed2 it=7300 loss=0.075 lr=0.0002186 sec=448.5
+[gpu1]   st-none_seed0 it=5950 loss=0.0423 lr=1.646e-08 sec=385.8
+[gpu0]   teacher_seed2 it=7350 loss=0.08253 lr=0.0002175 sec=451.4
+[gpu1]   st-none_seed0 it=6000 loss=0.04687 lr=6.854e-12 sec=388.9
+[gpu1] [train] /opt/data/private/SynFoC/code_1/r2s3_out/runs/st-none_seed0: done, checkpoint it 6000, 390 s
+[gpu0]   teacher_seed2 it=7400 loss=0.07569 lr=0.0002165 sec=454.2
+[gpu1] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu1]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu0]   teacher_seed2 it=7450 loss=0.08553 lr=0.0002154 sec=457.1
+[gpu0]   teacher_seed2 it=7500 loss=0.0869 lr=0.0002143 sec=459.9
+[gpu0]   teacher_seed2 it=7550 loss=0.09511 lr=0.0002132 sec=462.8
+[gpu0]   teacher_seed2 it=7600 loss=0.1027 lr=0.0002121 sec=465.6
+[gpu0]   teacher_seed2 it=7650 loss=0.09558 lr=0.000211 sec=468.4
+[gpu0]   teacher_seed2 it=7700 loss=0.08343 lr=0.0002099 sec=471.2
+[gpu0]   teacher_seed2 it=7750 loss=0.07695 lr=0.0002088 sec=474
+[gpu0]   teacher_seed2 it=7800 loss=0.08664 lr=0.0002077 sec=476.8
+[gpu0]   teacher_seed2 it=7850 loss=0.08071 lr=0.0002065 sec=479.7
+[gpu1] [infer] st-none seed 0 mnms target_test: 325 images, p in [2.17e-29, 1] MA=0.948 HE=0.890 EX=0.913 SE=nan
+[gpu0]   teacher_seed2 it=7900 loss=0.1456 lr=0.0002054 sec=482.6
+[gpu1] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu1]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu0]   teacher_seed2 it=7950 loss=0.06893 lr=0.0002043 sec=485.4
+[gpu0]   teacher_seed2 it=8000 loss=0.08719 lr=0.0002032 sec=488.2 val_ap_MA=0.9778 val_ap_HE=0.9007 val_ap_EX=0.9298 val_ap_SE=nan val_score=0.9361
+[gpu0]   teacher_seed2 it=8050 loss=0.09687 lr=0.000202 sec=493
+[gpu0]   teacher_seed2 it=8100 loss=0.08065 lr=0.0002009 sec=495.7
+[gpu0]   teacher_seed2 it=8150 loss=0.08262 lr=0.0001998 sec=498.5
+[gpu0]   teacher_seed2 it=8200 loss=0.05393 lr=0.0001986 sec=501.3
+[gpu0]   teacher_seed2 it=8250 loss=0.06492 lr=0.0001975 sec=504.2
+[gpu0]   teacher_seed2 it=8300 loss=0.1181 lr=0.0001963 sec=507
+[gpu0]   teacher_seed2 it=8350 loss=0.06468 lr=0.0001952 sec=509.8
+[gpu0]   teacher_seed2 it=8400 loss=0.08998 lr=0.000194 sec=512.5
+[gpu0]   teacher_seed2 it=8450 loss=0.06138 lr=0.0001929 sec=515.4
+[gpu0]   teacher_seed2 it=8500 loss=0.06721 lr=0.0001917 sec=518.2
+[gpu0]   teacher_seed2 it=8550 loss=0.07141 lr=0.0001905 sec=521
+[gpu0]   teacher_seed2 it=8600 loss=0.0878 lr=0.0001894 sec=523.9
+[gpu1] [infer] st-none seed 0 mnms source_test: 538 images, p in [3.36e-26, 1] MA=0.981 HE=0.908 EX=0.949 SE=nan
+[gpu1] [r2s3] 2026-11-17T02:18:00+08:00 gpu 1: done st-none_seed0 in 465 s
+[gpu1] [r2s3] 2026-11-17T02:18:00+08:00 gpu 1: start st-posonly_seed0
+[gpu0]   teacher_seed2 it=8650 loss=0.08051 lr=0.0001882 sec=526.7
+[gpu0]   teacher_seed2 it=8700 loss=0.06986 lr=0.000187 sec=529.6
+[gpu0]   teacher_seed2 it=8750 loss=0.07579 lr=0.0001859 sec=532.5
+[gpu0]   teacher_seed2 it=8800 loss=0.06069 lr=0.0001847 sec=535.2
+[gpu0]   teacher_seed2 it=8850 loss=0.07318 lr=0.0001835 sec=538
+[gpu0]   teacher_seed2 it=8900 loss=0.0578 lr=0.0001823 sec=540.7
+[gpu0]   teacher_seed2 it=8950 loss=0.07385 lr=0.0001812 sec=543.5
+[gpu0]   teacher_seed2 it=9000 loss=0.07828 lr=0.00018 sec=546.3 val_ap_MA=0.9737 val_ap_HE=0.9005 val_ap_EX=0.8757 val_ap_SE=nan val_score=0.9166
+[gpu0]   teacher_seed2 it=9050 loss=0.1085 lr=0.0001788 sec=550.7
+[gpu1] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu1]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu0]   teacher_seed2 it=9100 loss=0.06817 lr=0.0001776 sec=553.5
+[gpu0]   teacher_seed2 it=9150 loss=0.08153 lr=0.0001764 sec=556.4
+[gpu1]   st-posonly_seed0 it=50 loss=0.0421 lr=9.998e-05 sec=30.1
+[gpu0]   teacher_seed2 it=9200 loss=0.07159 lr=0.0001752 sec=559.2
+[gpu1]   st-posonly_seed0 it=100 loss=0.04901 lr=9.993e-05 sec=33
+[gpu0]   teacher_seed2 it=9250 loss=0.0567 lr=0.000174 sec=562.1
+[gpu1]   st-posonly_seed0 it=150 loss=0.06372 lr=9.984e-05 sec=36
+[gpu0]   teacher_seed2 it=9300 loss=0.09291 lr=0.0001728 sec=564.9
+[gpu1]   st-posonly_seed0 it=200 loss=0.05525 lr=9.972e-05 sec=39
+[gpu0]   teacher_seed2 it=9350 loss=0.0753 lr=0.0001716 sec=567.8
+[gpu1]   st-posonly_seed0 it=250 loss=0.0636 lr=9.957e-05 sec=42.1
+[gpu0]   teacher_seed2 it=9400 loss=0.09379 lr=0.0001705 sec=570.5
+[gpu1]   st-posonly_seed0 it=300 loss=0.03611 lr=9.938e-05 sec=45.1
+[gpu0]   teacher_seed2 it=9450 loss=0.06434 lr=0.0001693 sec=573.2
+[gpu0]   teacher_seed2 it=9500 loss=0.07775 lr=0.0001681 sec=576
+[gpu1]   st-posonly_seed0 it=350 loss=0.03851 lr=9.916e-05 sec=48.2
+[gpu0]   teacher_seed2 it=9550 loss=0.06949 lr=0.0001669 sec=578.8
+[gpu1]   st-posonly_seed0 it=400 loss=0.05057 lr=9.89e-05 sec=51.2
+[gpu0]   teacher_seed2 it=9600 loss=0.08031 lr=0.0001657 sec=581.7
+[gpu1]   st-posonly_seed0 it=450 loss=0.04313 lr=9.861e-05 sec=54.2
+[gpu0]   teacher_seed2 it=9650 loss=0.07274 lr=0.0001645 sec=584.5
+[gpu1]   st-posonly_seed0 it=500 loss=0.06909 lr=9.829e-05 sec=57.2
+[gpu0]   teacher_seed2 it=9700 loss=0.104 lr=0.0001632 sec=587.3
+[gpu1]   st-posonly_seed0 it=550 loss=0.05634 lr=9.793e-05 sec=60.2
+[gpu0]   teacher_seed2 it=9750 loss=0.07717 lr=0.000162 sec=590.1
+[gpu1]   st-posonly_seed0 it=600 loss=0.03733 lr=9.754e-05 sec=63.2
+[gpu0]   teacher_seed2 it=9800 loss=0.06559 lr=0.0001608 sec=593
+[gpu1]   st-posonly_seed0 it=650 loss=0.03868 lr=9.712e-05 sec=66.2
+[gpu0]   teacher_seed2 it=9850 loss=0.0597 lr=0.0001596 sec=595.8
+[gpu1]   st-posonly_seed0 it=700 loss=0.05173 lr=9.667e-05 sec=69.2
+[gpu0]   teacher_seed2 it=9900 loss=0.07382 lr=0.0001584 sec=598.7
+[gpu1]   st-posonly_seed0 it=750 loss=0.06423 lr=9.618e-05 sec=72.3
+[gpu0]   teacher_seed2 it=9950 loss=0.06787 lr=0.0001572 sec=601.4
+[gpu1]   st-posonly_seed0 it=800 loss=0.04068 lr=9.567e-05 sec=75.4
+[gpu0]   teacher_seed2 it=10000 loss=0.09073 lr=0.000156 sec=604.1 val_ap_MA=0.9471 val_ap_HE=0.8765 val_ap_EX=0.8597 val_ap_SE=nan val_score=0.8945
+[gpu1]   st-posonly_seed0 it=850 loss=0.04476 lr=9.512e-05 sec=78.4
+[gpu0]   teacher_seed2 it=10050 loss=0.07844 lr=0.0001548 sec=608.5
+[gpu1]   st-posonly_seed0 it=900 loss=0.03611 lr=9.454e-05 sec=81.4
+[gpu0]   teacher_seed2 it=10100 loss=0.07415 lr=0.0001536 sec=611.2
+[gpu1]   st-posonly_seed0 it=950 loss=0.02703 lr=9.393e-05 sec=84.4
+[gpu0]   teacher_seed2 it=10150 loss=0.068 lr=0.0001524 sec=614
+[gpu1]   st-posonly_seed0 it=1000 loss=0.02547 lr=9.329e-05 sec=87.4
+[gpu0]   teacher_seed2 it=10200 loss=0.08304 lr=0.0001512 sec=616.8
+[gpu1]   st-posonly_seed0 it=1050 loss=0.06315 lr=9.262e-05 sec=90.4
+[gpu0]   teacher_seed2 it=10250 loss=0.07344 lr=0.00015 sec=619.6
+[gpu1]   st-posonly_seed0 it=1100 loss=0.03327 lr=9.192e-05 sec=93.4
+[gpu0]   teacher_seed2 it=10300 loss=0.08672 lr=0.0001488 sec=622.2
+[gpu1]   st-posonly_seed0 it=1150 loss=0.05768 lr=9.119e-05 sec=96.3
+[gpu0]   teacher_seed2 it=10350 loss=0.07551 lr=0.0001476 sec=624.8
+[gpu1]   st-posonly_seed0 it=1200 loss=0.04112 lr=9.044e-05 sec=99.3
+[gpu0]   teacher_seed2 it=10400 loss=0.1166 lr=0.0001464 sec=627.8
+[gpu1]   st-posonly_seed0 it=1250 loss=0.04519 lr=8.965e-05 sec=102.3
+[gpu0]   teacher_seed2 it=10450 loss=0.08762 lr=0.0001451 sec=630.6
+[gpu1]   st-posonly_seed0 it=1300 loss=0.04118 lr=8.884e-05 sec=105.4
+[gpu0]   teacher_seed2 it=10500 loss=0.0752 lr=0.0001439 sec=633.6
+[gpu0]   teacher_seed2 it=10550 loss=0.07472 lr=0.0001427 sec=636.4
+[gpu1]   st-posonly_seed0 it=1350 loss=0.05323 lr=8.8e-05 sec=108.5
+[gpu0]   teacher_seed2 it=10600 loss=0.08347 lr=0.0001415 sec=639.2
+[gpu1]   st-posonly_seed0 it=1400 loss=0.04824 lr=8.714e-05 sec=111.5
+[gpu0]   teacher_seed2 it=10650 loss=0.06067 lr=0.0001403 sec=642
+[gpu1]   st-posonly_seed0 it=1450 loss=0.04598 lr=8.625e-05 sec=114.6
+[gpu0]   teacher_seed2 it=10700 loss=0.08349 lr=0.0001391 sec=644.8
+[gpu1]   st-posonly_seed0 it=1500 loss=0.0362 lr=8.534e-05 sec=117.6
+[gpu0]   teacher_seed2 it=10750 loss=0.06076 lr=0.0001379 sec=647.5
+[gpu1]   st-posonly_seed0 it=1550 loss=0.0345 lr=8.44e-05 sec=120.6
+[gpu0]   teacher_seed2 it=10800 loss=0.08789 lr=0.0001367 sec=650.3
+[gpu1]   st-posonly_seed0 it=1600 loss=0.04624 lr=8.344e-05 sec=123.6
+[gpu0]   teacher_seed2 it=10850 loss=0.07175 lr=0.0001355 sec=653.1
+[gpu1]   st-posonly_seed0 it=1650 loss=0.03849 lr=8.245e-05 sec=126.6
+[gpu0]   teacher_seed2 it=10900 loss=0.08912 lr=0.0001343 sec=656
+[gpu1]   st-posonly_seed0 it=1700 loss=0.03363 lr=8.145e-05 sec=129.7
+[gpu0]   teacher_seed2 it=10950 loss=0.07818 lr=0.0001331 sec=658.7
+[gpu1]   st-posonly_seed0 it=1750 loss=0.0415 lr=8.042e-05 sec=132.7
+[gpu0]   teacher_seed2 it=11000 loss=0.08105 lr=0.0001319 sec=661.4 val_ap_MA=0.9754 val_ap_HE=0.8874 val_ap_EX=0.9289 val_ap_SE=nan val_score=0.9306
+[gpu1]   st-posonly_seed0 it=1800 loss=0.03457 lr=7.937e-05 sec=135.7
+[gpu0]   teacher_seed2 it=11050 loss=0.07742 lr=0.0001307 sec=666
+[gpu1]   st-posonly_seed0 it=1850 loss=0.03921 lr=7.83e-05 sec=138.6
+[gpu0]   teacher_seed2 it=11100 loss=0.07568 lr=0.0001295 sec=668.8
+[gpu1]   st-posonly_seed0 it=1900 loss=0.03066 lr=7.721e-05 sec=141.6
+[gpu0]   teacher_seed2 it=11150 loss=0.07245 lr=0.0001283 sec=671.7
+[gpu1]   st-posonly_seed0 it=1950 loss=0.04761 lr=7.61e-05 sec=144.7
+[gpu0]   teacher_seed2 it=11200 loss=0.06872 lr=0.0001271 sec=674.4
+[gpu1]   st-posonly_seed0 it=2000 loss=0.06345 lr=7.498e-05 sec=147.7
+[gpu0]   teacher_seed2 it=11250 loss=0.09593 lr=0.0001259 sec=677.2
+[gpu1]   st-posonly_seed0 it=2050 loss=0.04702 lr=7.383e-05 sec=150.8
+[gpu0]   teacher_seed2 it=11300 loss=0.07317 lr=0.0001247 sec=680
+[gpu1]   st-posonly_seed0 it=2100 loss=0.06286 lr=7.268e-05 sec=153.5
+[gpu0]   teacher_seed2 it=11350 loss=0.06076 lr=0.0001235 sec=682.6
+[gpu1]   st-posonly_seed0 it=2150 loss=0.06947 lr=7.15e-05 sec=156.4
+[gpu0]   teacher_seed2 it=11400 loss=0.07735 lr=0.0001223 sec=685.3
+[gpu1]   st-posonly_seed0 it=2200 loss=0.04225 lr=7.031e-05 sec=159.3
+[gpu0]   teacher_seed2 it=11450 loss=0.05734 lr=0.0001212 sec=688.1
+[gpu1]   st-posonly_seed0 it=2250 loss=0.05102 lr=6.911e-05 sec=162.3
+[gpu0]   teacher_seed2 it=11500 loss=0.0635 lr=0.00012 sec=690.8
+[gpu1]   st-posonly_seed0 it=2300 loss=0.05778 lr=6.789e-05 sec=165.3
+[gpu0]   teacher_seed2 it=11550 loss=0.06114 lr=0.0001188 sec=693.6
+[gpu1]   st-posonly_seed0 it=2350 loss=0.06869 lr=6.667e-05 sec=168.2
+[gpu0]   teacher_seed2 it=11600 loss=0.08976 lr=0.0001176 sec=696.4
+[gpu1]   st-posonly_seed0 it=2400 loss=0.03974 lr=6.543e-05 sec=171.1
+[gpu0]   teacher_seed2 it=11650 loss=0.08459 lr=0.0001164 sec=699.2
+[gpu1]   st-posonly_seed0 it=2450 loss=0.04896 lr=6.418e-05 sec=173.9
+[gpu0]   teacher_seed2 it=11700 loss=0.07701 lr=0.0001153 sec=701.9
+[gpu0]   teacher_seed2 it=11750 loss=0.07549 lr=0.0001141 sec=704.6
+[gpu1]   st-posonly_seed0 it=2500 loss=0.03083 lr=6.292e-05 sec=176.8
+[gpu0]   teacher_seed2 it=11800 loss=0.06786 lr=0.0001129 sec=707.4
+[gpu1]   st-posonly_seed0 it=2550 loss=0.06073 lr=6.165e-05 sec=179.6
+[gpu0]   teacher_seed2 it=11850 loss=0.07267 lr=0.0001117 sec=710.2
+[gpu1]   st-posonly_seed0 it=2600 loss=0.06596 lr=6.037e-05 sec=182.5
+[gpu0]   teacher_seed2 it=11900 loss=0.08322 lr=0.0001106 sec=713
+[gpu1]   st-posonly_seed0 it=2650 loss=0.05921 lr=5.909e-05 sec=185.3
+[gpu0]   teacher_seed2 it=11950 loss=0.07575 lr=0.0001094 sec=715.8
+[gpu1]   st-posonly_seed0 it=2700 loss=0.04635 lr=5.78e-05 sec=188.4
+[gpu1]   st-posonly_seed0 it=2750 loss=0.04718 lr=5.65e-05 sec=191.6
+[gpu0]   teacher_seed2 it=12000 loss=0.0682 lr=0.0001082 sec=718.7 val_ap_MA=0.9574 val_ap_HE=0.8671 val_ap_EX=0.8723 val_ap_SE=nan val_score=0.899
+[gpu1]   st-posonly_seed0 it=2800 loss=0.02996 lr=5.52e-05 sec=194.7
+[gpu0]   teacher_seed2 it=12050 loss=0.07729 lr=0.0001071 sec=723.2
+[gpu1]   st-posonly_seed0 it=2850 loss=0.04278 lr=5.39e-05 sec=197.8
+[gpu0]   teacher_seed2 it=12100 loss=0.09782 lr=0.0001059 sec=726
+[gpu1]   st-posonly_seed0 it=2900 loss=0.04734 lr=5.259e-05 sec=200.7
+[gpu0]   teacher_seed2 it=12150 loss=0.06261 lr=0.0001048 sec=728.9
+[gpu0]   teacher_seed2 it=12200 loss=0.06674 lr=0.0001036 sec=731.7
+[gpu1]   st-posonly_seed0 it=2950 loss=0.04755 lr=5.128e-05 sec=203.7
+[gpu0]   teacher_seed2 it=12250 loss=0.111 lr=0.0001025 sec=734.5
+[gpu1]   st-posonly_seed0 it=3000 loss=0.04436 lr=4.997e-05 sec=206.8
+[gpu0]   teacher_seed2 it=12300 loss=0.06577 lr=0.0001013 sec=737.4
+[gpu1]   st-posonly_seed0 it=3050 loss=0.04928 lr=4.866e-05 sec=209.8
+[gpu0]   teacher_seed2 it=12350 loss=0.07921 lr=0.0001002 sec=740.2
+[gpu1]   st-posonly_seed0 it=3100 loss=0.03745 lr=4.736e-05 sec=212.8
+[gpu0]   teacher_seed2 it=12400 loss=0.06173 lr=9.905e-05 sec=743
+[gpu1]   st-posonly_seed0 it=3150 loss=0.04837 lr=4.605e-05 sec=215.8
+[gpu0]   teacher_seed2 it=12450 loss=0.06671 lr=9.792e-05 sec=745.8
+[gpu1]   st-posonly_seed0 it=3200 loss=0.04662 lr=4.475e-05 sec=218.8
+[gpu0]   teacher_seed2 it=12500 loss=0.05827 lr=9.679e-05 sec=748.6
+[gpu1]   st-posonly_seed0 it=3250 loss=0.03409 lr=4.345e-05 sec=221.8
+[gpu0]   teacher_seed2 it=12550 loss=0.08056 lr=9.566e-05 sec=751.4
+[gpu1]   st-posonly_seed0 it=3300 loss=0.05687 lr=4.215e-05 sec=224.8
+[gpu0]   teacher_seed2 it=12600 loss=0.05709 lr=9.453e-05 sec=754.2
+[gpu1]   st-posonly_seed0 it=3350 loss=0.05864 lr=4.086e-05 sec=227.7
+[gpu0]   teacher_seed2 it=12650 loss=0.05885 lr=9.341e-05 sec=757.1
+[gpu1]   st-posonly_seed0 it=3400 loss=0.03891 lr=3.958e-05 sec=230.7
+[gpu0]   teacher_seed2 it=12700 loss=0.05848 lr=9.23e-05 sec=759.9
+[gpu1]   st-posonly_seed0 it=3450 loss=0.0386 lr=3.83e-05 sec=233.7
+[gpu0]   teacher_seed2 it=12750 loss=0.07355 lr=9.118e-05 sec=762.7
+[gpu1]   st-posonly_seed0 it=3500 loss=0.04301 lr=3.703e-05 sec=236.7
+[gpu0]   teacher_seed2 it=12800 loss=0.09081 lr=9.007e-05 sec=765.4
+[gpu1]   st-posonly_seed0 it=3550 loss=0.07339 lr=3.577e-05 sec=239.6
+[gpu0]   teacher_seed2 it=12850 loss=0.07817 lr=8.897e-05 sec=768.3
+[gpu1]   st-posonly_seed0 it=3600 loss=0.0431 lr=3.452e-05 sec=242.6
+[gpu0]   teacher_seed2 it=12900 loss=0.07166 lr=8.787e-05 sec=771.1
+[gpu1]   st-posonly_seed0 it=3650 loss=0.05974 lr=3.328e-05 sec=245.6
+[gpu0]   teacher_seed2 it=12950 loss=0.06347 lr=8.677e-05 sec=773.9
+[gpu1]   st-posonly_seed0 it=3700 loss=0.06241 lr=3.206e-05 sec=248.6
+[gpu0]   teacher_seed2 it=13000 loss=0.07631 lr=8.567e-05 sec=776.8 val_ap_MA=0.9686 val_ap_HE=0.8978 val_ap_EX=0.9122 val_ap_SE=nan val_score=0.9262
+[gpu1]   st-posonly_seed0 it=3750 loss=0.04103 lr=3.084e-05 sec=251.6
+[gpu0]   teacher_seed2 it=13050 loss=0.06363 lr=8.458e-05 sec=781.3
+[gpu1]   st-posonly_seed0 it=3800 loss=0.0482 lr=2.964e-05 sec=254.7
+[gpu0]   teacher_seed2 it=13100 loss=0.06978 lr=8.35e-05 sec=784.1
+[gpu1]   st-posonly_seed0 it=3850 loss=0.0476 lr=2.845e-05 sec=257.7
+[gpu0]   teacher_seed2 it=13150 loss=0.069 lr=8.242e-05 sec=786.9
+[gpu1]   st-posonly_seed0 it=3900 loss=0.04052 lr=2.728e-05 sec=260.7
+[gpu0]   teacher_seed2 it=13200 loss=0.06831 lr=8.134e-05 sec=789.6
+[gpu1]   st-posonly_seed0 it=3950 loss=0.04379 lr=2.612e-05 sec=263.7
+[gpu0]   teacher_seed2 it=13250 loss=0.05896 lr=8.027e-05 sec=792.5
+[gpu1]   st-posonly_seed0 it=4000 loss=0.03528 lr=2.498e-05 sec=266.8
+[gpu0]   teacher_seed2 it=13300 loss=0.06716 lr=7.92e-05 sec=795.3
+[gpu1]   st-posonly_seed0 it=4050 loss=0.03763 lr=2.385e-05 sec=269.9
+[gpu0]   teacher_seed2 it=13350 loss=0.08963 lr=7.814e-05 sec=798.2
+[gpu1]   st-posonly_seed0 it=4100 loss=0.046 lr=2.275e-05 sec=272.9
+[gpu0]   teacher_seed2 it=13400 loss=0.07313 lr=7.708e-05 sec=801
+[gpu1]   st-posonly_seed0 it=4150 loss=0.03554 lr=2.166e-05 sec=275.8
+[gpu0]   teacher_seed2 it=13450 loss=0.0622 lr=7.603e-05 sec=803.8
+[gpu0]   teacher_seed2 it=13500 loss=0.06532 lr=7.498e-05 sec=806.6
+[gpu1]   st-posonly_seed0 it=4200 loss=0.03838 lr=2.059e-05 sec=278.9
+[gpu0]   teacher_seed2 it=13550 loss=0.07111 lr=7.394e-05 sec=809.4
+[gpu1]   st-posonly_seed0 it=4250 loss=0.04028 lr=1.954e-05 sec=282
+[gpu0]   teacher_seed2 it=13600 loss=0.07082 lr=7.29e-05 sec=812.1
+[gpu1]   st-posonly_seed0 it=4300 loss=0.04494 lr=1.851e-05 sec=285.1
+[gpu0]   teacher_seed2 it=13650 loss=0.06286 lr=7.186e-05 sec=814.9
+[gpu1]   st-posonly_seed0 it=4350 loss=0.03634 lr=1.751e-05 sec=288.2
+[gpu0]   teacher_seed2 it=13700 loss=0.05524 lr=7.083e-05 sec=817.8
+[gpu1]   st-posonly_seed0 it=4400 loss=0.03326 lr=1.652e-05 sec=291.3
+[gpu0]   teacher_seed2 it=13750 loss=0.09167 lr=6.981e-05 sec=820.5
+[gpu1]   st-posonly_seed0 it=4450 loss=0.05309 lr=1.556e-05 sec=294.3
+[gpu0]   teacher_seed2 it=13800 loss=0.09156 lr=6.879e-05 sec=823.4
+[gpu1]   st-posonly_seed0 it=4500 loss=0.05232 lr=1.463e-05 sec=297.4
+[gpu0]   teacher_seed2 it=13850 loss=0.06165 lr=6.778e-05 sec=826.2
+[gpu1]   st-posonly_seed0 it=4550 loss=0.0494 lr=1.371e-05 sec=300.4
+[gpu0]   teacher_seed2 it=13900 loss=0.06154 lr=6.677e-05 sec=829
+[gpu1]   st-posonly_seed0 it=4600 loss=0.06567 lr=1.283e-05 sec=303.4
+[gpu0]   teacher_seed2 it=13950 loss=0.07704 lr=6.577e-05 sec=831.8
+[gpu1]   st-posonly_seed0 it=4650 loss=0.05146 lr=1.196e-05 sec=306.5
+[gpu0]   teacher_seed2 it=14000 loss=0.0791 lr=6.477e-05 sec=834.7 val_ap_MA=0.9596 val_ap_HE=0.8924 val_ap_EX=0.9221 val_ap_SE=nan val_score=0.9247
+[gpu1]   st-posonly_seed0 it=4700 loss=0.03674 lr=1.113e-05 sec=309.5
+[gpu0]   teacher_seed2 it=14050 loss=0.07604 lr=6.378e-05 sec=839.3
+[gpu1]   st-posonly_seed0 it=4750 loss=0.05214 lr=1.032e-05 sec=312.4
+[gpu0]   teacher_seed2 it=14100 loss=0.05987 lr=6.279e-05 sec=842.1
+[gpu1]   st-posonly_seed0 it=4800 loss=0.0367 lr=9.534e-06 sec=315.4
+[gpu0]   teacher_seed2 it=14150 loss=0.05487 lr=6.181e-05 sec=844.8
+[gpu1]   st-posonly_seed0 it=4850 loss=0.05538 lr=8.779e-06 sec=318.4
+[gpu0]   teacher_seed2 it=14200 loss=0.05903 lr=6.084e-05 sec=847.7
+[gpu1]   st-posonly_seed0 it=4900 loss=0.0371 lr=8.052e-06 sec=321.3
+[gpu0]   teacher_seed2 it=14250 loss=0.07517 lr=5.987e-05 sec=850.5
+[gpu1]   st-posonly_seed0 it=4950 loss=0.04189 lr=7.354e-06 sec=324.4
+[gpu0]   teacher_seed2 it=14300 loss=0.05984 lr=5.891e-05 sec=853.3
+[gpu1]   st-posonly_seed0 it=5000 loss=0.03976 lr=6.686e-06 sec=327.4
+[gpu0]   teacher_seed2 it=14350 loss=0.0659 lr=5.795e-05 sec=856.1
+[gpu1]   st-posonly_seed0 it=5050 loss=0.04989 lr=6.047e-06 sec=330.4
+[gpu0]   teacher_seed2 it=14400 loss=0.05939 lr=5.7e-05 sec=858.9
+[gpu1]   st-posonly_seed0 it=5100 loss=0.03787 lr=5.438e-06 sec=333.4
+[gpu0]   teacher_seed2 it=14450 loss=0.07829 lr=5.605e-05 sec=861.8
+[gpu1]   st-posonly_seed0 it=5150 loss=0.02917 lr=4.859e-06 sec=336.4
+[gpu0]   teacher_seed2 it=14500 loss=0.07576 lr=5.511e-05 sec=864.5
+[gpu1]   st-posonly_seed0 it=5200 loss=0.05388 lr=4.312e-06 sec=339.3
+[gpu0]   teacher_seed2 it=14550 loss=0.07356 lr=5.418e-05 sec=867.4
+[gpu0]   teacher_seed2 it=14600 loss=0.09637 lr=5.326e-05 sec=870.2
+[gpu1]   st-posonly_seed0 it=5250 loss=0.03841 lr=3.796e-06 sec=342.3
+[gpu0]   teacher_seed2 it=14650 loss=0.09401 lr=5.233e-05 sec=873
+[gpu1]   st-posonly_seed0 it=5300 loss=0.0411 lr=3.312e-06 sec=345.4
+[gpu0]   teacher_seed2 it=14700 loss=0.07918 lr=5.142e-05 sec=875.9
+[gpu1]   st-posonly_seed0 it=5350 loss=0.05561 lr=2.859e-06 sec=348.5
+[gpu0]   teacher_seed2 it=14750 loss=0.1793 lr=5.051e-05 sec=878.7
+[gpu1]   st-posonly_seed0 it=5400 loss=0.04034 lr=2.439e-06 sec=351.5
+[gpu0]   teacher_seed2 it=14800 loss=0.07141 lr=4.961e-05 sec=881.5
+[gpu1]   st-posonly_seed0 it=5450 loss=0.03853 lr=2.052e-06 sec=354.5
+[gpu0]   teacher_seed2 it=14850 loss=0.05306 lr=4.872e-05 sec=884.4
+[gpu1]   st-posonly_seed0 it=5500 loss=0.05709 lr=1.697e-06 sec=357.5
+[gpu0]   teacher_seed2 it=14900 loss=0.06762 lr=4.783e-05 sec=887.1
+[gpu1]   st-posonly_seed0 it=5550 loss=0.05264 lr=1.375e-06 sec=360.5
+[gpu0]   teacher_seed2 it=14950 loss=0.167 lr=4.695e-05 sec=889.8
+[gpu1]   st-posonly_seed0 it=5600 loss=0.04896 lr=1.087e-06 sec=363.5
+[gpu1]   st-posonly_seed0 it=5650 loss=0.03781 lr=8.325e-07 sec=366.6
+[gpu0]   teacher_seed2 it=15000 loss=0.05514 lr=4.607e-05 sec=892.7 val_ap_MA=0.9767 val_ap_HE=0.9096 val_ap_EX=0.9243 val_ap_SE=nan val_score=0.9369
+[gpu0]   teacher_seed2 it=15050 loss=0.05655 lr=4.521e-05 sec=897.5
+[gpu1]   st-posonly_seed0 it=5700 loss=0.05153 lr=6.115e-07 sec=369.6
+[gpu0]   teacher_seed2 it=15100 loss=0.05863 lr=4.434e-05 sec=900.3
+[gpu1]   st-posonly_seed0 it=5750 loss=0.03421 lr=4.243e-07 sec=372.6
+[gpu0]   teacher_seed2 it=15150 loss=0.05383 lr=4.349e-05 sec=903.1
+[gpu1]   st-posonly_seed0 it=5800 loss=0.04593 lr=2.712e-07 sec=375.6
+[gpu0]   teacher_seed2 it=15200 loss=0.05502 lr=4.264e-05 sec=906
+[gpu1]   st-posonly_seed0 it=5850 loss=0.02756 lr=1.521e-07 sec=378.6
+[gpu0]   teacher_seed2 it=15250 loss=0.05985 lr=4.18e-05 sec=908.9
+[gpu1]   st-posonly_seed0 it=5900 loss=0.04266 lr=6.716e-08 sec=381.5
+[gpu0]   teacher_seed2 it=15300 loss=0.05672 lr=4.097e-05 sec=911.8
+[gpu1]   st-posonly_seed0 it=5950 loss=0.03905 lr=1.646e-08 sec=384.6
+[gpu0]   teacher_seed2 it=15350 loss=0.06408 lr=4.014e-05 sec=914.6
+[gpu1]   st-posonly_seed0 it=6000 loss=0.04515 lr=6.854e-12 sec=387.6
+[gpu1] [train] /opt/data/private/SynFoC/code_1/r2s3_out/runs/st-posonly_seed0: done, checkpoint it 6000, 388 s
+[gpu0]   teacher_seed2 it=15400 loss=0.07701 lr=3.932e-05 sec=917.5
+[gpu1] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu1]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu0]   teacher_seed2 it=15450 loss=0.06685 lr=3.851e-05 sec=920.3
+[gpu0]   teacher_seed2 it=15500 loss=0.07909 lr=3.771e-05 sec=923.1
+[gpu0]   teacher_seed2 it=15550 loss=0.07792 lr=3.691e-05 sec=925.9
+[gpu0]   teacher_seed2 it=15600 loss=0.08312 lr=3.612e-05 sec=928.7
+[gpu0]   teacher_seed2 it=15650 loss=0.06234 lr=3.534e-05 sec=931.5
+[gpu0]   teacher_seed2 it=15700 loss=0.07177 lr=3.456e-05 sec=934.3
+[gpu0]   teacher_seed2 it=15750 loss=0.05333 lr=3.379e-05 sec=937.2
+[gpu0]   teacher_seed2 it=15800 loss=0.05938 lr=3.303e-05 sec=940
+[gpu0]   teacher_seed2 it=15850 loss=0.0604 lr=3.228e-05 sec=942.8
+[gpu1] [infer] st-posonly seed 0 mnms target_test: 325 images, p in [4.68e-24, 1] MA=0.965 HE=0.922 EX=0.949 SE=nan
+[gpu0]   teacher_seed2 it=15900 loss=0.06329 lr=3.154e-05 sec=945.6
+[gpu1] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu1]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu0]   teacher_seed2 it=15950 loss=0.05779 lr=3.08e-05 sec=948.5
+[gpu0]   teacher_seed2 it=16000 loss=0.07848 lr=3.007e-05 sec=951.3 val_ap_MA=0.9689 val_ap_HE=0.9057 val_ap_EX=0.9095 val_ap_SE=nan val_score=0.9281
+[gpu0]   teacher_seed2 it=16050 loss=0.07685 lr=2.935e-05 sec=955.7
+[gpu0]   teacher_seed2 it=16100 loss=0.07274 lr=2.863e-05 sec=958.5
+[gpu0]   teacher_seed2 it=16150 loss=0.06125 lr=2.793e-05 sec=961.3
+[gpu0]   teacher_seed2 it=16200 loss=0.07071 lr=2.723e-05 sec=964.1
+[gpu0]   teacher_seed2 it=16250 loss=0.06151 lr=2.654e-05 sec=966.8
+[gpu0]   teacher_seed2 it=16300 loss=0.06572 lr=2.586e-05 sec=969.6
+[gpu0]   teacher_seed2 it=16350 loss=0.05896 lr=2.518e-05 sec=972.4
+[gpu0]   teacher_seed2 it=16400 loss=0.0582 lr=2.452e-05 sec=975.2
+[gpu0]   teacher_seed2 it=16450 loss=0.05018 lr=2.386e-05 sec=978
+[gpu0]   teacher_seed2 it=16500 loss=0.06259 lr=2.321e-05 sec=980.7
+[gpu0]   teacher_seed2 it=16550 loss=0.07059 lr=2.257e-05 sec=983.6
+[gpu0]   teacher_seed2 it=16600 loss=0.06992 lr=2.193e-05 sec=986.4
+[gpu0]   teacher_seed2 it=16650 loss=0.05603 lr=2.131e-05 sec=989.2
+[gpu1] [infer] st-posonly seed 0 mnms source_test: 538 images, p in [2.4e-22, 1] MA=0.988 HE=0.928 EX=0.965 SE=nan
+[gpu1] [r2s3] 2026-11-17T02:25:45+08:00 gpu 1: done st-posonly_seed0 in 465 s
+[gpu1] [r2s3] 2026-11-17T02:25:45+08:00 gpu 1: start st-none_seed1
+[gpu0]   teacher_seed2 it=16700 loss=0.06779 lr=2.069e-05 sec=992.1
+[gpu0]   teacher_seed2 it=16750 loss=0.08203 lr=2.008e-05 sec=994.9
+[gpu0]   teacher_seed2 it=16800 loss=0.05562 lr=1.948e-05 sec=997.7
+[gpu0]   teacher_seed2 it=16850 loss=0.05875 lr=1.889e-05 sec=1000
+[gpu0]   teacher_seed2 it=16900 loss=0.06616 lr=1.831e-05 sec=1003
+[gpu0]   teacher_seed2 it=16950 loss=0.0646 lr=1.774e-05 sec=1006
+[gpu0]   teacher_seed2 it=17000 loss=0.0723 lr=1.717e-05 sec=1009 val_ap_MA=0.9693 val_ap_HE=0.9122 val_ap_EX=0.9124 val_ap_SE=nan val_score=0.9313
+[gpu0]   teacher_seed2 it=17050 loss=0.06348 lr=1.661e-05 sec=1013
+[gpu0]   teacher_seed2 it=17100 loss=0.0629 lr=1.606e-05 sec=1016
+[gpu1] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu1]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu0]   teacher_seed2 it=17150 loss=0.05877 lr=1.553e-05 sec=1019
+[gpu0]   teacher_seed2 it=17200 loss=0.06503 lr=1.499e-05 sec=1022
+[gpu1]   st-none_seed1 it=50 loss=0.04908 lr=9.998e-05 sec=29.6
+[gpu0]   teacher_seed2 it=17250 loss=0.05044 lr=1.447e-05 sec=1025
+[gpu1]   st-none_seed1 it=100 loss=0.05099 lr=9.993e-05 sec=32.6
+[gpu0]   teacher_seed2 it=17300 loss=0.04928 lr=1.396e-05 sec=1028
+[gpu1]   st-none_seed1 it=150 loss=0.04439 lr=9.984e-05 sec=35.6
+[gpu0]   teacher_seed2 it=17350 loss=0.07371 lr=1.345e-05 sec=1030
+[gpu1]   st-none_seed1 it=200 loss=0.04332 lr=9.972e-05 sec=38.7
+[gpu0]   teacher_seed2 it=17400 loss=0.05976 lr=1.296e-05 sec=1033
+[gpu1]   st-none_seed1 it=250 loss=0.06398 lr=9.957e-05 sec=41.7
+[gpu0]   teacher_seed2 it=17450 loss=0.06291 lr=1.247e-05 sec=1036
+[gpu1]   st-none_seed1 it=300 loss=0.07496 lr=9.938e-05 sec=44.7
+[gpu0]   teacher_seed2 it=17500 loss=0.05461 lr=1.199e-05 sec=1039
+[gpu1]   st-none_seed1 it=350 loss=0.05367 lr=9.916e-05 sec=47.9
+[gpu0]   teacher_seed2 it=17550 loss=0.06862 lr=1.152e-05 sec=1042
+[gpu1]   st-none_seed1 it=400 loss=0.04866 lr=9.89e-05 sec=50.8
+[gpu0]   teacher_seed2 it=17600 loss=0.06931 lr=1.106e-05 sec=1045
+[gpu1]   st-none_seed1 it=450 loss=0.04503 lr=9.861e-05 sec=53.8
+[gpu0]   teacher_seed2 it=17650 loss=0.06206 lr=1.061e-05 sec=1047
+[gpu1]   st-none_seed1 it=500 loss=0.04823 lr=9.829e-05 sec=56.9
+[gpu0]   teacher_seed2 it=17700 loss=0.06302 lr=1.017e-05 sec=1050
+[gpu1]   st-none_seed1 it=550 loss=0.04573 lr=9.793e-05 sec=59.9
+[gpu0]   teacher_seed2 it=17750 loss=0.05742 lr=9.739e-06 sec=1053
+[gpu0]   teacher_seed2 it=17800 loss=0.05772 lr=9.315e-06 sec=1056
+[gpu1]   st-none_seed1 it=600 loss=0.06807 lr=9.754e-05 sec=62.9
+[gpu0]   teacher_seed2 it=17850 loss=0.05651 lr=8.901e-06 sec=1059
+[gpu1]   st-none_seed1 it=650 loss=0.03762 lr=9.712e-05 sec=66
+[gpu0]   teacher_seed2 it=17900 loss=0.06113 lr=8.495e-06 sec=1061
+[gpu1]   st-none_seed1 it=700 loss=0.04629 lr=9.667e-05 sec=69.1
+[gpu0]   teacher_seed2 it=17950 loss=0.06998 lr=8.099e-06 sec=1064
+[gpu1]   st-none_seed1 it=750 loss=0.07518 lr=9.618e-05 sec=72.2
+[gpu1]   st-none_seed1 it=800 loss=0.05147 lr=9.567e-05 sec=75.2
+[gpu0]   teacher_seed2 it=18000 loss=0.06151 lr=7.712e-06 sec=1067 val_ap_MA=0.9732 val_ap_HE=0.9128 val_ap_EX=0.9096 val_ap_SE=nan val_score=0.9319
+[gpu1]   st-none_seed1 it=850 loss=0.05116 lr=9.512e-05 sec=78.2
+[gpu0]   teacher_seed2 it=18050 loss=0.06986 lr=7.334e-06 sec=1072
+[gpu0]   teacher_seed2 it=18100 loss=0.06076 lr=6.965e-06 sec=1074
+[gpu1]   st-none_seed1 it=900 loss=0.05873 lr=9.454e-05 sec=81.3
+[gpu0]   teacher_seed2 it=18150 loss=0.07161 lr=6.606e-06 sec=1077
+[gpu1]   st-none_seed1 it=950 loss=0.08475 lr=9.393e-05 sec=84.3
+[gpu0]   teacher_seed2 it=18200 loss=0.05941 lr=6.256e-06 sec=1080
+[gpu1]   st-none_seed1 it=1000 loss=0.05001 lr=9.329e-05 sec=87.3
+[gpu0]   teacher_seed2 it=18250 loss=0.06801 lr=5.916e-06 sec=1083
+[gpu1]   st-none_seed1 it=1050 loss=0.05963 lr=9.262e-05 sec=90.2
+[gpu0]   teacher_seed2 it=18300 loss=0.08426 lr=5.584e-06 sec=1086
+[gpu1]   st-none_seed1 it=1100 loss=0.04608 lr=9.192e-05 sec=93.2
+[gpu0]   teacher_seed2 it=18350 loss=0.05991 lr=5.262e-06 sec=1088
+[gpu1]   st-none_seed1 it=1150 loss=0.06312 lr=9.119e-05 sec=96.3
+[gpu0]   teacher_seed2 it=18400 loss=0.07359 lr=4.95e-06 sec=1091
+[gpu1]   st-none_seed1 it=1200 loss=0.05352 lr=9.044e-05 sec=99.4
+[gpu0]   teacher_seed2 it=18450 loss=0.0603 lr=4.647e-06 sec=1094
+[gpu1]   st-none_seed1 it=1250 loss=0.03986 lr=8.965e-05 sec=102.4
+[gpu0]   teacher_seed2 it=18500 loss=0.0719 lr=4.353e-06 sec=1097
+[gpu1]   st-none_seed1 it=1300 loss=0.1005 lr=8.884e-05 sec=105.5
+[gpu0]   teacher_seed2 it=18550 loss=0.07069 lr=4.069e-06 sec=1100
+[gpu1]   st-none_seed1 it=1350 loss=0.05349 lr=8.8e-05 sec=108.5
+[gpu0]   teacher_seed2 it=18600 loss=0.06459 lr=3.794e-06 sec=1102
+[gpu1]   st-none_seed1 it=1400 loss=0.04234 lr=8.714e-05 sec=111.5
+[gpu0]   teacher_seed2 it=18650 loss=0.08026 lr=3.529e-06 sec=1105
+[gpu1]   st-none_seed1 it=1450 loss=0.05654 lr=8.625e-05 sec=114.5
+[gpu0]   teacher_seed2 it=18700 loss=0.05552 lr=3.273e-06 sec=1108
+[gpu1]   st-none_seed1 it=1500 loss=0.04574 lr=8.534e-05 sec=117.5
+[gpu0]   teacher_seed2 it=18750 loss=0.07143 lr=3.027e-06 sec=1111
+[gpu1]   st-none_seed1 it=1550 loss=0.05085 lr=8.44e-05 sec=120.5
+[gpu0]   teacher_seed2 it=18800 loss=0.05894 lr=2.79e-06 sec=1114
+[gpu0]   teacher_seed2 it=18850 loss=0.062 lr=2.563e-06 sec=1117
+[gpu1]   st-none_seed1 it=1600 loss=0.04773 lr=8.344e-05 sec=123.6
+[gpu0]   teacher_seed2 it=18900 loss=0.05179 lr=2.345e-06 sec=1119
+[gpu1]   st-none_seed1 it=1650 loss=0.1762 lr=8.245e-05 sec=126.6
+[gpu0]   teacher_seed2 it=18950 loss=0.05964 lr=2.137e-06 sec=1122
+[gpu1]   st-none_seed1 it=1700 loss=0.08339 lr=8.145e-05 sec=129.6
+[gpu1]   st-none_seed1 it=1750 loss=0.05132 lr=8.042e-05 sec=132.6
+[gpu0]   teacher_seed2 it=19000 loss=0.0582 lr=1.939e-06 sec=1125 val_ap_MA=0.9668 val_ap_HE=0.9083 val_ap_EX=0.9155 val_ap_SE=nan val_score=0.9302
+[gpu1]   st-none_seed1 it=1800 loss=0.05017 lr=7.937e-05 sec=135.6
+[gpu0]   teacher_seed2 it=19050 loss=0.07008 lr=1.75e-06 sec=1129
+[gpu1]   st-none_seed1 it=1850 loss=0.04319 lr=7.83e-05 sec=138.6
+[gpu0]   teacher_seed2 it=19100 loss=0.06343 lr=1.571e-06 sec=1132
+[gpu1]   st-none_seed1 it=1900 loss=0.05692 lr=7.721e-05 sec=141.6
+[gpu0]   teacher_seed2 it=19150 loss=0.07292 lr=1.401e-06 sec=1135
+[gpu1]   st-none_seed1 it=1950 loss=0.04142 lr=7.61e-05 sec=144.6
+[gpu0]   teacher_seed2 it=19200 loss=0.08421 lr=1.241e-06 sec=1138
+[gpu0]   teacher_seed2 it=19250 loss=0.06946 lr=1.091e-06 sec=1140
+[gpu1]   st-none_seed1 it=2000 loss=0.03799 lr=7.498e-05 sec=147.7
+[gpu0]   teacher_seed2 it=19300 loss=0.0563 lr=9.501e-07 sec=1143
+[gpu1]   st-none_seed1 it=2050 loss=0.04547 lr=7.383e-05 sec=150.8
+[gpu0]   teacher_seed2 it=19350 loss=0.06902 lr=8.192e-07 sec=1146
+[gpu1]   st-none_seed1 it=2100 loss=0.05207 lr=7.268e-05 sec=153.8
+[gpu0]   teacher_seed2 it=19400 loss=0.0589 lr=6.979e-07 sec=1149
+[gpu1]   st-none_seed1 it=2150 loss=0.03849 lr=7.15e-05 sec=156.8
+[gpu0]   teacher_seed2 it=19450 loss=0.07032 lr=5.863e-07 sec=1152
+[gpu1]   st-none_seed1 it=2200 loss=0.07936 lr=7.031e-05 sec=159.9
+[gpu0]   teacher_seed2 it=19500 loss=0.07335 lr=4.845e-07 sec=1154
+[gpu1]   st-none_seed1 it=2250 loss=0.04008 lr=6.911e-05 sec=162.9
+[gpu0]   teacher_seed2 it=19550 loss=0.06326 lr=3.923e-07 sec=1157
+[gpu1]   st-none_seed1 it=2300 loss=0.05095 lr=6.789e-05 sec=165.9
+[gpu0]   teacher_seed2 it=19600 loss=0.07065 lr=3.098e-07 sec=1160
+[gpu1]   st-none_seed1 it=2350 loss=0.08429 lr=6.667e-05 sec=169
+[gpu0]   teacher_seed2 it=19650 loss=0.06154 lr=2.37e-07 sec=1163
+[gpu1]   st-none_seed1 it=2400 loss=0.04969 lr=6.543e-05 sec=172
+[gpu0]   teacher_seed2 it=19700 loss=0.08455 lr=1.74e-07 sec=1166
+[gpu1]   st-none_seed1 it=2450 loss=0.04374 lr=6.418e-05 sec=175
+[gpu0]   teacher_seed2 it=19750 loss=0.05225 lr=1.207e-07 sec=1168
+[gpu1]   st-none_seed1 it=2500 loss=0.06512 lr=6.292e-05 sec=178
+[gpu0]   teacher_seed2 it=19800 loss=0.05807 lr=7.708e-08 sec=1171
+[gpu0]   teacher_seed2 it=19850 loss=0.05808 lr=4.322e-08 sec=1174
+[gpu1]   st-none_seed1 it=2550 loss=0.04781 lr=6.165e-05 sec=181
+[gpu0]   teacher_seed2 it=19900 loss=0.07755 lr=1.908e-08 sec=1177
+[gpu1]   st-none_seed1 it=2600 loss=0.05772 lr=6.037e-05 sec=184
+[gpu0]   teacher_seed2 it=19950 loss=0.09269 lr=4.674e-09 sec=1180
+[gpu1]   st-none_seed1 it=2650 loss=0.0715 lr=5.909e-05 sec=187
+[gpu1]   st-none_seed1 it=2700 loss=0.05141 lr=5.78e-05 sec=190
+[gpu0]   teacher_seed2 it=20000 loss=0.05514 lr=1.947e-12 sec=1182 val_ap_MA=0.9713 val_ap_HE=0.91 val_ap_EX=0.917 val_ap_SE=nan val_score=0.9328
+[gpu0] [train] /opt/data/private/SynFoC/code_1/r2s3_out/runs/teacher_seed2: done, checkpoint it 15000, 1185 s
+[gpu1]   st-none_seed1 it=2750 loss=0.05969 lr=5.65e-05 sec=193.1
+[gpu0] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu0]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu1]   st-none_seed1 it=2800 loss=0.05231 lr=5.52e-05 sec=196.2
+[gpu1]   st-none_seed1 it=2850 loss=0.04943 lr=5.39e-05 sec=199.2
+[gpu1]   st-none_seed1 it=2900 loss=0.04712 lr=5.259e-05 sec=202.2
+[gpu1]   st-none_seed1 it=2950 loss=0.07895 lr=5.128e-05 sec=205.3
+[gpu1]   st-none_seed1 it=3000 loss=0.05759 lr=4.997e-05 sec=208.2
+[gpu1]   st-none_seed1 it=3050 loss=0.04745 lr=4.866e-05 sec=211.3
+[gpu1]   st-none_seed1 it=3100 loss=0.04544 lr=4.736e-05 sec=214.3
+[gpu1]   st-none_seed1 it=3150 loss=0.06181 lr=4.605e-05 sec=217.3
+[gpu1]   st-none_seed1 it=3200 loss=0.03439 lr=4.475e-05 sec=220.3
+[gpu1]   st-none_seed1 it=3250 loss=0.06118 lr=4.345e-05 sec=223.4
+[gpu1]   st-none_seed1 it=3300 loss=0.06637 lr=4.215e-05 sec=226.5
+[gpu1]   st-none_seed1 it=3350 loss=0.05197 lr=4.086e-05 sec=229.5
+[gpu1]   st-none_seed1 it=3400 loss=0.0416 lr=3.958e-05 sec=232.4
+[gpu1]   st-none_seed1 it=3450 loss=0.04074 lr=3.83e-05 sec=235.5
+[gpu1]   st-none_seed1 it=3500 loss=0.04834 lr=3.703e-05 sec=238.5
+[gpu1]   st-none_seed1 it=3550 loss=0.1257 lr=3.577e-05 sec=241.5
+[gpu0] [infer] teacher seed 2 mnms pool: 1342 images, p in [1.19e-17, 1] 
+[gpu1]   st-none_seed1 it=3600 loss=0.04287 lr=3.452e-05 sec=244.6
+[gpu0] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu0]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu1]   st-none_seed1 it=3650 loss=0.05539 lr=3.328e-05 sec=247.8
+[gpu1]   st-none_seed1 it=3700 loss=0.08322 lr=3.206e-05 sec=250.7
+[gpu1]   st-none_seed1 it=3750 loss=0.08628 lr=3.084e-05 sec=253.7
+[gpu1]   st-none_seed1 it=3800 loss=0.05805 lr=2.964e-05 sec=256.8
+[gpu1]   st-none_seed1 it=3850 loss=0.03987 lr=2.845e-05 sec=259.7
+[gpu1]   st-none_seed1 it=3900 loss=0.0444 lr=2.728e-05 sec=262.6
+[gpu1]   st-none_seed1 it=3950 loss=0.04839 lr=2.612e-05 sec=265.6
+[gpu1]   st-none_seed1 it=4000 loss=0.05484 lr=2.498e-05 sec=268.6
+[gpu1]   st-none_seed1 it=4050 loss=0.05621 lr=2.385e-05 sec=271.6
+[gpu0] [infer] teacher seed 2 mnms target_test: 325 images, p in [5.02e-17, 1] MA=0.981 HE=0.924 EX=0.955 SE=nan
+[gpu0] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu0]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu1]   st-none_seed1 it=4100 loss=0.07378 lr=2.275e-05 sec=274.7
+[gpu1]   st-none_seed1 it=4150 loss=0.04098 lr=2.166e-05 sec=277.7
+[gpu1]   st-none_seed1 it=4200 loss=0.03298 lr=2.059e-05 sec=280.7
+[gpu1]   st-none_seed1 it=4250 loss=0.05126 lr=1.954e-05 sec=283.6
+[gpu1]   st-none_seed1 it=4300 loss=0.04891 lr=1.851e-05 sec=286.6
+[gpu1]   st-none_seed1 it=4350 loss=0.04594 lr=1.751e-05 sec=289.7
+[gpu1]   st-none_seed1 it=4400 loss=0.06443 lr=1.652e-05 sec=292.7
+[gpu1]   st-none_seed1 it=4450 loss=0.04462 lr=1.556e-05 sec=295.7
+[gpu1]   st-none_seed1 it=4500 loss=0.04442 lr=1.463e-05 sec=298.6
+[gpu1]   st-none_seed1 it=4550 loss=0.03632 lr=1.371e-05 sec=301.7
+[gpu1]   st-none_seed1 it=4600 loss=0.06977 lr=1.283e-05 sec=304.7
+[gpu1]   st-none_seed1 it=4650 loss=0.04151 lr=1.196e-05 sec=307.7
+[gpu1]   st-none_seed1 it=4700 loss=0.03412 lr=1.113e-05 sec=310.7
+[gpu1]   st-none_seed1 it=4750 loss=0.04384 lr=1.032e-05 sec=313.8
+[gpu0] [infer] teacher seed 2 mnms source_test: 538 images, p in [1.45e-16, 1] MA=0.988 HE=0.926 EX=0.959 SE=nan
+[gpu1]   st-none_seed1 it=4800 loss=0.03722 lr=9.534e-06 sec=316.8
+[gpu1]   st-none_seed1 it=4850 loss=0.06192 lr=8.779e-06 sec=319.7
+[gpu1]   st-none_seed1 it=4900 loss=0.05031 lr=8.052e-06 sec=322.5
+[gpu1]   st-none_seed1 it=4950 loss=0.03815 lr=7.354e-06 sec=325.4
+[gpu1]   st-none_seed1 it=5000 loss=0.05044 lr=6.686e-06 sec=328.3
+[gpu1]   st-none_seed1 it=5050 loss=0.04233 lr=6.047e-06 sec=331.3
+[gpu1]   st-none_seed1 it=5100 loss=0.03555 lr=5.438e-06 sec=334.3
+[gpu1]   st-none_seed1 it=5150 loss=0.03906 lr=4.859e-06 sec=337.3
+[gpu1]   st-none_seed1 it=5200 loss=0.04436 lr=4.312e-06 sec=340.3
+[gpu1]   st-none_seed1 it=5250 loss=0.05439 lr=3.796e-06 sec=343.4
+[gpu1]   st-none_seed1 it=5300 loss=0.06285 lr=3.312e-06 sec=346.3
+[gpu1]   st-none_seed1 it=5350 loss=0.03061 lr=2.859e-06 sec=349.3
+[gpu1]   st-none_seed1 it=5400 loss=0.0446 lr=2.439e-06 sec=352.3
+[gpu1]   st-none_seed1 it=5450 loss=0.04915 lr=2.052e-06 sec=355.4
+[gpu1]   st-none_seed1 it=5500 loss=0.03922 lr=1.697e-06 sec=358.5
+[gpu1]   st-none_seed1 it=5550 loss=0.04525 lr=1.375e-06 sec=361.5
+[gpu1]   st-none_seed1 it=5600 loss=0.05652 lr=1.087e-06 sec=364.5
+[gpu1]   st-none_seed1 it=5650 loss=0.05321 lr=8.325e-07 sec=367.4
+[gpu1]   st-none_seed1 it=5700 loss=0.05939 lr=6.115e-07 sec=370.5
+[gpu1]   st-none_seed1 it=5750 loss=0.05115 lr=4.243e-07 sec=373.5
+[gpu1]   st-none_seed1 it=5800 loss=0.0589 lr=2.712e-07 sec=376.5
+[gpu1]   st-none_seed1 it=5850 loss=0.04981 lr=1.521e-07 sec=379.5
+[gpu1]   st-none_seed1 it=5900 loss=0.04684 lr=6.716e-08 sec=382.5
+[gpu1]   st-none_seed1 it=5950 loss=0.04474 lr=1.646e-08 sec=385.5
+[gpu1]   st-none_seed1 it=6000 loss=0.03618 lr=6.854e-12 sec=388.5
+[gpu1] [train] /opt/data/private/SynFoC/code_1/r2s3_out/runs/st-none_seed1: done, checkpoint it 6000, 389 s
+[gpu0] [pseudo] none seed 2: 1342 pool slices
+[gpu0] [pseudo] posonly seed 2: 1342 pool slices
+[gpu0] [pseudo] seed 2: share of true pool pixels (3 structures) with teacher p < 0.1: 0.067
+[gpu0] [r2s3] 2026-11-17T02:32:20+08:00 gpu 0: done teacher_seed2 in 1388 s
+[gpu0] [r2s3] 2026-11-17T02:32:20+08:00 gpu 0: start st-posonly_seed1
+[gpu1] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu1]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu0] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu0]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu1] [infer] st-none seed 1 mnms target_test: 325 images, p in [1.3e-30, 1] MA=0.955 HE=0.895 EX=0.927 SE=nan
+[gpu1] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu1]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu0]   st-posonly_seed1 it=50 loss=0.04615 lr=9.998e-05 sec=28.4
+[gpu0]   st-posonly_seed1 it=100 loss=0.049 lr=9.993e-05 sec=31.2
+[gpu0]   st-posonly_seed1 it=150 loss=0.03983 lr=9.984e-05 sec=34
+[gpu0]   st-posonly_seed1 it=200 loss=0.03935 lr=9.972e-05 sec=37
+[gpu0]   st-posonly_seed1 it=250 loss=0.05379 lr=9.957e-05 sec=39.8
+[gpu0]   st-posonly_seed1 it=300 loss=0.0689 lr=9.938e-05 sec=42.6
+[gpu0]   st-posonly_seed1 it=350 loss=0.0464 lr=9.916e-05 sec=45.5
+[gpu0]   st-posonly_seed1 it=400 loss=0.04422 lr=9.89e-05 sec=48.3
+[gpu0]   st-posonly_seed1 it=450 loss=0.04406 lr=9.861e-05 sec=51.1
+[gpu0]   st-posonly_seed1 it=500 loss=0.04367 lr=9.829e-05 sec=53.9
+[gpu0]   st-posonly_seed1 it=550 loss=0.03958 lr=9.793e-05 sec=56.7
+[gpu0]   st-posonly_seed1 it=600 loss=0.06444 lr=9.754e-05 sec=59.5
+[gpu0]   st-posonly_seed1 it=650 loss=0.03766 lr=9.712e-05 sec=62.2
+[gpu0]   st-posonly_seed1 it=700 loss=0.04106 lr=9.667e-05 sec=65
+[gpu0]   st-posonly_seed1 it=750 loss=0.07235 lr=9.618e-05 sec=67.9
+[gpu1] [infer] st-none seed 1 mnms source_test: 538 images, p in [5.78e-28, 1] MA=0.982 HE=0.912 EX=0.952 SE=nan
+[gpu1] [r2s3] 2026-11-17T02:33:31+08:00 gpu 1: done st-none_seed1 in 466 s
+[gpu1] [r2s3] 2026-11-17T02:33:31+08:00 gpu 1: start st-none_seed2
+[gpu0]   st-posonly_seed1 it=800 loss=0.05022 lr=9.567e-05 sec=71
+[gpu0]   st-posonly_seed1 it=850 loss=0.0469 lr=9.512e-05 sec=73.9
+[gpu0]   st-posonly_seed1 it=900 loss=0.06066 lr=9.454e-05 sec=76.7
+[gpu0]   st-posonly_seed1 it=950 loss=0.07905 lr=9.393e-05 sec=79.6
+[gpu0]   st-posonly_seed1 it=1000 loss=0.05333 lr=9.329e-05 sec=82.6
+[gpu0]   st-posonly_seed1 it=1050 loss=0.06169 lr=9.262e-05 sec=85.5
+[gpu0]   st-posonly_seed1 it=1100 loss=0.04583 lr=9.192e-05 sec=88.4
+[gpu0]   st-posonly_seed1 it=1150 loss=0.06037 lr=9.119e-05 sec=91.2
+[gpu1] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu1]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu0]   st-posonly_seed1 it=1200 loss=0.05149 lr=9.044e-05 sec=94
+[gpu0]   st-posonly_seed1 it=1250 loss=0.0431 lr=8.965e-05 sec=96.8
+[gpu1]   st-none_seed2 it=50 loss=0.05335 lr=9.998e-05 sec=26.5
+[gpu0]   st-posonly_seed1 it=1300 loss=0.09505 lr=8.884e-05 sec=99.6
+[gpu1]   st-none_seed2 it=100 loss=0.06045 lr=9.993e-05 sec=29.6
+[gpu0]   st-posonly_seed1 it=1350 loss=0.05041 lr=8.8e-05 sec=102.5
+[gpu1]   st-none_seed2 it=150 loss=0.05537 lr=9.984e-05 sec=32.6
+[gpu0]   st-posonly_seed1 it=1400 loss=0.04062 lr=8.714e-05 sec=105.3
+[gpu1]   st-none_seed2 it=200 loss=0.04313 lr=9.972e-05 sec=35.8
+[gpu0]   st-posonly_seed1 it=1450 loss=0.0493 lr=8.625e-05 sec=108.1
+[gpu1]   st-none_seed2 it=250 loss=0.06098 lr=9.957e-05 sec=38.9
+[gpu0]   st-posonly_seed1 it=1500 loss=0.04153 lr=8.534e-05 sec=111
+[gpu1]   st-none_seed2 it=300 loss=0.04174 lr=9.938e-05 sec=41.9
+[gpu0]   st-posonly_seed1 it=1550 loss=0.04639 lr=8.44e-05 sec=113.8
+[gpu1]   st-none_seed2 it=350 loss=0.04466 lr=9.916e-05 sec=44.9
+[gpu0]   st-posonly_seed1 it=1600 loss=0.04955 lr=8.344e-05 sec=116.7
+[gpu1]   st-none_seed2 it=400 loss=0.04589 lr=9.89e-05 sec=48
+[gpu0]   st-posonly_seed1 it=1650 loss=0.1713 lr=8.245e-05 sec=119.5
+[gpu1]   st-none_seed2 it=450 loss=0.04271 lr=9.861e-05 sec=51
+[gpu0]   st-posonly_seed1 it=1700 loss=0.07823 lr=8.145e-05 sec=122.4
+[gpu1]   st-none_seed2 it=500 loss=0.07488 lr=9.829e-05 sec=54
+[gpu0]   st-posonly_seed1 it=1750 loss=0.04086 lr=8.042e-05 sec=125.2
+[gpu0]   st-posonly_seed1 it=1800 loss=0.04625 lr=7.937e-05 sec=128
+[gpu1]   st-none_seed2 it=550 loss=0.07493 lr=9.793e-05 sec=57
+[gpu0]   st-posonly_seed1 it=1850 loss=0.04089 lr=7.83e-05 sec=130.7
+[gpu1]   st-none_seed2 it=600 loss=0.03768 lr=9.754e-05 sec=60
+[gpu0]   st-posonly_seed1 it=1900 loss=0.05312 lr=7.721e-05 sec=133.5
+[gpu1]   st-none_seed2 it=650 loss=0.0531 lr=9.712e-05 sec=63.1
+[gpu0]   st-posonly_seed1 it=1950 loss=0.04119 lr=7.61e-05 sec=136.5
+[gpu1]   st-none_seed2 it=700 loss=0.0493 lr=9.667e-05 sec=66.1
+[gpu0]   st-posonly_seed1 it=2000 loss=0.03523 lr=7.498e-05 sec=139.3
+[gpu1]   st-none_seed2 it=750 loss=0.05004 lr=9.618e-05 sec=69.2
+[gpu0]   st-posonly_seed1 it=2050 loss=0.04067 lr=7.383e-05 sec=142.2
+[gpu1]   st-none_seed2 it=800 loss=0.0511 lr=9.567e-05 sec=72.2
+[gpu0]   st-posonly_seed1 it=2100 loss=0.0448 lr=7.268e-05 sec=145
+[gpu1]   st-none_seed2 it=850 loss=0.0373 lr=9.512e-05 sec=75.3
+[gpu0]   st-posonly_seed1 it=2150 loss=0.0349 lr=7.15e-05 sec=147.9
+[gpu1]   st-none_seed2 it=900 loss=0.04711 lr=9.454e-05 sec=78.3
+[gpu0]   st-posonly_seed1 it=2200 loss=0.06359 lr=7.031e-05 sec=150.8
+[gpu1]   st-none_seed2 it=950 loss=0.06712 lr=9.393e-05 sec=81.3
+[gpu0]   st-posonly_seed1 it=2250 loss=0.03829 lr=6.911e-05 sec=153.6
+[gpu1]   st-none_seed2 it=1000 loss=0.06484 lr=9.329e-05 sec=84.3
+[gpu0]   st-posonly_seed1 it=2300 loss=0.04699 lr=6.789e-05 sec=156.5
+[gpu1]   st-none_seed2 it=1050 loss=0.04868 lr=9.262e-05 sec=87.3
+[gpu0]   st-posonly_seed1 it=2350 loss=0.06712 lr=6.667e-05 sec=159.3
+[gpu1]   st-none_seed2 it=1100 loss=0.03974 lr=9.192e-05 sec=90.3
+[gpu0]   st-posonly_seed1 it=2400 loss=0.05021 lr=6.543e-05 sec=162.1
+[gpu1]   st-none_seed2 it=1150 loss=0.04315 lr=9.119e-05 sec=93.4
+[gpu0]   st-posonly_seed1 it=2450 loss=0.04367 lr=6.418e-05 sec=164.9
+[gpu1]   st-none_seed2 it=1200 loss=0.04423 lr=9.044e-05 sec=96.4
+[gpu0]   st-posonly_seed1 it=2500 loss=0.06529 lr=6.292e-05 sec=167.7
+[gpu1]   st-none_seed2 it=1250 loss=0.04652 lr=8.965e-05 sec=99.4
+[gpu0]   st-posonly_seed1 it=2550 loss=0.04111 lr=6.165e-05 sec=170.6
+[gpu1]   st-none_seed2 it=1300 loss=0.04619 lr=8.884e-05 sec=102.4
+[gpu0]   st-posonly_seed1 it=2600 loss=0.03949 lr=6.037e-05 sec=173.5
+[gpu0]   st-posonly_seed1 it=2650 loss=0.07471 lr=5.909e-05 sec=176.4
+[gpu1]   st-none_seed2 it=1350 loss=0.0457 lr=8.8e-05 sec=105.5
+[gpu0]   st-posonly_seed1 it=2700 loss=0.04964 lr=5.78e-05 sec=179.3
+[gpu1]   st-none_seed2 it=1400 loss=0.04768 lr=8.714e-05 sec=108.5
+[gpu0]   st-posonly_seed1 it=2750 loss=0.05662 lr=5.65e-05 sec=182.2
+[gpu1]   st-none_seed2 it=1450 loss=0.05714 lr=8.625e-05 sec=111.5
+[gpu0]   st-posonly_seed1 it=2800 loss=0.05052 lr=5.52e-05 sec=184.9
+[gpu1]   st-none_seed2 it=1500 loss=0.03898 lr=8.534e-05 sec=114.5
+[gpu0]   st-posonly_seed1 it=2850 loss=0.04902 lr=5.39e-05 sec=187.7
+[gpu1]   st-none_seed2 it=1550 loss=0.03815 lr=8.44e-05 sec=117.1
+[gpu0]   st-posonly_seed1 it=2900 loss=0.04705 lr=5.259e-05 sec=190.6
+[gpu1]   st-none_seed2 it=1600 loss=0.06571 lr=8.344e-05 sec=120.3
+[gpu0]   st-posonly_seed1 it=2950 loss=0.07411 lr=5.128e-05 sec=193.5
+[gpu1]   st-none_seed2 it=1650 loss=0.04104 lr=8.245e-05 sec=123.7
+[gpu0]   st-posonly_seed1 it=3000 loss=0.05585 lr=4.997e-05 sec=196.3
+[gpu1]   st-none_seed2 it=1700 loss=0.04945 lr=8.145e-05 sec=127.1
+[gpu0]   st-posonly_seed1 it=3050 loss=0.05012 lr=4.866e-05 sec=199.1
+[gpu1]   st-none_seed2 it=1750 loss=0.03826 lr=8.042e-05 sec=130.4
+[gpu0]   st-posonly_seed1 it=3100 loss=0.04356 lr=4.736e-05 sec=202
+[gpu1]   st-none_seed2 it=1800 loss=0.05334 lr=7.937e-05 sec=133.5
+[gpu0]   st-posonly_seed1 it=3150 loss=0.06496 lr=4.605e-05 sec=204.8
+[gpu1]   st-none_seed2 it=1850 loss=0.0526 lr=7.83e-05 sec=136.1
+[gpu0]   st-posonly_seed1 it=3200 loss=0.0323 lr=4.475e-05 sec=207.7
+[gpu1]   st-none_seed2 it=1900 loss=0.07798 lr=7.721e-05 sec=139.2
+[gpu0]   st-posonly_seed1 it=3250 loss=0.06034 lr=4.345e-05 sec=210.5
+[gpu1]   st-none_seed2 it=1950 loss=0.0377 lr=7.61e-05 sec=142.2
+[gpu0]   st-posonly_seed1 it=3300 loss=0.06635 lr=4.215e-05 sec=213.4
+[gpu0]   st-posonly_seed1 it=3350 loss=0.0523 lr=4.086e-05 sec=216.2
+[gpu1]   st-none_seed2 it=2000 loss=0.04932 lr=7.498e-05 sec=145.2
+[gpu0]   st-posonly_seed1 it=3400 loss=0.03922 lr=3.958e-05 sec=219.1
+[gpu1]   st-none_seed2 it=2050 loss=0.0564 lr=7.383e-05 sec=148.2
+[gpu0]   st-posonly_seed1 it=3450 loss=0.03765 lr=3.83e-05 sec=221.9
+[gpu1]   st-none_seed2 it=2100 loss=0.04437 lr=7.268e-05 sec=151.2
+[gpu0]   st-posonly_seed1 it=3500 loss=0.0423 lr=3.703e-05 sec=224.6
+[gpu1]   st-none_seed2 it=2150 loss=0.04257 lr=7.15e-05 sec=154.3
+[gpu0]   st-posonly_seed1 it=3550 loss=0.1404 lr=3.577e-05 sec=227.3
+[gpu1]   st-none_seed2 it=2200 loss=0.05296 lr=7.031e-05 sec=157.3
+[gpu0]   st-posonly_seed1 it=3600 loss=0.03921 lr=3.452e-05 sec=230.2
+[gpu1]   st-none_seed2 it=2250 loss=0.04199 lr=6.911e-05 sec=160.2
+[gpu0]   st-posonly_seed1 it=3650 loss=0.0557 lr=3.328e-05 sec=233
+[gpu1]   st-none_seed2 it=2300 loss=0.05676 lr=6.789e-05 sec=163.3
+[gpu0]   st-posonly_seed1 it=3700 loss=0.07488 lr=3.206e-05 sec=235.9
+[gpu1]   st-none_seed2 it=2350 loss=0.04091 lr=6.667e-05 sec=166.3
+[gpu0]   st-posonly_seed1 it=3750 loss=0.09651 lr=3.084e-05 sec=238.8
+[gpu1]   st-none_seed2 it=2400 loss=0.04032 lr=6.543e-05 sec=169.3
+[gpu0]   st-posonly_seed1 it=3800 loss=0.04899 lr=2.964e-05 sec=241.6
+[gpu1]   st-none_seed2 it=2450 loss=0.03756 lr=6.418e-05 sec=172.2
+[gpu0]   st-posonly_seed1 it=3850 loss=0.03748 lr=2.845e-05 sec=244.4
+[gpu1]   st-none_seed2 it=2500 loss=0.04844 lr=6.292e-05 sec=175.2
+[gpu0]   st-posonly_seed1 it=3900 loss=0.044 lr=2.728e-05 sec=247.1
+[gpu1]   st-none_seed2 it=2550 loss=0.07168 lr=6.165e-05 sec=178.1
+[gpu0]   st-posonly_seed1 it=3950 loss=0.05052 lr=2.612e-05 sec=250
+[gpu1]   st-none_seed2 it=2600 loss=0.04372 lr=6.037e-05 sec=181.2
+[gpu0]   st-posonly_seed1 it=4000 loss=0.05252 lr=2.498e-05 sec=252.8
+[gpu1]   st-none_seed2 it=2650 loss=0.04504 lr=5.909e-05 sec=184.2
+[gpu0]   st-posonly_seed1 it=4050 loss=0.05178 lr=2.385e-05 sec=255.7
+[gpu1]   st-none_seed2 it=2700 loss=0.04454 lr=5.78e-05 sec=187.2
+[gpu0]   st-posonly_seed1 it=4100 loss=0.07188 lr=2.275e-05 sec=258.3
+[gpu0]   st-posonly_seed1 it=4150 loss=0.03925 lr=2.166e-05 sec=261.1
+[gpu1]   st-none_seed2 it=2750 loss=0.04651 lr=5.65e-05 sec=190.3
+[gpu0]   st-posonly_seed1 it=4200 loss=0.03142 lr=2.059e-05 sec=263.9
+[gpu1]   st-none_seed2 it=2800 loss=0.03592 lr=5.52e-05 sec=193.4
+[gpu0]   st-posonly_seed1 it=4250 loss=0.04718 lr=1.954e-05 sec=266.7
+[gpu1]   st-none_seed2 it=2850 loss=0.03646 lr=5.39e-05 sec=196.5
+[gpu0]   st-posonly_seed1 it=4300 loss=0.05152 lr=1.851e-05 sec=269.4
+[gpu1]   st-none_seed2 it=2900 loss=0.04058 lr=5.259e-05 sec=199.6
+[gpu0]   st-posonly_seed1 it=4350 loss=0.04376 lr=1.751e-05 sec=272.3
+[gpu1]   st-none_seed2 it=2950 loss=0.04229 lr=5.128e-05 sec=202.6
+[gpu0]   st-posonly_seed1 it=4400 loss=0.06186 lr=1.652e-05 sec=275.2
+[gpu1]   st-none_seed2 it=3000 loss=0.03768 lr=4.997e-05 sec=205.7
+[gpu0]   st-posonly_seed1 it=4450 loss=0.04352 lr=1.556e-05 sec=278.1
+[gpu1]   st-none_seed2 it=3050 loss=0.05184 lr=4.866e-05 sec=208.7
+[gpu0]   st-posonly_seed1 it=4500 loss=0.04451 lr=1.463e-05 sec=280.9
+[gpu1]   st-none_seed2 it=3100 loss=0.04111 lr=4.736e-05 sec=211.7
+[gpu0]   st-posonly_seed1 it=4550 loss=0.03166 lr=1.371e-05 sec=283.9
+[gpu1]   st-none_seed2 it=3150 loss=0.05253 lr=4.605e-05 sec=214.8
+[gpu0]   st-posonly_seed1 it=4600 loss=0.06745 lr=1.283e-05 sec=286.7
+[gpu1]   st-none_seed2 it=3200 loss=0.0587 lr=4.475e-05 sec=217.8
+[gpu0]   st-posonly_seed1 it=4650 loss=0.03678 lr=1.196e-05 sec=289.7
+[gpu1]   st-none_seed2 it=3250 loss=0.0392 lr=4.345e-05 sec=220.8
+[gpu0]   st-posonly_seed1 it=4700 loss=0.02894 lr=1.113e-05 sec=292.5
+[gpu1]   st-none_seed2 it=3300 loss=0.04038 lr=4.215e-05 sec=223.9
+[gpu0]   st-posonly_seed1 it=4750 loss=0.04108 lr=1.032e-05 sec=295.3
+[gpu1]   st-none_seed2 it=3350 loss=0.03724 lr=4.086e-05 sec=226.9
+[gpu0]   st-posonly_seed1 it=4800 loss=0.02932 lr=9.534e-06 sec=298.2
+[gpu1]   st-none_seed2 it=3400 loss=0.04986 lr=3.958e-05 sec=229.9
+[gpu0]   st-posonly_seed1 it=4850 loss=0.05364 lr=8.779e-06 sec=301
+[gpu0]   st-posonly_seed1 it=4900 loss=0.05291 lr=8.052e-06 sec=303.7
+[gpu1]   st-none_seed2 it=3450 loss=0.04394 lr=3.83e-05 sec=232.9
+[gpu0]   st-posonly_seed1 it=4950 loss=0.03539 lr=7.354e-06 sec=306.5
+[gpu1]   st-none_seed2 it=3500 loss=0.03777 lr=3.703e-05 sec=236
+[gpu0]   st-posonly_seed1 it=5000 loss=0.04792 lr=6.686e-06 sec=309.4
+[gpu1]   st-none_seed2 it=3550 loss=0.04084 lr=3.577e-05 sec=239
+[gpu0]   st-posonly_seed1 it=5050 loss=0.0407 lr=6.047e-06 sec=312.2
+[gpu1]   st-none_seed2 it=3600 loss=0.04041 lr=3.452e-05 sec=242
+[gpu0]   st-posonly_seed1 it=5100 loss=0.03006 lr=5.438e-06 sec=315.1
+[gpu1]   st-none_seed2 it=3650 loss=0.05967 lr=3.328e-05 sec=245
+[gpu0]   st-posonly_seed1 it=5150 loss=0.03575 lr=4.859e-06 sec=317.9
+[gpu1]   st-none_seed2 it=3700 loss=0.05308 lr=3.206e-05 sec=248
+[gpu0]   st-posonly_seed1 it=5200 loss=0.03822 lr=4.312e-06 sec=320.8
+[gpu1]   st-none_seed2 it=3750 loss=0.04453 lr=3.084e-05 sec=251
+[gpu0]   st-posonly_seed1 it=5250 loss=0.05172 lr=3.796e-06 sec=323.5
+[gpu1]   st-none_seed2 it=3800 loss=0.04273 lr=2.964e-05 sec=254.1
+[gpu0]   st-posonly_seed1 it=5300 loss=0.07513 lr=3.312e-06 sec=326.3
+[gpu1]   st-none_seed2 it=3850 loss=0.07598 lr=2.845e-05 sec=257.1
+[gpu0]   st-posonly_seed1 it=5350 loss=0.02731 lr=2.859e-06 sec=329.1
+[gpu1]   st-none_seed2 it=3900 loss=0.04696 lr=2.728e-05 sec=260.2
+[gpu0]   st-posonly_seed1 it=5400 loss=0.04201 lr=2.439e-06 sec=332
+[gpu1]   st-none_seed2 it=3950 loss=0.06498 lr=2.612e-05 sec=263.2
+[gpu0]   st-posonly_seed1 it=5450 loss=0.0481 lr=2.052e-06 sec=334.9
+[gpu1]   st-none_seed2 it=4000 loss=0.04064 lr=2.498e-05 sec=266.2
+[gpu0]   st-posonly_seed1 it=5500 loss=0.03969 lr=1.697e-06 sec=337.8
+[gpu1]   st-none_seed2 it=4050 loss=0.0332 lr=2.385e-05 sec=269.3
+[gpu0]   st-posonly_seed1 it=5550 loss=0.04331 lr=1.375e-06 sec=340.7
+[gpu1]   st-none_seed2 it=4100 loss=0.07182 lr=2.275e-05 sec=272.3
+[gpu0]   st-posonly_seed1 it=5600 loss=0.05573 lr=1.087e-06 sec=343.5
+[gpu1]   st-none_seed2 it=4150 loss=0.04081 lr=2.166e-05 sec=275.4
+[gpu0]   st-posonly_seed1 it=5650 loss=0.04269 lr=8.325e-07 sec=346.4
+[gpu0]   st-posonly_seed1 it=5700 loss=0.04349 lr=6.115e-07 sec=349.2
+[gpu1]   st-none_seed2 it=4200 loss=0.03508 lr=2.059e-05 sec=278.4
+[gpu0]   st-posonly_seed1 it=5750 loss=0.04773 lr=4.243e-07 sec=352
+[gpu1]   st-none_seed2 it=4250 loss=0.04543 lr=1.954e-05 sec=281.5
+[gpu0]   st-posonly_seed1 it=5800 loss=0.0622 lr=2.712e-07 sec=354.9
+[gpu1]   st-none_seed2 it=4300 loss=0.04682 lr=1.851e-05 sec=284.6
+[gpu0]   st-posonly_seed1 it=5850 loss=0.04822 lr=1.521e-07 sec=357.8
+[gpu1]   st-none_seed2 it=4350 loss=0.04816 lr=1.751e-05 sec=287.7
+[gpu0]   st-posonly_seed1 it=5900 loss=0.04322 lr=6.716e-08 sec=360.7
+[gpu1]   st-none_seed2 it=4400 loss=0.04831 lr=1.652e-05 sec=290.7
+[gpu0]   st-posonly_seed1 it=5950 loss=0.04256 lr=1.646e-08 sec=363.5
+[gpu1]   st-none_seed2 it=4450 loss=0.04015 lr=1.556e-05 sec=293.8
+[gpu0]   st-posonly_seed1 it=6000 loss=0.03581 lr=6.854e-12 sec=366.4
+[gpu0] [train] /opt/data/private/SynFoC/code_1/r2s3_out/runs/st-posonly_seed1: done, checkpoint it 6000, 367 s
+[gpu1]   st-none_seed2 it=4500 loss=0.0452 lr=1.463e-05 sec=296.8
+[gpu0] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu0]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu1]   st-none_seed2 it=4550 loss=0.06708 lr=1.371e-05 sec=300
+[gpu1]   st-none_seed2 it=4600 loss=0.02984 lr=1.283e-05 sec=303
+[gpu1]   st-none_seed2 it=4650 loss=0.04021 lr=1.196e-05 sec=306.1
+[gpu1]   st-none_seed2 it=4700 loss=0.06936 lr=1.113e-05 sec=309.1
+[gpu1]   st-none_seed2 it=4750 loss=0.04654 lr=1.032e-05 sec=312.1
+[gpu1]   st-none_seed2 it=4800 loss=0.04888 lr=9.534e-06 sec=315.1
+[gpu1]   st-none_seed2 it=4850 loss=0.0462 lr=8.779e-06 sec=318.1
+[gpu1]   st-none_seed2 it=4900 loss=0.0479 lr=8.052e-06 sec=321.1
+[gpu1]   st-none_seed2 it=4950 loss=0.04706 lr=7.354e-06 sec=324
+[gpu0] [infer] st-posonly seed 1 mnms target_test: 325 images, p in [1.21e-22, 1] MA=0.947 HE=0.878 EX=0.950 SE=nan
+[gpu1]   st-none_seed2 it=5000 loss=0.05487 lr=6.686e-06 sec=327
+[gpu0] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu0]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu1]   st-none_seed2 it=5050 loss=0.04273 lr=6.047e-06 sec=330.1
+[gpu1]   st-none_seed2 it=5100 loss=0.04229 lr=5.438e-06 sec=333.1
+[gpu1]   st-none_seed2 it=5150 loss=0.04494 lr=4.859e-06 sec=336.1
+[gpu1]   st-none_seed2 it=5200 loss=0.0475 lr=4.312e-06 sec=339.1
+[gpu1]   st-none_seed2 it=5250 loss=0.04413 lr=3.796e-06 sec=342.2
+[gpu1]   st-none_seed2 it=5300 loss=0.05769 lr=3.312e-06 sec=345.1
+[gpu1]   st-none_seed2 it=5350 loss=0.03277 lr=2.859e-06 sec=348.2
+[gpu1]   st-none_seed2 it=5400 loss=0.0829 lr=2.439e-06 sec=351.2
+[gpu1]   st-none_seed2 it=5450 loss=0.04809 lr=2.052e-06 sec=354.3
+[gpu1]   st-none_seed2 it=5500 loss=0.03862 lr=1.697e-06 sec=357.2
+[gpu1]   st-none_seed2 it=5550 loss=0.05038 lr=1.375e-06 sec=360.2
+[gpu1]   st-none_seed2 it=5600 loss=0.05239 lr=1.087e-06 sec=363.2
+[gpu1]   st-none_seed2 it=5650 loss=0.04861 lr=8.325e-07 sec=366.2
+[gpu0] [infer] st-posonly seed 1 mnms source_test: 538 images, p in [4.08e-22, 1] MA=0.988 HE=0.928 EX=0.964 SE=nan
+[gpu0] [r2s3] 2026-11-17T02:39:42+08:00 gpu 0: done st-posonly_seed1 in 442 s
+[gpu0] [r2s3] 2026-11-17T02:39:42+08:00 gpu 0: start st-posonly_seed2
+[gpu1]   st-none_seed2 it=5700 loss=0.0446 lr=6.115e-07 sec=369.3
+[gpu1]   st-none_seed2 it=5750 loss=0.05228 lr=4.243e-07 sec=372.5
+[gpu1]   st-none_seed2 it=5800 loss=0.04226 lr=2.712e-07 sec=375.5
+[gpu1]   st-none_seed2 it=5850 loss=0.05338 lr=1.521e-07 sec=378.5
+[gpu1]   st-none_seed2 it=5900 loss=0.0578 lr=6.716e-08 sec=381.4
+[gpu1]   st-none_seed2 it=5950 loss=0.05133 lr=1.646e-08 sec=384.5
+[gpu1]   st-none_seed2 it=6000 loss=0.0453 lr=6.854e-12 sec=387.5
+[gpu1] [train] /opt/data/private/SynFoC/code_1/r2s3_out/runs/st-none_seed2: done, checkpoint it 6000, 388 s
+[gpu1] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu1]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu0] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu0]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu0]   st-posonly_seed2 it=50 loss=0.04366 lr=9.998e-05 sec=28.7
+[gpu0]   st-posonly_seed2 it=100 loss=0.06148 lr=9.993e-05 sec=31.5
+[gpu0]   st-posonly_seed2 it=150 loss=0.04962 lr=9.984e-05 sec=34.3
+[gpu0]   st-posonly_seed2 it=200 loss=0.04306 lr=9.972e-05 sec=37.1
+[gpu0]   st-posonly_seed2 it=250 loss=0.05959 lr=9.957e-05 sec=39.9
+[gpu0]   st-posonly_seed2 it=300 loss=0.03916 lr=9.938e-05 sec=42.8
+[gpu1] [infer] st-none seed 2 mnms target_test: 325 images, p in [3.36e-26, 1] MA=0.958 HE=0.886 EX=0.926 SE=nan
+[gpu0]   st-posonly_seed2 it=350 loss=0.04859 lr=9.916e-05 sec=45.6
+[gpu1] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu1]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu0]   st-posonly_seed2 it=400 loss=0.04093 lr=9.89e-05 sec=48.6
+[gpu0]   st-posonly_seed2 it=450 loss=0.04481 lr=9.861e-05 sec=51.4
+[gpu0]   st-posonly_seed2 it=500 loss=0.06869 lr=9.829e-05 sec=54.2
+[gpu0]   st-posonly_seed2 it=550 loss=0.08677 lr=9.793e-05 sec=57.1
+[gpu0]   st-posonly_seed2 it=600 loss=0.03739 lr=9.754e-05 sec=59.9
+[gpu0]   st-posonly_seed2 it=650 loss=0.04668 lr=9.712e-05 sec=62.6
+[gpu0]   st-posonly_seed2 it=700 loss=0.04798 lr=9.667e-05 sec=65.5
+[gpu0]   st-posonly_seed2 it=750 loss=0.04682 lr=9.618e-05 sec=68.4
+[gpu0]   st-posonly_seed2 it=800 loss=0.03849 lr=9.567e-05 sec=71.2
+[gpu0]   st-posonly_seed2 it=850 loss=0.03342 lr=9.512e-05 sec=74.2
+[gpu0]   st-posonly_seed2 it=900 loss=0.04775 lr=9.454e-05 sec=77.1
+[gpu0]   st-posonly_seed2 it=950 loss=0.0693 lr=9.393e-05 sec=79.9
+[gpu0]   st-posonly_seed2 it=1000 loss=0.07059 lr=9.329e-05 sec=82.7
+[gpu0]   st-posonly_seed2 it=1050 loss=0.04793 lr=9.262e-05 sec=85.5
+[gpu1] [infer] st-none seed 2 mnms source_test: 538 images, p in [8.93e-25, 1] MA=0.983 HE=0.910 EX=0.949 SE=nan
+[gpu0]   st-posonly_seed2 it=1100 loss=0.03532 lr=9.192e-05 sec=88.4
+[gpu1] [r2s3] 2026-11-17T02:41:13+08:00 gpu 1: done st-none_seed2 in 462 s
+[gpu1] [r2s3] 2026-11-17T02:41:13+08:00 gpu 1: no jobs left
+[gpu0]   st-posonly_seed2 it=1150 loss=0.0366 lr=9.119e-05 sec=91.2
+[gpu0]   st-posonly_seed2 it=1200 loss=0.04098 lr=9.044e-05 sec=94
+[gpu0]   st-posonly_seed2 it=1250 loss=0.04306 lr=8.965e-05 sec=96.8
+[gpu0]   st-posonly_seed2 it=1300 loss=0.04754 lr=8.884e-05 sec=99.6
+[gpu0]   st-posonly_seed2 it=1350 loss=0.04232 lr=8.8e-05 sec=102.4
+[gpu0]   st-posonly_seed2 it=1400 loss=0.04596 lr=8.714e-05 sec=105.3
+[gpu0]   st-posonly_seed2 it=1450 loss=0.05776 lr=8.625e-05 sec=108
+[gpu0]   st-posonly_seed2 it=1500 loss=0.03791 lr=8.534e-05 sec=110.8
+[gpu0]   st-posonly_seed2 it=1550 loss=0.03664 lr=8.44e-05 sec=113.6
+[gpu0]   st-posonly_seed2 it=1600 loss=0.06128 lr=8.344e-05 sec=116.4
+[gpu0]   st-posonly_seed2 it=1650 loss=0.03377 lr=8.245e-05 sec=119.3
+[gpu0]   st-posonly_seed2 it=1700 loss=0.04991 lr=8.145e-05 sec=122
+[gpu0]   st-posonly_seed2 it=1750 loss=0.03878 lr=8.042e-05 sec=124.8
+[gpu0]   st-posonly_seed2 it=1800 loss=0.04655 lr=7.937e-05 sec=127.6
+[gpu0]   st-posonly_seed2 it=1850 loss=0.0498 lr=7.83e-05 sec=130.4
+[gpu0]   st-posonly_seed2 it=1900 loss=0.07572 lr=7.721e-05 sec=133.2
+[gpu0]   st-posonly_seed2 it=1950 loss=0.03353 lr=7.61e-05 sec=136
+[gpu0]   st-posonly_seed2 it=2000 loss=0.04412 lr=7.498e-05 sec=138.8
+[gpu0]   st-posonly_seed2 it=2050 loss=0.06304 lr=7.383e-05 sec=141.6
+[gpu0]   st-posonly_seed2 it=2100 loss=0.04771 lr=7.268e-05 sec=144.5
+[gpu0]   st-posonly_seed2 it=2150 loss=0.03815 lr=7.15e-05 sec=147.3
+[gpu0]   st-posonly_seed2 it=2200 loss=0.04166 lr=7.031e-05 sec=150.1
+[gpu0]   st-posonly_seed2 it=2250 loss=0.03592 lr=6.911e-05 sec=152.9
+[gpu0]   st-posonly_seed2 it=2300 loss=0.04988 lr=6.789e-05 sec=155.8
+[gpu0]   st-posonly_seed2 it=2350 loss=0.03708 lr=6.667e-05 sec=158.6
+[gpu0]   st-posonly_seed2 it=2400 loss=0.03845 lr=6.543e-05 sec=161.4
+[gpu0]   st-posonly_seed2 it=2450 loss=0.03963 lr=6.418e-05 sec=164.2
+[gpu0]   st-posonly_seed2 it=2500 loss=0.04663 lr=6.292e-05 sec=167.1
+[gpu0]   st-posonly_seed2 it=2550 loss=0.06872 lr=6.165e-05 sec=170
+[gpu0]   st-posonly_seed2 it=2600 loss=0.04084 lr=6.037e-05 sec=172.9
+[gpu0]   st-posonly_seed2 it=2650 loss=0.04479 lr=5.909e-05 sec=175.7
+[gpu0]   st-posonly_seed2 it=2700 loss=0.0442 lr=5.78e-05 sec=178.5
+[gpu0]   st-posonly_seed2 it=2750 loss=0.0404 lr=5.65e-05 sec=181.3
+[gpu0]   st-posonly_seed2 it=2800 loss=0.0324 lr=5.52e-05 sec=184.1
+[gpu0]   st-posonly_seed2 it=2850 loss=0.03295 lr=5.39e-05 sec=186.7
+[gpu0]   st-posonly_seed2 it=2900 loss=0.03683 lr=5.259e-05 sec=189.4
+[gpu0]   st-posonly_seed2 it=2950 loss=0.04162 lr=5.128e-05 sec=192.2
+[gpu0]   st-posonly_seed2 it=3000 loss=0.03295 lr=4.997e-05 sec=195
+[gpu0]   st-posonly_seed2 it=3050 loss=0.04823 lr=4.866e-05 sec=197.7
+[gpu0]   st-posonly_seed2 it=3100 loss=0.04356 lr=4.736e-05 sec=200.4
+[gpu0]   st-posonly_seed2 it=3150 loss=0.05193 lr=4.605e-05 sec=203.3
+[gpu0]   st-posonly_seed2 it=3200 loss=0.05986 lr=4.475e-05 sec=206.1
+[gpu0]   st-posonly_seed2 it=3250 loss=0.03787 lr=4.345e-05 sec=208.9
+[gpu0]   st-posonly_seed2 it=3300 loss=0.03759 lr=4.215e-05 sec=211.7
+[gpu0]   st-posonly_seed2 it=3350 loss=0.03543 lr=4.086e-05 sec=214.6
+[gpu0]   st-posonly_seed2 it=3400 loss=0.04604 lr=3.958e-05 sec=217.4
+[gpu0]   st-posonly_seed2 it=3450 loss=0.04183 lr=3.83e-05 sec=220.2
+[gpu0]   st-posonly_seed2 it=3500 loss=0.03688 lr=3.703e-05 sec=223
+[gpu0]   st-posonly_seed2 it=3550 loss=0.0408 lr=3.577e-05 sec=225.9
+[gpu0]   st-posonly_seed2 it=3600 loss=0.03672 lr=3.452e-05 sec=228.7
+[gpu0]   st-posonly_seed2 it=3650 loss=0.05822 lr=3.328e-05 sec=231.4
+[gpu0]   st-posonly_seed2 it=3700 loss=0.05349 lr=3.206e-05 sec=234.3
+[gpu0]   st-posonly_seed2 it=3750 loss=0.03693 lr=3.084e-05 sec=237.1
+[gpu0]   st-posonly_seed2 it=3800 loss=0.0401 lr=2.964e-05 sec=239.9
+[gpu0]   st-posonly_seed2 it=3850 loss=0.08155 lr=2.845e-05 sec=242.7
+[gpu0]   st-posonly_seed2 it=3900 loss=0.04658 lr=2.728e-05 sec=245.5
+[gpu0]   st-posonly_seed2 it=3950 loss=0.06003 lr=2.612e-05 sec=248.4
+[gpu0]   st-posonly_seed2 it=4000 loss=0.03671 lr=2.498e-05 sec=251.3
+[gpu0]   st-posonly_seed2 it=4050 loss=0.03024 lr=2.385e-05 sec=254.1
+[gpu0]   st-posonly_seed2 it=4100 loss=0.07391 lr=2.275e-05 sec=256.9
+[gpu0]   st-posonly_seed2 it=4150 loss=0.03736 lr=2.166e-05 sec=259.7
+[gpu0]   st-posonly_seed2 it=4200 loss=0.03354 lr=2.059e-05 sec=262.5
+[gpu0]   st-posonly_seed2 it=4250 loss=0.04178 lr=1.954e-05 sec=265.3
+[gpu0]   st-posonly_seed2 it=4300 loss=0.04306 lr=1.851e-05 sec=268.2
+[gpu0]   st-posonly_seed2 it=4350 loss=0.04772 lr=1.751e-05 sec=271
+[gpu0]   st-posonly_seed2 it=4400 loss=0.04639 lr=1.652e-05 sec=274
+[gpu0]   st-posonly_seed2 it=4450 loss=0.0377 lr=1.556e-05 sec=276.8
+[gpu0]   st-posonly_seed2 it=4500 loss=0.03905 lr=1.463e-05 sec=279.6
+[gpu0]   st-posonly_seed2 it=4550 loss=0.06615 lr=1.371e-05 sec=282.5
+[gpu0]   st-posonly_seed2 it=4600 loss=0.02683 lr=1.283e-05 sec=285.3
+[gpu0]   st-posonly_seed2 it=4650 loss=0.03729 lr=1.196e-05 sec=288.1
+[gpu0]   st-posonly_seed2 it=4700 loss=0.06904 lr=1.113e-05 sec=290.9
+[gpu0]   st-posonly_seed2 it=4750 loss=0.04441 lr=1.032e-05 sec=293.7
+[gpu0]   st-posonly_seed2 it=4800 loss=0.04461 lr=9.534e-06 sec=296.4
+[gpu0]   st-posonly_seed2 it=4850 loss=0.0461 lr=8.779e-06 sec=299.2
+[gpu0]   st-posonly_seed2 it=4900 loss=0.04225 lr=8.052e-06 sec=301.9
+[gpu0]   st-posonly_seed2 it=4950 loss=0.04541 lr=7.354e-06 sec=304.8
+[gpu0]   st-posonly_seed2 it=5000 loss=0.05481 lr=6.686e-06 sec=307.6
+[gpu0]   st-posonly_seed2 it=5050 loss=0.04244 lr=6.047e-06 sec=310.4
+[gpu0]   st-posonly_seed2 it=5100 loss=0.03933 lr=5.438e-06 sec=313.3
+[gpu0]   st-posonly_seed2 it=5150 loss=0.04392 lr=4.859e-06 sec=316
+[gpu0]   st-posonly_seed2 it=5200 loss=0.04587 lr=4.312e-06 sec=318.6
+[gpu0]   st-posonly_seed2 it=5250 loss=0.04311 lr=3.796e-06 sec=321.3
+[gpu0]   st-posonly_seed2 it=5300 loss=0.05697 lr=3.312e-06 sec=324
+[gpu0]   st-posonly_seed2 it=5350 loss=0.0292 lr=2.859e-06 sec=326.7
+[gpu0]   st-posonly_seed2 it=5400 loss=0.08792 lr=2.439e-06 sec=329.6
+[gpu0]   st-posonly_seed2 it=5450 loss=0.0466 lr=2.052e-06 sec=332.6
+[gpu0]   st-posonly_seed2 it=5500 loss=0.03886 lr=1.697e-06 sec=335.5
+[gpu0]   st-posonly_seed2 it=5550 loss=0.05024 lr=1.375e-06 sec=338.4
+[gpu0]   st-posonly_seed2 it=5600 loss=0.05115 lr=1.087e-06 sec=341.1
+[gpu0]   st-posonly_seed2 it=5650 loss=0.04586 lr=8.325e-07 sec=343.9
+[gpu0]   st-posonly_seed2 it=5700 loss=0.04204 lr=6.115e-07 sec=346.8
+[gpu0]   st-posonly_seed2 it=5750 loss=0.0553 lr=4.243e-07 sec=349.5
+[gpu0]   st-posonly_seed2 it=5800 loss=0.03827 lr=2.712e-07 sec=352.3
+[gpu0]   st-posonly_seed2 it=5850 loss=0.05301 lr=1.521e-07 sec=355.1
+[gpu0]   st-posonly_seed2 it=5900 loss=0.04912 lr=6.716e-08 sec=357.9
+[gpu0]   st-posonly_seed2 it=5950 loss=0.048 lr=1.646e-08 sec=360.7
+[gpu0]   st-posonly_seed2 it=6000 loss=0.0432 lr=6.854e-12 sec=363.5
+[gpu0] [train] /opt/data/private/SynFoC/code_1/r2s3_out/runs/st-posonly_seed2: done, checkpoint it 6000, 364 s
+[gpu0] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu0]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu0] [infer] st-posonly seed 2 mnms target_test: 325 images, p in [2.58e-24, 1] MA=0.959 HE=0.915 EX=0.950 SE=nan
+[gpu0] /opt/data/private/SynFoC/code_1/r2s3_pkg/r1_torch_s3.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+[gpu0]   sd = torch.load(d['ckpt'], map_location='cpu')
+[gpu0] [infer] st-posonly seed 2 mnms source_test: 538 images, p in [4.54e-24, 1] MA=0.989 HE=0.927 EX=0.965 SE=nan
+[gpu0] [r2s3] 2026-11-17T02:47:01+08:00 gpu 0: done st-posonly_seed2 in 439 s
+[gpu0] [r2s3] 2026-11-17T02:47:01+08:00 gpu 0: no jobs left
+[r2s3] 2026-11-17T02:47:01+08:00 score
+[score] teacher seed 0 target_test: 325 slices
+[score] teacher seed 1 target_test: 325 slices
+[score] teacher seed 2 target_test: 325 slices
+[score] st-none seed 0 target_test: 325 slices
+[score] st-none seed 1 target_test: 325 slices
+[score] st-none seed 2 target_test: 325 slices
+[score] st-posonly seed 0 target_test: 325 slices
+[score] st-posonly seed 1 target_test: 325 slices
+[score] st-posonly seed 2 target_test: 325 slices
+[score] teacher seed 0 source_test: 538 slices
+[score] teacher seed 1 source_test: 538 slices
+[score] teacher seed 2 source_test: 538 slices
+[score] st-none seed 0 source_test: 538 slices
+[score] st-none seed 1 source_test: 538 slices
+[score] st-none seed 2 source_test: 538 slices
+[score] st-posonly seed 0 source_test: 538 slices
+[score] st-posonly seed 1 source_test: 538 slices
+[score] st-posonly seed 2 source_test: 538 slices
+[r2s3] 2026-11-17T02:57:57+08:00 M&Ms folder unchanged
+[r2s3] 2026-11-17T02:57:57+08:00 pack

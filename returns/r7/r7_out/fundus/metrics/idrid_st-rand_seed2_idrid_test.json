@@ -1,0 +1,19 @@
+{
+ "n_images": 27,
+ "pmin": 5.004352753887044e-33,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.2603830479658732,
+  "HE": 0.4408415844312783,
+  "EX": 0.6744139417646996,
+  "SE": 0.002178757279007523
+ },
+ "ckpt_sha256": "6f9143124eedb081de9c8595bb5f31f1292202c17a0badf78e11619818022098",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/idrid_st-rand_seed2",
+ "ds": "idrid",
+ "split": "test",
+ "tag": "st-rand",
+ "dump": null,
+ "seconds": 20.9
+}

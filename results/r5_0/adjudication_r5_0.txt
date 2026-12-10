@@ -1,0 +1,54 @@
+== 1. manifests and integrity
+PASS return MANIFEST 35/35
+PASS package MANIFEST equals the shipped one
+PASS config used equals the shipped one
+PASS no --limit; images {'idrid_train': 54, 'eophtha_pool': 42, 'vendorB_pool': 1342}; seeds [0, 1, 2]
+PASS gate ran the shipped r5_core.py and r5_gate.py
+PASS server log: R1, stage 2 and stage 3 output folders unchanged
+
+== 2. recomputation
+PASS 79380 count rows (images x seeds x channels x 6 arms)
+PASS ratios recomputed from the per-image counts: 66 rows equal
+PASS gate recomputed: f* = 1/128 (returned 1/128)
+PASS check images: per-image counts recomputed from the returned dumps 396/396
+
+== 3. gate G-R5 (IDRiD pool, EX; coverage >= 0.40 and cost <= 0.20; smallest f)
+  f = 1/128: coverage 0.5237, cost 0.0245 qualifies
+  f = 1/64 : coverage 0.6517, cost 0.0553 qualifies
+  f = 1/32 : coverage 0.7543, cost 0.1152 qualifies
+  f = 1/16 : coverage 0.8734, cost 0.2325 
+  f = 1/8  : coverage 0.9711, cost 0.4512 
+  G-R5: f* = 1/128, R = 8 px on fundus, 2.25 px on M&Ms -> F-1 may run
+
+== descriptive: coverage and cost by pool, structure / lesion and arm (seed means)
+          ds lesion     arm  miss_share  coverage   cost
+eophtha_pool     EX posonly      0.5113    1.0000 0.9997
+eophtha_pool     EX   1/128      0.5113    0.5388 0.0048
+eophtha_pool     EX    1/64      0.5113    0.7052 0.0116
+eophtha_pool     EX    1/32      0.5113    0.8353 0.0267
+eophtha_pool     EX    1/16      0.5113    0.9217 0.0628
+eophtha_pool     EX     1/8      0.5113    0.9730 0.1516
+ idrid_train     EX posonly      0.4227    1.0000 0.9989
+ idrid_train     EX   1/128      0.4227    0.5237 0.0245
+ idrid_train     EX    1/64      0.4227    0.6517 0.0553
+ idrid_train     EX    1/32      0.4227    0.7543 0.1152
+ idrid_train     EX    1/16      0.4227    0.8734 0.2325
+ idrid_train     EX     1/8      0.4227    0.9711 0.4512
+vendorB_pool     S1 posonly      0.0293    1.0000 1.0000
+vendorB_pool     S1   1/128      0.0293    0.9088 0.0000
+vendorB_pool     S1    1/64      0.0293    0.9765 0.0003
+vendorB_pool     S1    1/32      0.0293    0.9883 0.0037
+vendorB_pool     S1    1/16      0.0293    0.9889 0.0188
+vendorB_pool     S1     1/8      0.0293    0.9889 0.0730
+vendorB_pool     S2 posonly      0.1151    1.0000 0.9995
+vendorB_pool     S2   1/128      0.1151    0.9099 0.0023
+vendorB_pool     S2    1/64      0.1151    0.9825 0.0054
+vendorB_pool     S2    1/32      0.1151    0.9962 0.0133
+vendorB_pool     S2    1/16      0.1151    0.9978 0.0346
+vendorB_pool     S2     1/8      0.1151    0.9978 0.1016
+vendorB_pool     S3 posonly      0.0531    1.0000 0.9993
+vendorB_pool     S3   1/128      0.0531    0.7796 0.0020
+vendorB_pool     S3    1/64      0.0531    0.9032 0.0047
+vendorB_pool     S3    1/32      0.0531    0.9489 0.0115
+vendorB_pool     S3    1/16      0.0531    0.9631 0.0293
+vendorB_pool     S3     1/8      0.0531    0.9645 0.0860

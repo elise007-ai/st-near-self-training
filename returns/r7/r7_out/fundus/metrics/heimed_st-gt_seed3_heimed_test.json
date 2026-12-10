@@ -1,0 +1,19 @@
+{
+ "n_images": 85,
+ "pmin": 4.0428796381883904e-23,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": NaN,
+  "HE": NaN,
+  "EX": 0.4829897390437985,
+  "SE": NaN
+ },
+ "ckpt_sha256": "d79d7a1d09e74885f7327c072fc9606acdc054b06f4e14d424b44419be21a804",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/heimed_st-gt_seed3",
+ "ds": "heimed",
+ "split": "test",
+ "tag": "st-gt",
+ "dump": null,
+ "seconds": 21.0
+}

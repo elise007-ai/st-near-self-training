@@ -1,0 +1,54 @@
+== integrity
+PASS  return MANIFEST: 235/235 files match
+PASS  package MANIFEST equals the shipped one
+PASS  config used equals the shipped one
+
+== V1 (tool) and V2 (reported tables)
+PASS  every run present with its pin, arch and npz hash (115/115)
+PASS  V1: AP from returned counts equals server ap_exact, counts, order and image sets consistent (5130 run x image x lesion rows; failures 0)
+PASS  V2: |AP_new - AP_table| <= 0.001 on all rows (max 2.90e-04; rows over 0)
+                     rows  max_abs
+ret  ds      lesion               
+r1   idrid   EX       486 3.64e-05
+             HE       486 1.12e-04
+r2s0 idrid   EX       270 2.67e-05
+             HE       270 7.26e-05
+r2s1 idrid   EX       243 8.35e-05
+             HE       243 4.41e-05
+r2s2 eophtha EX       216 2.37e-06
+r4   idrid   EX       162 3.48e-05
+             HE       162 1.55e-05
+r5_1 eophtha EX        72 1.20e-06
+r6_1 eophtha EX       216 9.08e-05
+     idrid   EX       567 5.36e-05
+             HE       567 1.08e-04
+r7   eophtha EX       360 2.90e-04
+     idrid   EX       405 5.81e-05
+             HE       405 2.56e-04
+
+== V3 (the six confirmatory families recomputed with AP_new)
+PASS  R1 H-R1 EX st-sel > st-none: mean diff -0.0025 (reported -0.0025), p_Holm 1, supported False (reported False), C-R pass (reported pass)
+PASS  R1 H-R1 HE st-sel > st-none: mean diff +0.0009 (reported +0.0009), p_Holm 0.1666, supported False (reported False), C-R fail (reported fail)
+PASS  R1 H-R2 EX st-sel > st-size: mean diff +0.0078 (reported +0.0078), p_Holm 0.0009575, supported True (reported True), C-R pass (reported pass)
+PASS  R1 H-R2 HE st-sel > st-size: mean diff +0.0014 (reported +0.0014), p_Holm 0.3865, supported False (reported False), C-R fail (reported fail)
+PASS  S0 H-S0a EX st-recall_oracle > st-none: mean diff +0.0273 (reported +0.0273), p_Holm 2.98e-08, supported True (reported True)
+PASS  S0 H-S0a HE st-recall_oracle > st-none: mean diff +0.0137 (reported +0.0137), p_Holm 6.706e-08, supported True (reported True)
+PASS  S0 H-S0b EX st-recall_oracle > teacher: mean diff +0.0126 (reported +0.0126), p_Holm 0.0319, supported True (reported True)
+PASS  S0 H-S0b HE st-recall_oracle > teacher: mean diff +0.0060 (reported +0.0060), p_Holm 0.273, supported False (reported False)
+PASS  S1 H-S1a EX st-band > st-none: mean diff +0.0030 (reported +0.0030), p_Holm 0.0002506, supported True (reported True)
+PASS  S1 H-S1a HE st-band > st-none: mean diff +0.0001 (reported +0.0001), p_Holm 0.9529, supported False (reported False)
+PASS  S1 H-S1b EX st-acp > st-band: mean diff +0.0010 (reported +0.0010), p_Holm 0.2327, supported False (reported False)
+PASS  S1 H-S1b HE st-acp > st-band: mean diff +0.0007 (reported +0.0007), p_Holm nan, supported False (reported False)
+PASS  S1 H-S1c EX st-acp > teacher: mean diff -0.0107 (reported -0.0107), p_Holm 0.9993, supported False (reported False)
+PASS  S1 H-S1c HE st-acp > teacher: mean diff -0.0069 (reported -0.0069), p_Holm nan, supported False (reported False)
+PASS  R4 H-R4a EX st-posonly > st-none: mean diff +0.0380 (reported +0.0380), p_Holm 9.492e-05, supported True (reported True)
+PASS  R4 H-R4b EX st-posonly > st-band: mean diff +0.0350 (reported +0.0350), p_Holm 9.492e-05, supported True (reported True)
+PASS  R4 H-R4c EX st-posonly > teacher: mean diff +0.0232 (reported +0.0232), p_Holm 0.02623, supported True (reported True)
+PASS  R4 H-R4a EX st-cand > st-none: mean diff +0.0364 (reported +0.0364), p_Holm 2.608e-06, supported True (reported True)
+PASS  R4 H-R4b EX st-cand > st-band: mean diff +0.0334 (reported +0.0334), p_Holm 1.475e-06, supported True (reported True)
+PASS  R4 H-R4c EX st-cand > teacher: mean diff +0.0217 (reported +0.0217), p_Holm 0.02623, supported True (reported True)
+PASS  S2 H-S2a EX st-posonly > teacher: mean diff +0.0348 (reported +0.0348), p_Holm 4.542e-05, supported True (reported True)
+PASS  S2 H-S2b EX st-posonly > st-none: mean diff +0.0552 (reported +0.0552), p_Holm 5.126e-06, supported True (reported True)
+PASS  R5 H-R5c EX st-near > teacher: mean diff +0.0207 (reported +0.0207), p_Holm 1.007e-05, supported True (reported True)
+
+RESULT: REPRODUCED (V1, V2, V3 hold)

@@ -1,0 +1,19 @@
+{
+ "n_images": 225,
+ "pmin": 2.4426008868792914e-36,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.12356483823369041,
+  "HE": 0.3063948040365104,
+  "EX": 0.4207453287604331,
+  "SE": 0.00036012437608506947
+ },
+ "ckpt_sha256": "8bc8a9facf34e2a77e4aaa467b028308c5317b51b6d43e1e6bdd02033bf0767d",
+ "run": "/opt/data/private/SynFoC/code_1/r1_out/runs/st-size_seed2",
+ "ds": "ddr",
+ "split": "test",
+ "tag": "st-size",
+ "dump": null,
+ "seconds": 116.0
+}

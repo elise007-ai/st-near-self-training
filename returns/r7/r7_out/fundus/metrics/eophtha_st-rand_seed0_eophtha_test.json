@@ -1,0 +1,19 @@
+{
+ "n_images": 40,
+ "pmin": 2.0390166386764548e-29,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": NaN,
+  "HE": NaN,
+  "EX": 0.4178680296277739,
+  "SE": NaN
+ },
+ "ckpt_sha256": "665ac65ca1732684ae14e4f7940717d7b06d70ecadb9c3f9641ff1664bcc869a",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/eophtha_st-rand_seed0",
+ "ds": "eophtha",
+ "split": "test",
+ "tag": "st-rand",
+ "dump": null,
+ "seconds": 15.0
+}

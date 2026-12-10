@@ -1,0 +1,14 @@
+{
+ "n_images": 1342,
+ "pmin": 1.3929817468344042e-17,
+ "pmax": 1.0,
+ "labelled": false,
+ "pooled_ap": {},
+ "ckpt_sha256": "193e3353aa9485a10183f25fd895914ab2f9059478e65a741d256d8b66d81b53",
+ "run": "/opt/data/private/SynFoC/code_1/r2s3_out/runs/teacher_seed1",
+ "ds": "mnms",
+ "split": "pool",
+ "tag": "teacher",
+ "dump": "/opt/data/private/SynFoC/code_1/r2s3_out/dumps/prob/teacher_seed1/pool",
+ "seconds": 44.8
+}

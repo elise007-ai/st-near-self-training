@@ -1,0 +1,19 @@
+{
+ "n_images": 589,
+ "pmin": 2.342635210572956e-15,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.9847436095769029,
+  "HE": 0.942658972734803,
+  "EX": 0.9609162730629153,
+  "SE": NaN
+ },
+ "ckpt_sha256": "d6b12d04f34e151421c766524e8a95193794143288ac81754c86d65f5ae6d1ca",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/mnms/runs/teacher_seed3",
+ "ds": "mnms",
+ "split": "source_test",
+ "tag": "teacher",
+ "dump": "/opt/data/private/SynFoC/code_1/r7_out/mnms/dumps/prob/teacher_seed3/source_test",
+ "seconds": 40.2
+}

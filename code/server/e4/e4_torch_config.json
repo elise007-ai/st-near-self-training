@@ -1,0 +1,14 @@
+{
+ "prereg": "PREREG/PREREG_E4.md sha256 c26d35871a95850e75848e6147f04d2eed36194e5ad640572c21a90bcde2b146; amendment PREREG/PREREG_E4_A1.md sha256 4e7729550ecf574afa07f0ea32b3bec794957e36bd2cd6b58e996c3322fe6297",
+ "note": "Chapter 5 R5 r2s3_torch_config.json with the E4 sizes (PREREG_E4 section 4): 256 px, crop 224; every other value as R5",
+ "size": 256,
+ "base": 32,
+ "batch": 8,
+ "crop": 224,
+ "amp": true,
+ "aug": {"brightness": 0.1, "contrast": 0.1},
+ "teacher": {"iters": 20000, "lr": 0.0003, "wd": 0.0001, "warmup": 500, "val_every": 1000},
+ "student": {"iters": 6000, "lr": 0.0001, "wd": 0.0001, "warmup": 0, "pseudo_share": 0.5},
+ "student_seed_offset": 100,
+ "seeds": [0, 1, 2]
+}

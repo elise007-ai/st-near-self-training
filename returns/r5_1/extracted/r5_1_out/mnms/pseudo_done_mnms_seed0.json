@@ -1,0 +1,22 @@
+{
+ "ds": "mnms",
+ "split": "pool",
+ "seed": 0,
+ "arms": [
+  "none",
+  "posonly",
+  "near"
+ ],
+ "f_star": "1/128",
+ "r_px": 2.25,
+ "side": 288,
+ "limit": 0,
+ "n_pool": 1030,
+ "check_stems": [
+  "vendorA_train_000003",
+  "vendorA_train_000004"
+ ],
+ "teacher_dump": "/opt/data/private/SynFoC/code_1/r5_1_out/mnms/dumps/prob/teacher_seed0/pool",
+ "core_sha256": "9e030ac8fc2b1b6c923ab39f72950c467f84a2e88f51c7e129bf8716488844ab",
+ "script_sha256": "9a0314d4e4098a2b7b0810dd1cdad9ac2a18e50bcccf7f7a2a8183252469ea2b"
+}

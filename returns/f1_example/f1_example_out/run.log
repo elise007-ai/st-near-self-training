@@ -1,0 +1,25 @@
+[f1] package /opt/data/private/SynFoC/code_1/f1_example; R1_OUT /opt/data/private/SynFoC/code_1/r1_out; python Python 3.11.15
+f1_example.py: OK
+r1_core.py: OK
+r5_core.py: OK
+run_f1_example.sh: OK
+README_f1_example.md: OK
+[f1] package MANIFEST OK
+[f1] teacher dump PNGs: 54
+{
+ "stem": "idrid_15",
+ "rule": "median exudate pixel count among pool images holding exudates",
+ "n_holding": 54,
+ "side": 1024,
+ "r_px": 8.0,
+ "gt_ex": 4570,
+ "teacher_pos": 1751,
+ "misses_q_lt_26": 2646,
+ "ignored_by_near": 8961,
+ "ignored_by_posonly": 1046825,
+ "identity_with_build_near": true,
+ "tdir": "/opt/data/private/SynFoC/code_1/r1_out/dumps/prob/teacher_seed0/idrid_train",
+ "r1_core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+ "r5_core_sha256": "9e030ac8fc2b1b6c923ab39f72950c467f84a2e88f51c7e129bf8716488844ab",
+ "script_sha256": "cb8e6e2e5e3972eb5fd8b85bb56d8bb2531dd9280d9b0d64c71f26f0b72a2646"
+}

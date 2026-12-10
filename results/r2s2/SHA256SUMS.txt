@@ -1,0 +1,8 @@
+﻿03714bf117598baf28eec37d444b41ab64c24e4a6000a8fb7b8965b7c4fbce2d  D:\chapt_3\RESULTS\r2s2\adjudication_r2s2.txt
+06203eed0ca925583e767877149a89c0aee53e47cb2bbc04a9a847efca6fd4ac  D:\chapt_3\RESULTS\r2s2\r2s2_arms.csv
+cb378e0a6655ae9e50ce4b056a672788ec2db84d157ea430fb9428765bc14a6e  D:\chapt_3\RESULTS\r2s2\r2s2_confirmatory.csv
+6eee430f07d93e30fc4d4ce7fbc0d53ef2df634d49f1bf22d4e68de3fb54af9d  D:\chapt_3\RESULTS\r2s2\r2s2_pooled_ap.csv
+792936d397d844b91b62d0222069695c9e124210bb8664cd27ffe04254971b87  D:\chapt_3\RESULTS\r2s2\r2s2_pseudo_quality.csv
+93cf64054874ed49f4064f01319ea3c9b30a1e02a3c9d6fdba26e125b864c9f1  D:\chapt_3\CODE\r2s2\analyse_r2s2_real.log
+bbdf490ace67f910fd439a3d03e6ea1ff02182453bf0e463a164833b947b29d0  D:\chapt_3\DOCS\ADJUDICATION_R2S2.md
+16310e6ac14dec1cf09d73eed3609eaf7cb8940a9d127bf1dcedc1569f669ee4  D:\chapt_3\PREREG\PREREG_R2S3_DRAFT.md

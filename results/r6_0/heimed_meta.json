@@ -1,0 +1,37 @@
+{
+ "limit": 0,
+ "n_images": 169,
+ "n_maps": 169,
+ "n_holds_ex": 54,
+ "n_units": 142,
+ "n_units_multi": 27,
+ "n_key_from_meta": 169,
+ "byte_orders": {
+  "<": 169
+ },
+ "labels": {
+  "Exudate 1": 3879,
+  "MicroAneurysm 0": 46,
+  "Other Bright Lesion 1": 1291,
+  "Soft Drusen 1": 1,
+  "Cotton Wool Spot 1": 1,
+  "Intraretinal Hemmorhage 0": 8,
+  "Bright Scar 1": 3,
+  "Artifact 1": 1,
+  "Fluid without CSME 1": 1,
+  "Flame Hemmorhage 0": 1,
+  "Basal Laminar Drusen 1": 1
+ },
+ "n_pool": 84,
+ "n_test": 85,
+ "n_pool_ex": 26,
+ "n_test_ex": 28,
+ "decode_errors": [],
+ "n_decode_errors": 0,
+ "seed": "12345",
+ "min_test_ex": 20,
+ "abort_R6A0": false,
+ "abort_reasons": [],
+ "core_sha256": "b82e6def4fd6c27eeb8e43cceb0a43eadc36db9350767ce9c7283433a769eaa8",
+ "script_sha256": "259c7084c79751de8d9bc2bb193d341b23c676729efae2bf0d9e0ca5df743ea3"
+}

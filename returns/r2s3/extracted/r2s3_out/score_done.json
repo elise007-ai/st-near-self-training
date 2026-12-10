@@ -1,0 +1,24 @@
+{
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "limit": 0,
+ "n_slices": {
+  "target_test": 325,
+  "source_test": 538
+ },
+ "tags": [
+  "teacher",
+  "st-none",
+  "st-posonly"
+ ],
+ "check_stems": [
+  "vendorB_test_100100",
+  "vendorB_test_100101"
+ ],
+ "metric_family_sha256": "84411d3836638ee11d3b7ea8bc18cd2e568a39c99c97deba1d43758f05c22c5c",
+ "metric_family_version": "1.0 (s57, 2026-10-15)",
+ "script_sha256": "030ba34bf53a132d6306393f9ae4b98df075e9dc7b6619dca9db7540efad075f"
+}

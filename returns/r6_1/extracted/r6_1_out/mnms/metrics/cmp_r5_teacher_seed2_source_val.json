@@ -1,0 +1,19 @@
+{
+ "n_images": 220,
+ "pmin": 2.547497381586019e-16,
+ "pmax": 0.9999996423721313,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.9869388558739168,
+  "HE": 0.942954407121137,
+  "EX": 0.9553107194838105,
+  "SE": NaN
+ },
+ "ckpt_sha256": "ca5b9f9907c54e0d449803781738fbe27afd09f19106fea4105a25a867ee5069",
+ "run": "/opt/data/private/SynFoC/code_1/r5_1_out/mnms/runs/teacher_seed2",
+ "ds": "mnms",
+ "split": "source_val",
+ "tag": "r5_teacher",
+ "dump": null,
+ "seconds": 9.8
+}

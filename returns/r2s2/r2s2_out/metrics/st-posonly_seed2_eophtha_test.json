@@ -1,0 +1,19 @@
+{
+ "n_images": 40,
+ "pmin": 3.3617703013855747e-29,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": NaN,
+  "HE": NaN,
+  "EX": 0.5041294294837152,
+  "SE": NaN
+ },
+ "ckpt_sha256": "55b73aa73823cb785c5d74a64a5028649b00aaca314b5ba44ee7d3bcf5ed5c2a",
+ "run": "/opt/data/private/SynFoC/code_1/r2s2_out/runs/st-posonly_seed2",
+ "ds": "eophtha",
+ "split": "test",
+ "tag": "st-posonly",
+ "dump": null,
+ "seconds": 15.0
+}

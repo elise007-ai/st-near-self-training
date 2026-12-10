@@ -1,0 +1,19 @@
+{
+ "n_images": 149,
+ "pmin": 8.958814844226994e-31,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.2394577195318733,
+  "HE": 0.5280473290178196,
+  "EX": 0.5537030971243257,
+  "SE": 0.0013667113028916736
+ },
+ "ckpt_sha256": "98ea618ef853adcf4cb8806cea62dda088ad27823515d213089c8f78c3c81490",
+ "run": "/opt/data/private/SynFoC/code_1/r2s2_out/runs/st-posonly_seed1",
+ "ds": "ddr",
+ "split": "valid",
+ "tag": "s2_st-posonly",
+ "dump": null,
+ "seconds": 92.9
+}

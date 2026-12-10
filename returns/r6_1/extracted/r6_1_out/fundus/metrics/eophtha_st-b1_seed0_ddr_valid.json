@@ -1,0 +1,19 @@
+{
+ "n_images": 149,
+ "pmin": 8.213607912247597e-24,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.26045742940350314,
+  "HE": 0.5486836708468907,
+  "EX": 0.572053758196796,
+  "SE": 0.0013667113028916736
+ },
+ "ckpt_sha256": "ae04a2a3c67889c18b71721301c0e6915d51d84b43f16aa02895b1f25ed9822e",
+ "run": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/runs/eophtha_st-b1_seed0",
+ "ds": "ddr",
+ "split": "valid",
+ "tag": "st-b1",
+ "dump": null,
+ "seconds": 91.4
+}

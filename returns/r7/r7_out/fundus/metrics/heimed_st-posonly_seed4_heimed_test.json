@@ -1,0 +1,19 @@
+{
+ "n_images": 85,
+ "pmin": 0.0,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": NaN,
+  "HE": NaN,
+  "EX": 0.1780572479606239,
+  "SE": NaN
+ },
+ "ckpt_sha256": "c86dbd21fe95c63f24c43d0d2a1ee281cb25e8d1976e6102305ab649a056bd74",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/heimed_st-posonly_seed4",
+ "ds": "heimed",
+ "split": "test",
+ "tag": "st-posonly",
+ "dump": null,
+ "seconds": 29.1
+}

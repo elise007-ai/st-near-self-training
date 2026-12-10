@@ -1,0 +1,65 @@
+{
+ "status": "PROVISIONAL pending amendment A1",
+ "case_rule": "stem[:3] (subject ID)",
+ "n_images": 4310,
+ "n_cases": 320,
+ "roles": {
+  "source_val": {
+   "cases": 16,
+   "slices": 215
+  },
+  "source_train": {
+   "cases": 140,
+   "slices": 1890
+  },
+  "source_test": {
+   "cases": 39,
+   "slices": 538
+  },
+  "pool": {
+   "cases": 100,
+   "slices": 1342
+  },
+  "target_test": {
+   "cases": 25,
+   "slices": 325
+  }
+ },
+ "cases_by_vendor_role": {
+  "vendorA/source_test": 19,
+  "vendorA/source_train": 70,
+  "vendorA/source_val": 6,
+  "vendorB/pool": 100,
+  "vendorB/target_test": 25,
+  "vendorC/source_test": 10,
+  "vendorC/source_train": 34,
+  "vendorC/source_val": 6,
+  "vendorD/source_test": 10,
+  "vendorD/source_train": 36,
+  "vendorD/source_val": 4
+ },
+ "n_overlap": 0,
+ "overlap_stop": false,
+ "n_target_test_cases": 25,
+ "abort_S3A0": false,
+ "source_val_cases": [
+  "vendorA/000",
+  "vendorA/001",
+  "vendorA/013",
+  "vendorA/028",
+  "vendorA/059",
+  "vendorA/067",
+  "vendorC/000",
+  "vendorC/003",
+  "vendorC/011",
+  "vendorC/012",
+  "vendorC/018",
+  "vendorC/031",
+  "vendorD/010",
+  "vendorD/025",
+  "vendorD/032",
+  "vendorD/035"
+ ],
+ "input_sha256": "457763ed777958243c5a1f781ed7caaa845c0eb47d1e71f0da3b8f377fc76ee9",
+ "script_sha256": "fed229644375c32460babb564e88a93eb68607f246c458cfbb6c1f9a75dad0df"
+}

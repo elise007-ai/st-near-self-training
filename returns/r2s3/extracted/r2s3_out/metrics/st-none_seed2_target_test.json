@@ -1,0 +1,19 @@
+{
+ "n_images": 325,
+ "pmin": 3.356713777131411e-26,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.9578947948228822,
+  "HE": 0.8856671550583016,
+  "EX": 0.9262727387306474,
+  "SE": NaN
+ },
+ "ckpt_sha256": "07b9b6d7bf8ce4133dfcef2515254ded47f9aa00dd524fe1fce447bb6eb98cc4",
+ "run": "/opt/data/private/SynFoC/code_1/r2s3_out/runs/st-none_seed2",
+ "ds": "mnms",
+ "split": "target_test",
+ "tag": "st-none",
+ "dump": "/opt/data/private/SynFoC/code_1/r2s3_out/dumps/prob/st-none_seed2/target_test",
+ "seconds": 21.8
+}

@@ -1,0 +1,50 @@
+{
+ "limit": 0,
+ "size": 288,
+ "n_manifest": 8620,
+ "frozen": {
+  "source_train": {
+   "slices": 1890,
+   "cases": 140
+  },
+  "source_val": {
+   "slices": 215,
+   "cases": 16
+  },
+  "source_test": {
+   "slices": 538,
+   "cases": 39
+  },
+  "pool": {
+   "slices": 1342,
+   "cases": 100
+  },
+  "target_test": {
+   "slices": 325,
+   "cases": 25
+  }
+ },
+ "prepared": {
+  "source_train": {
+   "slices": 1890,
+   "cases": 140
+  },
+  "source_val": {
+   "slices": 215,
+   "cases": 16
+  },
+  "source_test": {
+   "slices": 538,
+   "cases": 39
+  },
+  "pool": {
+   "slices": 1342,
+   "cases": 100
+  },
+  "target_test": {
+   "slices": 325,
+   "cases": 25
+  }
+ },
+ "script_sha256": "f971081502873c61a2b0ada3811325807163a9cf3221ebfdb17d2403397870c0"
+}

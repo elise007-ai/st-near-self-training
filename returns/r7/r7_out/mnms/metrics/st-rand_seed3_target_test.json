@@ -1,0 +1,19 @@
+{
+ "n_images": 274,
+ "pmin": 4.81401580276876e-18,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.9351350230580191,
+  "HE": 0.8239761876230194,
+  "EX": 0.6958834181424277,
+  "SE": NaN
+ },
+ "ckpt_sha256": "092958b497085660ac8301ceb2ea98a8d878ce6613becbbabb91339e7aca70ed",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/mnms/runs/st-rand_seed3",
+ "ds": "mnms",
+ "split": "target_test",
+ "tag": "st-rand",
+ "dump": "/opt/data/private/SynFoC/code_1/r7_out/mnms/dumps/prob/st-rand_seed3/target_test",
+ "seconds": 19.3
+}

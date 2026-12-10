@@ -1,0 +1,19 @@
+{
+ "n_images": 85,
+ "pmin": 7.376015287185925e-38,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": NaN,
+  "HE": NaN,
+  "EX": 0.3976800414747994,
+  "SE": NaN
+ },
+ "ckpt_sha256": "0d1c50f4492557223ec28226babd1ab5a88fb7b8507df2d83c7dc3e684a32274",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/heimed_st-b2_seed4",
+ "ds": "heimed",
+ "split": "test",
+ "tag": "st-b2",
+ "dump": null,
+ "seconds": 27.0
+}

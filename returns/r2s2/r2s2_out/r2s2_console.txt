@@ -1,0 +1,859 @@
+[r2s2] 2026-11-16T15:39:36+08:00 start; package /opt/data/private/SynFoC/code_1/r2s2_pkg; R1 output /opt/data/private/SynFoC/code_1/r1_out (read only); e-ophtha /opt/data/private/data/e_optha_EX (read only); output /opt/data/private/SynFoC/code_1/r2s2_out; seeds 0 1 2
+[r2s2] 2026-11-16T15:39:36+08:00 smoke phase in /tmp/r2s2_smoke.iYoobT
+[env] {"torch": "2.5.1+cu121", "cuda": "12.1", "cudnn": 90100, "gpu": "NVIDIA GeForce RTX 3090", "n_gpu": 2, "numpy": "2.4.4", "python": "3.11.15"}
+[r2s2] 2026-11-16T15:39:38+08:00 prep
+[prep] e-ophtha: 129 files match the pinned manifest
+[prep] e-ophtha at 1024 px: pool 4 (3 with EX), test 4 (1 with EX); DDR train/test linked ({'train': 'symlink', 'test': 'symlink'})
+[r2s2] 2026-11-16T15:39:49+08:00 teacher seed 0: predict e-ophtha pool (unlabelled) and test
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] teacher seed 0 eophtha pool: 4 images, p in [4.03e-17, 1] 
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] teacher seed 0 eophtha test: 4 images, p in [1.51e-15, 1] MA=nan HE=nan EX=0.425 SE=nan
+[r2s2] 2026-11-16T15:39:58+08:00 pseudo-labels
+[pseudo] none seed 0: 4 pool images
+[pseudo] posonly seed 0: 4 pool images
+[pseudo] seed 0: share of true EX pool pixels with teacher p < 0.1: 0.662
+[r2s2] 2026-11-16T15:39:59+08:00 student st-none seed 0
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+  st-none_seed0 it=20 loss=0.4477 lr=6.156e-07 sec=8.5
+[train] /tmp/r2s2_smoke.iYoobT/runs/st-none_seed0: done, checkpoint it 20, 9 s
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] st-none seed 0 eophtha test: 4 images, p in [1.5e-16, 1] MA=nan HE=nan EX=0.215 SE=nan
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] st-none seed 0 ddr test: 4 images, p in [6.59e-21, 1] MA=0.457 HE=0.646 EX=0.060 SE=nan
+[r2s2] 2026-11-16T15:40:22+08:00 student st-posonly seed 0
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+  st-posonly_seed0 it=20 loss=0.4238 lr=6.156e-07 sec=8.3
+[train] /tmp/r2s2_smoke.iYoobT/runs/st-posonly_seed0: done, checkpoint it 20, 8 s
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] st-posonly seed 0 eophtha test: 4 images, p in [3.14e-17, 1] MA=nan HE=nan EX=0.203 SE=nan
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] st-posonly seed 0 ddr test: 4 images, p in [6.95e-22, 1] MA=0.456 HE=0.663 EX=0.057 SE=nan
+[r2s2] 2026-11-16T15:40:43+08:00 smoke phase OK
+[env] {"torch": "2.5.1+cu121", "cuda": "12.1", "cudnn": 90100, "gpu": "NVIDIA GeForce RTX 3090", "n_gpu": 2, "numpy": "2.4.4", "python": "3.11.15"}
+[r2s2] 2026-11-16T15:40:45+08:00 prep
+[prep] e-ophtha: 129 files match the pinned manifest
+[prep] e-ophtha at 1024 px: pool 42 (23 with EX), test 40 (24 with EX); DDR train/test linked ({'train': 'symlink', 'test': 'symlink'})
+[r2s2] 2026-11-16T15:41:08+08:00 teacher seed 0: predict e-ophtha pool (unlabelled) and test
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] teacher seed 0 eophtha pool: 42 images, p in [2.07e-21, 1] 
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] teacher seed 0 eophtha test: 40 images, p in [1.05e-20, 1] MA=nan HE=nan EX=0.470 SE=nan
+[r2s2] 2026-11-16T15:41:38+08:00 teacher seed 1: predict e-ophtha pool (unlabelled) and test
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] teacher seed 1 eophtha pool: 42 images, p in [1.29e-25, 1] 
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] teacher seed 1 eophtha test: 40 images, p in [1.69e-26, 1] MA=nan HE=nan EX=0.441 SE=nan
+[r2s2] 2026-11-16T15:42:08+08:00 teacher seed 2: predict e-ophtha pool (unlabelled) and test
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] teacher seed 2 eophtha pool: 42 images, p in [2.25e-22, 1] 
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] teacher seed 2 eophtha test: 40 images, p in [2.09e-20, 1] MA=nan HE=nan EX=0.437 SE=nan
+[r2s2] 2026-11-16T15:42:39+08:00 pseudo-labels
+[pseudo] none seed 0: 42 pool images
+[pseudo] posonly seed 0: 42 pool images
+[pseudo] none seed 1: 42 pool images
+[pseudo] posonly seed 1: 42 pool images
+[pseudo] none seed 2: 42 pool images
+[pseudo] posonly seed 2: 42 pool images
+[pseudo] seed 0: share of true EX pool pixels with teacher p < 0.1: 0.513
+[pseudo] seed 1: share of true EX pool pixels with teacher p < 0.1: 0.504
+[pseudo] seed 2: share of true EX pool pixels with teacher p < 0.1: 0.517
+[r2s2] 2026-11-16T15:43:02+08:00 student st-none seed 0
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+  st-none_seed0 it=50 loss=0.5533 lr=9.998e-05 sec=35
+  st-none_seed0 it=100 loss=0.3054 lr=9.993e-05 sec=47.6
+  st-none_seed0 it=150 loss=0.2706 lr=9.984e-05 sec=60.1
+  st-none_seed0 it=200 loss=0.2272 lr=9.972e-05 sec=72.4
+  st-none_seed0 it=250 loss=0.2584 lr=9.957e-05 sec=84.7
+  st-none_seed0 it=300 loss=0.4029 lr=9.938e-05 sec=97
+  st-none_seed0 it=350 loss=0.4508 lr=9.916e-05 sec=109.2
+  st-none_seed0 it=400 loss=0.3919 lr=9.89e-05 sec=121.3
+  st-none_seed0 it=450 loss=0.3465 lr=9.861e-05 sec=133.2
+  st-none_seed0 it=500 loss=0.4029 lr=9.829e-05 sec=145.1
+  st-none_seed0 it=550 loss=0.5379 lr=9.793e-05 sec=157.3
+  st-none_seed0 it=600 loss=0.608 lr=9.754e-05 sec=169.2
+  st-none_seed0 it=650 loss=0.328 lr=9.712e-05 sec=180.7
+  st-none_seed0 it=700 loss=0.5391 lr=9.667e-05 sec=192
+  st-none_seed0 it=750 loss=0.4665 lr=9.618e-05 sec=203.4
+  st-none_seed0 it=800 loss=0.5057 lr=9.567e-05 sec=214.9
+  st-none_seed0 it=850 loss=0.4895 lr=9.512e-05 sec=226.6
+  st-none_seed0 it=900 loss=0.5958 lr=9.454e-05 sec=238.3
+  st-none_seed0 it=950 loss=0.6285 lr=9.393e-05 sec=249.7
+  st-none_seed0 it=1000 loss=0.28 lr=9.329e-05 sec=261.4
+  st-none_seed0 it=1050 loss=0.2216 lr=9.262e-05 sec=273.3
+  st-none_seed0 it=1100 loss=0.5684 lr=9.192e-05 sec=285.2
+  st-none_seed0 it=1150 loss=0.4512 lr=9.119e-05 sec=297.1
+  st-none_seed0 it=1200 loss=0.7305 lr=9.044e-05 sec=308.8
+  st-none_seed0 it=1250 loss=0.2978 lr=8.965e-05 sec=320.8
+  st-none_seed0 it=1300 loss=0.2885 lr=8.884e-05 sec=332.6
+  st-none_seed0 it=1350 loss=0.2179 lr=8.8e-05 sec=344.7
+  st-none_seed0 it=1400 loss=0.4725 lr=8.714e-05 sec=356.4
+  st-none_seed0 it=1450 loss=0.2164 lr=8.625e-05 sec=368.3
+  st-none_seed0 it=1500 loss=0.5452 lr=8.534e-05 sec=379.7
+  st-none_seed0 it=1550 loss=0.2812 lr=8.44e-05 sec=391.2
+  st-none_seed0 it=1600 loss=0.4131 lr=8.344e-05 sec=403
+  st-none_seed0 it=1650 loss=0.2504 lr=8.245e-05 sec=414.5
+  st-none_seed0 it=1700 loss=0.5817 lr=8.145e-05 sec=426
+  st-none_seed0 it=1750 loss=0.5182 lr=8.042e-05 sec=437.9
+  st-none_seed0 it=1800 loss=0.4491 lr=7.937e-05 sec=449.8
+  st-none_seed0 it=1850 loss=0.2925 lr=7.83e-05 sec=461.5
+  st-none_seed0 it=1900 loss=0.5206 lr=7.721e-05 sec=473.1
+  st-none_seed0 it=1950 loss=0.3301 lr=7.61e-05 sec=485
+  st-none_seed0 it=2000 loss=0.2857 lr=7.498e-05 sec=497.1
+  st-none_seed0 it=2050 loss=0.733 lr=7.383e-05 sec=508.8
+  st-none_seed0 it=2100 loss=0.1861 lr=7.268e-05 sec=520.8
+  st-none_seed0 it=2150 loss=0.5643 lr=7.15e-05 sec=532.7
+  st-none_seed0 it=2200 loss=0.3549 lr=7.031e-05 sec=544.6
+  st-none_seed0 it=2250 loss=0.1887 lr=6.911e-05 sec=556.7
+  st-none_seed0 it=2300 loss=0.5574 lr=6.789e-05 sec=568.4
+  st-none_seed0 it=2350 loss=0.2772 lr=6.667e-05 sec=580.3
+  st-none_seed0 it=2400 loss=0.2837 lr=6.543e-05 sec=592.4
+  st-none_seed0 it=2450 loss=0.3686 lr=6.418e-05 sec=604.3
+  st-none_seed0 it=2500 loss=0.2058 lr=6.292e-05 sec=616.9
+  st-none_seed0 it=2550 loss=0.528 lr=6.165e-05 sec=629
+  st-none_seed0 it=2600 loss=0.3597 lr=6.037e-05 sec=641.5
+  st-none_seed0 it=2650 loss=0.469 lr=5.909e-05 sec=653.4
+  st-none_seed0 it=2700 loss=0.2447 lr=5.78e-05 sec=665.4
+  st-none_seed0 it=2750 loss=0.5602 lr=5.65e-05 sec=676.4
+  st-none_seed0 it=2800 loss=0.6669 lr=5.52e-05 sec=688.8
+  st-none_seed0 it=2850 loss=0.3301 lr=5.39e-05 sec=700.5
+  st-none_seed0 it=2900 loss=0.4861 lr=5.259e-05 sec=712.2
+  st-none_seed0 it=2950 loss=0.3293 lr=5.128e-05 sec=723.7
+  st-none_seed0 it=3000 loss=0.6577 lr=4.997e-05 sec=734.7
+  st-none_seed0 it=3050 loss=0.392 lr=4.866e-05 sec=745.4
+  st-none_seed0 it=3100 loss=0.5546 lr=4.736e-05 sec=756.1
+  st-none_seed0 it=3150 loss=0.5539 lr=4.605e-05 sec=766.6
+  st-none_seed0 it=3200 loss=0.2235 lr=4.475e-05 sec=777.5
+  st-none_seed0 it=3250 loss=0.4394 lr=4.345e-05 sec=788.2
+  st-none_seed0 it=3300 loss=0.2978 lr=4.215e-05 sec=799
+  st-none_seed0 it=3350 loss=0.3996 lr=4.086e-05 sec=809.7
+  st-none_seed0 it=3400 loss=0.2268 lr=3.958e-05 sec=821.3
+  st-none_seed0 it=3450 loss=0.2611 lr=3.83e-05 sec=832.4
+  st-none_seed0 it=3500 loss=0.5594 lr=3.703e-05 sec=843.4
+  st-none_seed0 it=3550 loss=0.598 lr=3.577e-05 sec=855.2
+  st-none_seed0 it=3600 loss=0.2129 lr=3.452e-05 sec=866.4
+  st-none_seed0 it=3650 loss=0.6528 lr=3.328e-05 sec=877.1
+  st-none_seed0 it=3700 loss=0.4006 lr=3.206e-05 sec=887.6
+  st-none_seed0 it=3750 loss=0.24 lr=3.084e-05 sec=898.5
+  st-none_seed0 it=3800 loss=0.4483 lr=2.964e-05 sec=909.1
+  st-none_seed0 it=3850 loss=0.2765 lr=2.845e-05 sec=919.6
+  st-none_seed0 it=3900 loss=0.3227 lr=2.728e-05 sec=930.1
+  st-none_seed0 it=3950 loss=0.4291 lr=2.612e-05 sec=941
+  st-none_seed0 it=4000 loss=0.1705 lr=2.498e-05 sec=951.7
+  st-none_seed0 it=4050 loss=0.3227 lr=2.385e-05 sec=962.2
+  st-none_seed0 it=4100 loss=0.3408 lr=2.275e-05 sec=972.8
+  st-none_seed0 it=4150 loss=0.2617 lr=2.166e-05 sec=983.5
+  st-none_seed0 it=4200 loss=0.5554 lr=2.059e-05 sec=994.1
+  st-none_seed0 it=4250 loss=0.2979 lr=1.954e-05 sec=1005
+  st-none_seed0 it=4300 loss=0.4623 lr=1.851e-05 sec=1016
+  st-none_seed0 it=4350 loss=0.6463 lr=1.751e-05 sec=1026
+  st-none_seed0 it=4400 loss=0.426 lr=1.652e-05 sec=1037
+  st-none_seed0 it=4450 loss=0.1136 lr=1.556e-05 sec=1047
+  st-none_seed0 it=4500 loss=0.1794 lr=1.463e-05 sec=1058
+  st-none_seed0 it=4550 loss=0.6274 lr=1.371e-05 sec=1069
+  st-none_seed0 it=4600 loss=0.3657 lr=1.283e-05 sec=1080
+  st-none_seed0 it=4650 loss=0.2844 lr=1.196e-05 sec=1090
+  st-none_seed0 it=4700 loss=0.7746 lr=1.113e-05 sec=1101
+  st-none_seed0 it=4750 loss=0.337 lr=1.032e-05 sec=1111
+  st-none_seed0 it=4800 loss=0.2387 lr=9.534e-06 sec=1122
+  st-none_seed0 it=4850 loss=0.2819 lr=8.779e-06 sec=1133
+  st-none_seed0 it=4900 loss=0.5707 lr=8.052e-06 sec=1143
+  st-none_seed0 it=4950 loss=0.4204 lr=7.354e-06 sec=1154
+  st-none_seed0 it=5000 loss=0.5048 lr=6.686e-06 sec=1164
+  st-none_seed0 it=5050 loss=0.5109 lr=6.047e-06 sec=1175
+  st-none_seed0 it=5100 loss=0.6233 lr=5.438e-06 sec=1185
+  st-none_seed0 it=5150 loss=0.505 lr=4.859e-06 sec=1196
+  st-none_seed0 it=5200 loss=0.2198 lr=4.312e-06 sec=1207
+  st-none_seed0 it=5250 loss=0.2554 lr=3.796e-06 sec=1217
+  st-none_seed0 it=5300 loss=0.3064 lr=3.312e-06 sec=1228
+  st-none_seed0 it=5350 loss=0.2564 lr=2.859e-06 sec=1238
+  st-none_seed0 it=5400 loss=0.3602 lr=2.439e-06 sec=1249
+  st-none_seed0 it=5450 loss=0.3064 lr=2.052e-06 sec=1260
+  st-none_seed0 it=5500 loss=0.1424 lr=1.697e-06 sec=1271
+  st-none_seed0 it=5550 loss=0.3787 lr=1.375e-06 sec=1282
+  st-none_seed0 it=5600 loss=0.1652 lr=1.087e-06 sec=1292
+  st-none_seed0 it=5650 loss=0.554 lr=8.325e-07 sec=1303
+  st-none_seed0 it=5700 loss=0.4529 lr=6.115e-07 sec=1314
+  st-none_seed0 it=5750 loss=0.5888 lr=4.243e-07 sec=1324
+  st-none_seed0 it=5800 loss=0.3374 lr=2.712e-07 sec=1335
+  st-none_seed0 it=5850 loss=0.5505 lr=1.521e-07 sec=1345
+  st-none_seed0 it=5900 loss=0.536 lr=6.716e-08 sec=1356
+  st-none_seed0 it=5950 loss=0.5138 lr=1.646e-08 sec=1366
+  st-none_seed0 it=6000 loss=0.5516 lr=6.854e-12 sec=1377
+[train] /opt/data/private/SynFoC/code_1/r2s2_out/runs/st-none_seed0: done, checkpoint it 6000, 1379 s
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] st-none seed 0 eophtha test: 40 images, p in [3.36e-29, 1] MA=nan HE=nan EX=0.420 SE=nan
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] st-none seed 0 ddr test: 225 images, p in [1.14e-31, 1] MA=0.125 HE=0.292 EX=0.424 SE=0.000
+[r2s2] 2026-11-16T16:08:39+08:00 student st-posonly seed 0
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+  st-posonly_seed0 it=50 loss=0.523 lr=9.998e-05 sec=35.4
+  st-posonly_seed0 it=100 loss=0.2945 lr=9.993e-05 sec=48
+  st-posonly_seed0 it=150 loss=0.2562 lr=9.984e-05 sec=60.1
+  st-posonly_seed0 it=200 loss=0.1985 lr=9.972e-05 sec=72.5
+  st-posonly_seed0 it=250 loss=0.265 lr=9.957e-05 sec=84.8
+  st-posonly_seed0 it=300 loss=0.172 lr=9.938e-05 sec=96.8
+  st-posonly_seed0 it=350 loss=0.5139 lr=9.916e-05 sec=108.7
+  st-posonly_seed0 it=400 loss=0.3562 lr=9.89e-05 sec=121
+  st-posonly_seed0 it=450 loss=0.2676 lr=9.861e-05 sec=132.9
+  st-posonly_seed0 it=500 loss=0.3003 lr=9.829e-05 sec=144
+  st-posonly_seed0 it=550 loss=0.5117 lr=9.793e-05 sec=155.5
+  st-posonly_seed0 it=600 loss=0.6175 lr=9.754e-05 sec=166.9
+  st-posonly_seed0 it=650 loss=0.3164 lr=9.712e-05 sec=178.5
+  st-posonly_seed0 it=700 loss=0.4849 lr=9.667e-05 sec=190.2
+  st-posonly_seed0 it=750 loss=0.4352 lr=9.618e-05 sec=201.7
+  st-posonly_seed0 it=800 loss=0.482 lr=9.567e-05 sec=213.2
+  st-posonly_seed0 it=850 loss=0.462 lr=9.512e-05 sec=224.8
+  st-posonly_seed0 it=900 loss=0.5953 lr=9.454e-05 sec=236.6
+  st-posonly_seed0 it=950 loss=0.5639 lr=9.393e-05 sec=248
+  st-posonly_seed0 it=1000 loss=0.3097 lr=9.329e-05 sec=259.9
+  st-posonly_seed0 it=1050 loss=0.1557 lr=9.262e-05 sec=271.9
+  st-posonly_seed0 it=1100 loss=0.5944 lr=9.192e-05 sec=283.7
+  st-posonly_seed0 it=1150 loss=0.4018 lr=9.119e-05 sec=295.5
+  st-posonly_seed0 it=1200 loss=0.7748 lr=9.044e-05 sec=307.3
+  st-posonly_seed0 it=1250 loss=0.1939 lr=8.965e-05 sec=319.1
+  st-posonly_seed0 it=1300 loss=0.2504 lr=8.884e-05 sec=330.9
+  st-posonly_seed0 it=1350 loss=0.1625 lr=8.8e-05 sec=343.1
+  st-posonly_seed0 it=1400 loss=0.4547 lr=8.714e-05 sec=354.7
+  st-posonly_seed0 it=1450 loss=0.2041 lr=8.625e-05 sec=366.6
+  st-posonly_seed0 it=1500 loss=0.5783 lr=8.534e-05 sec=378.4
+  st-posonly_seed0 it=1550 loss=0.2962 lr=8.44e-05 sec=390.2
+  st-posonly_seed0 it=1600 loss=0.4079 lr=8.344e-05 sec=402.1
+  st-posonly_seed0 it=1650 loss=0.221 lr=8.245e-05 sec=413.9
+  st-posonly_seed0 it=1700 loss=0.5575 lr=8.145e-05 sec=425
+  st-posonly_seed0 it=1750 loss=0.4959 lr=8.042e-05 sec=436.3
+  st-posonly_seed0 it=1800 loss=0.4563 lr=7.937e-05 sec=447.6
+  st-posonly_seed0 it=1850 loss=0.2803 lr=7.83e-05 sec=459.3
+  st-posonly_seed0 it=1900 loss=0.4725 lr=7.721e-05 sec=471.1
+  st-posonly_seed0 it=1950 loss=0.298 lr=7.61e-05 sec=483
+  st-posonly_seed0 it=2000 loss=0.2354 lr=7.498e-05 sec=494.9
+  st-posonly_seed0 it=2050 loss=0.7246 lr=7.383e-05 sec=506.6
+  st-posonly_seed0 it=2100 loss=0.2587 lr=7.268e-05 sec=518.3
+  st-posonly_seed0 it=2150 loss=0.5864 lr=7.15e-05 sec=530.1
+  st-posonly_seed0 it=2200 loss=0.1909 lr=7.031e-05 sec=541.9
+  st-posonly_seed0 it=2250 loss=0.1308 lr=6.911e-05 sec=553.7
+  st-posonly_seed0 it=2300 loss=0.5391 lr=6.789e-05 sec=565.5
+  st-posonly_seed0 it=2350 loss=0.2293 lr=6.667e-05 sec=577.7
+  st-posonly_seed0 it=2400 loss=0.291 lr=6.543e-05 sec=589.5
+  st-posonly_seed0 it=2450 loss=0.182 lr=6.418e-05 sec=601.4
+  st-posonly_seed0 it=2500 loss=0.1538 lr=6.292e-05 sec=613.2
+  st-posonly_seed0 it=2550 loss=0.5326 lr=6.165e-05 sec=625.2
+  st-posonly_seed0 it=2600 loss=0.2472 lr=6.037e-05 sec=637.2
+  st-posonly_seed0 it=2650 loss=0.475 lr=5.909e-05 sec=648.9
+  st-posonly_seed0 it=2700 loss=0.1635 lr=5.78e-05 sec=660.5
+  st-posonly_seed0 it=2750 loss=0.5784 lr=5.65e-05 sec=672.4
+  st-posonly_seed0 it=2800 loss=0.6847 lr=5.52e-05 sec=684.1
+  st-posonly_seed0 it=2850 loss=0.2701 lr=5.39e-05 sec=696
+  st-posonly_seed0 it=2900 loss=0.4573 lr=5.259e-05 sec=707.4
+  st-posonly_seed0 it=2950 loss=0.3425 lr=5.128e-05 sec=719.3
+  st-posonly_seed0 it=3000 loss=0.6675 lr=4.997e-05 sec=730.8
+  st-posonly_seed0 it=3050 loss=0.3796 lr=4.866e-05 sec=742.6
+  st-posonly_seed0 it=3100 loss=0.5954 lr=4.736e-05 sec=754.4
+  st-posonly_seed0 it=3150 loss=0.5338 lr=4.605e-05 sec=766.2
+  st-posonly_seed0 it=3200 loss=0.1845 lr=4.475e-05 sec=778
+  st-posonly_seed0 it=3250 loss=0.378 lr=4.345e-05 sec=789.9
+  st-posonly_seed0 it=3300 loss=0.1614 lr=4.215e-05 sec=801.4
+  st-posonly_seed0 it=3350 loss=0.1063 lr=4.086e-05 sec=813.3
+  st-posonly_seed0 it=3400 loss=0.2293 lr=3.958e-05 sec=824.9
+  st-posonly_seed0 it=3450 loss=0.2518 lr=3.83e-05 sec=836.7
+  st-posonly_seed0 it=3500 loss=0.5413 lr=3.703e-05 sec=848.6
+  st-posonly_seed0 it=3550 loss=0.6054 lr=3.577e-05 sec=860.3
+  st-posonly_seed0 it=3600 loss=0.2068 lr=3.452e-05 sec=871.9
+  st-posonly_seed0 it=3650 loss=0.671 lr=3.328e-05 sec=883.7
+  st-posonly_seed0 it=3700 loss=0.3706 lr=3.206e-05 sec=895.3
+  st-posonly_seed0 it=3750 loss=0.2129 lr=3.084e-05 sec=906.9
+  st-posonly_seed0 it=3800 loss=0.3863 lr=2.964e-05 sec=918.7
+  st-posonly_seed0 it=3850 loss=0.231 lr=2.845e-05 sec=930.5
+  st-posonly_seed0 it=3900 loss=0.2212 lr=2.728e-05 sec=942
+  st-posonly_seed0 it=3950 loss=0.3626 lr=2.612e-05 sec=953.7
+  st-posonly_seed0 it=4000 loss=0.1503 lr=2.498e-05 sec=965.2
+  st-posonly_seed0 it=4050 loss=0.3157 lr=2.385e-05 sec=976.7
+  st-posonly_seed0 it=4100 loss=0.3434 lr=2.275e-05 sec=988.4
+  st-posonly_seed0 it=4150 loss=0.2778 lr=2.166e-05 sec=1000
+  st-posonly_seed0 it=4200 loss=0.5618 lr=2.059e-05 sec=1012
+  st-posonly_seed0 it=4250 loss=0.2693 lr=1.954e-05 sec=1023
+  st-posonly_seed0 it=4300 loss=0.3491 lr=1.851e-05 sec=1034
+  st-posonly_seed0 it=4350 loss=0.6637 lr=1.751e-05 sec=1046
+  st-posonly_seed0 it=4400 loss=0.3849 lr=1.652e-05 sec=1058
+  st-posonly_seed0 it=4450 loss=0.04798 lr=1.556e-05 sec=1070
+  st-posonly_seed0 it=4500 loss=0.1111 lr=1.463e-05 sec=1082
+  st-posonly_seed0 it=4550 loss=0.5937 lr=1.371e-05 sec=1094
+  st-posonly_seed0 it=4600 loss=0.1362 lr=1.283e-05 sec=1105
+  st-posonly_seed0 it=4650 loss=0.3041 lr=1.196e-05 sec=1117
+  st-posonly_seed0 it=4700 loss=0.8354 lr=1.113e-05 sec=1128
+  st-posonly_seed0 it=4750 loss=0.319 lr=1.032e-05 sec=1140
+  st-posonly_seed0 it=4800 loss=0.2555 lr=9.534e-06 sec=1152
+  st-posonly_seed0 it=4850 loss=0.09599 lr=8.779e-06 sec=1164
+  st-posonly_seed0 it=4900 loss=0.4224 lr=8.052e-06 sec=1176
+  st-posonly_seed0 it=4950 loss=0.4025 lr=7.354e-06 sec=1188
+  st-posonly_seed0 it=5000 loss=0.4591 lr=6.686e-06 sec=1200
+  st-posonly_seed0 it=5050 loss=0.3829 lr=6.047e-06 sec=1213
+  st-posonly_seed0 it=5100 loss=0.6017 lr=5.438e-06 sec=1225
+  st-posonly_seed0 it=5150 loss=0.4407 lr=4.859e-06 sec=1237
+  st-posonly_seed0 it=5200 loss=0.1602 lr=4.312e-06 sec=1248
+  st-posonly_seed0 it=5250 loss=0.1612 lr=3.796e-06 sec=1260
+  st-posonly_seed0 it=5300 loss=0.231 lr=3.312e-06 sec=1271
+  st-posonly_seed0 it=5350 loss=0.1855 lr=2.859e-06 sec=1282
+  st-posonly_seed0 it=5400 loss=0.3362 lr=2.439e-06 sec=1293
+  st-posonly_seed0 it=5450 loss=0.2734 lr=2.052e-06 sec=1304
+  st-posonly_seed0 it=5500 loss=0.08297 lr=1.697e-06 sec=1316
+  st-posonly_seed0 it=5550 loss=0.3617 lr=1.375e-06 sec=1326
+  st-posonly_seed0 it=5600 loss=0.1217 lr=1.087e-06 sec=1337
+  st-posonly_seed0 it=5650 loss=0.5519 lr=8.325e-07 sec=1348
+  st-posonly_seed0 it=5700 loss=0.4315 lr=6.115e-07 sec=1359
+  st-posonly_seed0 it=5750 loss=0.5796 lr=4.243e-07 sec=1370
+  st-posonly_seed0 it=5800 loss=0.298 lr=2.712e-07 sec=1381
+  st-posonly_seed0 it=5850 loss=0.5361 lr=1.521e-07 sec=1393
+  st-posonly_seed0 it=5900 loss=0.4897 lr=6.716e-08 sec=1406
+  st-posonly_seed0 it=5950 loss=0.5009 lr=1.646e-08 sec=1416
+  st-posonly_seed0 it=6000 loss=0.5427 lr=6.854e-12 sec=1427
+[train] /opt/data/private/SynFoC/code_1/r2s2_out/runs/st-posonly_seed0: done, checkpoint it 6000, 1428 s
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] st-posonly seed 0 eophtha test: 40 images, p in [1.76e-25, 1] MA=nan HE=nan EX=0.499 SE=nan
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] st-posonly seed 0 ddr test: 225 images, p in [1.39e-27, 1] MA=0.123 HE=0.331 EX=0.465 SE=0.000
+[r2s2] 2026-11-16T16:35:13+08:00 student st-none seed 1
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+  st-none_seed1 it=50 loss=0.3269 lr=9.998e-05 sec=35.6
+  st-none_seed1 it=100 loss=0.3339 lr=9.993e-05 sec=48
+  st-none_seed1 it=150 loss=0.234 lr=9.984e-05 sec=61.2
+  st-none_seed1 it=200 loss=0.4716 lr=9.972e-05 sec=73.8
+  st-none_seed1 it=250 loss=0.3021 lr=9.957e-05 sec=86.3
+  st-none_seed1 it=300 loss=0.5861 lr=9.938e-05 sec=98.5
+  st-none_seed1 it=350 loss=0.5286 lr=9.916e-05 sec=111.8
+  st-none_seed1 it=400 loss=0.669 lr=9.89e-05 sec=124.6
+  st-none_seed1 it=450 loss=0.3549 lr=9.861e-05 sec=137.1
+  st-none_seed1 it=500 loss=0.5045 lr=9.829e-05 sec=149.4
+  st-none_seed1 it=550 loss=0.635 lr=9.793e-05 sec=161.7
+  st-none_seed1 it=600 loss=0.5614 lr=9.754e-05 sec=174.1
+  st-none_seed1 it=650 loss=0.5823 lr=9.712e-05 sec=186.4
+  st-none_seed1 it=700 loss=0.6376 lr=9.667e-05 sec=198.5
+  st-none_seed1 it=750 loss=0.6243 lr=9.618e-05 sec=210.8
+  st-none_seed1 it=800 loss=0.6179 lr=9.567e-05 sec=223.1
+  st-none_seed1 it=850 loss=0.4449 lr=9.512e-05 sec=234.9
+  st-none_seed1 it=900 loss=0.4739 lr=9.454e-05 sec=247.8
+  st-none_seed1 it=950 loss=0.6963 lr=9.393e-05 sec=259.1
+  st-none_seed1 it=1000 loss=0.2014 lr=9.329e-05 sec=271.1
+  st-none_seed1 it=1050 loss=0.7269 lr=9.262e-05 sec=283.2
+  st-none_seed1 it=1100 loss=0.2945 lr=9.192e-05 sec=295.4
+  st-none_seed1 it=1150 loss=0.5566 lr=9.119e-05 sec=307.7
+  st-none_seed1 it=1200 loss=0.1598 lr=9.044e-05 sec=319.7
+  st-none_seed1 it=1250 loss=0.6476 lr=8.965e-05 sec=331.8
+  st-none_seed1 it=1300 loss=0.722 lr=8.884e-05 sec=343.8
+  st-none_seed1 it=1350 loss=0.4936 lr=8.8e-05 sec=355.7
+  st-none_seed1 it=1400 loss=0.6186 lr=8.714e-05 sec=368.4
+  st-none_seed1 it=1450 loss=0.6659 lr=8.625e-05 sec=381.3
+  st-none_seed1 it=1500 loss=0.5574 lr=8.534e-05 sec=395.5
+  st-none_seed1 it=1550 loss=0.5429 lr=8.44e-05 sec=408.6
+  st-none_seed1 it=1600 loss=0.3175 lr=8.344e-05 sec=423
+  st-none_seed1 it=1650 loss=0.5719 lr=8.245e-05 sec=437.2
+  st-none_seed1 it=1700 loss=0.3808 lr=8.145e-05 sec=452
+  st-none_seed1 it=1750 loss=0.2598 lr=8.042e-05 sec=466.4
+  st-none_seed1 it=1800 loss=0.4276 lr=7.937e-05 sec=481.4
+  st-none_seed1 it=1850 loss=0.6918 lr=7.83e-05 sec=495.8
+  st-none_seed1 it=1900 loss=0.6635 lr=7.721e-05 sec=509.7
+  st-none_seed1 it=1950 loss=0.346 lr=7.61e-05 sec=525.4
+  st-none_seed1 it=2000 loss=0.2244 lr=7.498e-05 sec=539.4
+  st-none_seed1 it=2050 loss=0.5256 lr=7.383e-05 sec=555.3
+  st-none_seed1 it=2100 loss=0.4912 lr=7.268e-05 sec=570.6
+  st-none_seed1 it=2150 loss=0.5399 lr=7.15e-05 sec=585.2
+  st-none_seed1 it=2200 loss=0.4307 lr=7.031e-05 sec=598.9
+  st-none_seed1 it=2250 loss=0.731 lr=6.911e-05 sec=612.6
+  st-none_seed1 it=2300 loss=0.3523 lr=6.789e-05 sec=627
+  st-none_seed1 it=2350 loss=0.6247 lr=6.667e-05 sec=640.5
+  st-none_seed1 it=2400 loss=0.197 lr=6.543e-05 sec=654
+  st-none_seed1 it=2450 loss=0.267 lr=6.418e-05 sec=667.9
+  st-none_seed1 it=2500 loss=0.5552 lr=6.292e-05 sec=682
+  st-none_seed1 it=2550 loss=0.3101 lr=6.165e-05 sec=694.6
+  st-none_seed1 it=2600 loss=0.4621 lr=6.037e-05 sec=705.3
+  st-none_seed1 it=2650 loss=0.4691 lr=5.909e-05 sec=715.9
+  st-none_seed1 it=2700 loss=0.502 lr=5.78e-05 sec=726.3
+  st-none_seed1 it=2750 loss=0.2939 lr=5.65e-05 sec=736.9
+  st-none_seed1 it=2800 loss=0.3641 lr=5.52e-05 sec=747.3
+  st-none_seed1 it=2850 loss=0.5428 lr=5.39e-05 sec=757.7
+  st-none_seed1 it=2900 loss=0.4868 lr=5.259e-05 sec=768.3
+  st-none_seed1 it=2950 loss=0.4801 lr=5.128e-05 sec=778.7
+  st-none_seed1 it=3000 loss=0.3236 lr=4.997e-05 sec=789.1
+  st-none_seed1 it=3050 loss=0.6698 lr=4.866e-05 sec=799.6
+  st-none_seed1 it=3100 loss=0.4712 lr=4.736e-05 sec=810.1
+  st-none_seed1 it=3150 loss=0.5509 lr=4.605e-05 sec=820.5
+  st-none_seed1 it=3200 loss=0.4471 lr=4.475e-05 sec=830.9
+  st-none_seed1 it=3250 loss=0.6256 lr=4.345e-05 sec=841.3
+  st-none_seed1 it=3300 loss=0.2529 lr=4.215e-05 sec=851.8
+  st-none_seed1 it=3350 loss=0.1872 lr=4.086e-05 sec=862.1
+  st-none_seed1 it=3400 loss=0.206 lr=3.958e-05 sec=872.6
+  st-none_seed1 it=3450 loss=0.6226 lr=3.83e-05 sec=883.1
+  st-none_seed1 it=3500 loss=0.577 lr=3.703e-05 sec=893.8
+  st-none_seed1 it=3550 loss=0.2295 lr=3.577e-05 sec=904.5
+  st-none_seed1 it=3600 loss=0.5472 lr=3.452e-05 sec=915
+  st-none_seed1 it=3650 loss=0.4229 lr=3.328e-05 sec=925.4
+  st-none_seed1 it=3700 loss=0.2561 lr=3.206e-05 sec=936
+  st-none_seed1 it=3750 loss=0.4977 lr=3.084e-05 sec=947.5
+  st-none_seed1 it=3800 loss=0.3108 lr=2.964e-05 sec=959.4
+  st-none_seed1 it=3850 loss=0.5049 lr=2.845e-05 sec=970
+  st-none_seed1 it=3900 loss=0.3454 lr=2.728e-05 sec=981.9
+  st-none_seed1 it=3950 loss=0.5439 lr=2.612e-05 sec=995.7
+  st-none_seed1 it=4000 loss=0.761 lr=2.498e-05 sec=1007
+  st-none_seed1 it=4050 loss=0.5903 lr=2.385e-05 sec=1020
+  st-none_seed1 it=4100 loss=0.3956 lr=2.275e-05 sec=1031
+  st-none_seed1 it=4150 loss=0.4877 lr=2.166e-05 sec=1041
+  st-none_seed1 it=4200 loss=0.5469 lr=2.059e-05 sec=1050
+  st-none_seed1 it=4250 loss=0.5029 lr=1.954e-05 sec=1061
+  st-none_seed1 it=4300 loss=0.2393 lr=1.851e-05 sec=1071
+  st-none_seed1 it=4350 loss=0.5353 lr=1.751e-05 sec=1083
+  st-none_seed1 it=4400 loss=0.4129 lr=1.652e-05 sec=1094
+  st-none_seed1 it=4450 loss=0.231 lr=1.556e-05 sec=1108
+  st-none_seed1 it=4500 loss=0.1884 lr=1.463e-05 sec=1122
+  st-none_seed1 it=4550 loss=0.4359 lr=1.371e-05 sec=1133
+  st-none_seed1 it=4600 loss=0.285 lr=1.283e-05 sec=1145
+  st-none_seed1 it=4650 loss=0.4486 lr=1.196e-05 sec=1155
+  st-none_seed1 it=4700 loss=0.3463 lr=1.113e-05 sec=1166
+  st-none_seed1 it=4750 loss=0.1964 lr=1.032e-05 sec=1178
+  st-none_seed1 it=4800 loss=0.5563 lr=9.534e-06 sec=1190
+  st-none_seed1 it=4850 loss=0.5071 lr=8.779e-06 sec=1201
+  st-none_seed1 it=4900 loss=0.2643 lr=8.052e-06 sec=1212
+  st-none_seed1 it=4950 loss=0.308 lr=7.354e-06 sec=1222
+  st-none_seed1 it=5000 loss=0.645 lr=6.686e-06 sec=1232
+  st-none_seed1 it=5050 loss=0.3397 lr=6.047e-06 sec=1243
+  st-none_seed1 it=5100 loss=0.6141 lr=5.438e-06 sec=1253
+  st-none_seed1 it=5150 loss=0.4649 lr=4.859e-06 sec=1264
+  st-none_seed1 it=5200 loss=0.2951 lr=4.312e-06 sec=1274
+  st-none_seed1 it=5250 loss=0.3008 lr=3.796e-06 sec=1284
+  st-none_seed1 it=5300 loss=0.1979 lr=3.312e-06 sec=1295
+  st-none_seed1 it=5350 loss=0.2426 lr=2.859e-06 sec=1305
+  st-none_seed1 it=5400 loss=0.5956 lr=2.439e-06 sec=1315
+  st-none_seed1 it=5450 loss=0.6138 lr=2.052e-06 sec=1326
+  st-none_seed1 it=5500 loss=0.5454 lr=1.697e-06 sec=1336
+  st-none_seed1 it=5550 loss=0.4586 lr=1.375e-06 sec=1346
+  st-none_seed1 it=5600 loss=0.4241 lr=1.087e-06 sec=1357
+  st-none_seed1 it=5650 loss=0.5879 lr=8.325e-07 sec=1368
+  st-none_seed1 it=5700 loss=0.5802 lr=6.115e-07 sec=1378
+  st-none_seed1 it=5750 loss=0.4946 lr=4.243e-07 sec=1389
+  st-none_seed1 it=5800 loss=0.5243 lr=2.712e-07 sec=1402
+  st-none_seed1 it=5850 loss=0.4854 lr=1.521e-07 sec=1414
+  st-none_seed1 it=5900 loss=0.588 lr=6.716e-08 sec=1426
+  st-none_seed1 it=5950 loss=0.5891 lr=1.646e-08 sec=1438
+  st-none_seed1 it=6000 loss=0.7223 lr=6.854e-12 sec=1449
+[train] /opt/data/private/SynFoC/code_1/r2s2_out/runs/st-none_seed1: done, checkpoint it 6000, 1450 s
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] st-none seed 1 eophtha test: 40 images, p in [2.05e-35, 1] MA=nan HE=nan EX=0.409 SE=nan
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] st-none seed 1 ddr test: 225 images, p in [4.2e-38, 1] MA=0.114 HE=0.284 EX=0.407 SE=0.000
+[r2s2] 2026-11-16T17:02:10+08:00 student st-posonly seed 1
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+/root/miniconda3/envs/s2bc/lib/python3.11/site-packages/torch/optim/lr_scheduler.py:224: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
+  warnings.warn(
+  st-posonly_seed1 it=50 loss=0.3418 lr=9.998e-05 sec=36.1
+  st-posonly_seed1 it=100 loss=0.2841 lr=9.993e-05 sec=46.7
+  st-posonly_seed1 it=150 loss=0.2088 lr=9.984e-05 sec=57.5
+  st-posonly_seed1 it=200 loss=0.3525 lr=9.972e-05 sec=67.8
+  st-posonly_seed1 it=250 loss=0.2935 lr=9.957e-05 sec=78.2
+  st-posonly_seed1 it=300 loss=0.5924 lr=9.938e-05 sec=88.4
+  st-posonly_seed1 it=350 loss=0.5716 lr=9.916e-05 sec=99.3
+  st-posonly_seed1 it=400 loss=0.6922 lr=9.89e-05 sec=109.9
+  st-posonly_seed1 it=450 loss=0.3466 lr=9.861e-05 sec=120.9
+  st-posonly_seed1 it=500 loss=0.5008 lr=9.829e-05 sec=133.8
+  st-posonly_seed1 it=550 loss=0.6133 lr=9.793e-05 sec=146.3
+  st-posonly_seed1 it=600 loss=0.5689 lr=9.754e-05 sec=159
+  st-posonly_seed1 it=650 loss=0.546 lr=9.712e-05 sec=171.3
+  st-posonly_seed1 it=700 loss=0.6469 lr=9.667e-05 sec=183.7
+  st-posonly_seed1 it=750 loss=0.616 lr=9.618e-05 sec=196.6
+  st-posonly_seed1 it=800 loss=0.4342 lr=9.567e-05 sec=209
+  st-posonly_seed1 it=850 loss=0.3698 lr=9.512e-05 sec=221.4
+  st-posonly_seed1 it=900 loss=0.4534 lr=9.454e-05 sec=232.6
+  st-posonly_seed1 it=950 loss=0.6895 lr=9.393e-05 sec=244.6
+  st-posonly_seed1 it=1000 loss=0.1599 lr=9.329e-05 sec=257.2
+  st-posonly_seed1 it=1050 loss=0.7289 lr=9.262e-05 sec=268.9
+  st-posonly_seed1 it=1100 loss=0.2244 lr=9.192e-05 sec=280.7
+  st-posonly_seed1 it=1150 loss=0.5543 lr=9.119e-05 sec=291.5
+  st-posonly_seed1 it=1200 loss=0.1442 lr=9.044e-05 sec=302.5
+  st-posonly_seed1 it=1250 loss=0.6473 lr=8.965e-05 sec=314.4
+  st-posonly_seed1 it=1300 loss=0.6949 lr=8.884e-05 sec=327.3
+  st-posonly_seed1 it=1350 loss=0.4584 lr=8.8e-05 sec=338.6
+  st-posonly_seed1 it=1400 loss=0.6036 lr=8.714e-05 sec=350.6
+  st-posonly_seed1 it=1450 loss=0.4921 lr=8.625e-05 sec=363
+  st-posonly_seed1 it=1500 loss=0.6633 lr=8.534e-05 sec=375
+  st-posonly_seed1 it=1550 loss=0.503 lr=8.44e-05 sec=386.3
+  st-posonly_seed1 it=1600 loss=0.2563 lr=8.344e-05 sec=399.1
+  st-posonly_seed1 it=1650 loss=0.4844 lr=8.245e-05 sec=410.8
+  st-posonly_seed1 it=1700 loss=0.1924 lr=8.145e-05 sec=423.2
+  st-posonly_seed1 it=1750 loss=0.2444 lr=8.042e-05 sec=435
+  st-posonly_seed1 it=1800 loss=0.3667 lr=7.937e-05 sec=447.2
+  st-posonly_seed1 it=1850 loss=0.6762 lr=7.83e-05 sec=459.6
+  st-posonly_seed1 it=1900 loss=0.7052 lr=7.721e-05 sec=471.6
+  st-posonly_seed1 it=1950 loss=0.3276 lr=7.61e-05 sec=484.4
+  st-posonly_seed1 it=2000 loss=0.1845 lr=7.498e-05 sec=496.3
+  st-posonly_seed1 it=2050 loss=0.5121 lr=7.383e-05 sec=507.3
+  st-posonly_seed1 it=2100 loss=0.4816 lr=7.268e-05 sec=517.9
+  st-posonly_seed1 it=2150 loss=0.6069 lr=7.15e-05 sec=529.4
+  st-posonly_seed1 it=2200 loss=0.3919 lr=7.031e-05 sec=541.1
+  st-posonly_seed1 it=2250 loss=0.8044 lr=6.911e-05 sec=552
+  st-posonly_seed1 it=2300 loss=0.406 lr=6.789e-05 sec=563.7
+  st-posonly_seed1 it=2350 loss=0.62 lr=6.667e-05 sec=576.2
+  st-posonly_seed1 it=2400 loss=0.1529 lr=6.543e-05 sec=588.4
+  st-posonly_seed1 it=2450 loss=0.2136 lr=6.418e-05 sec=600.3
+  st-posonly_seed1 it=2500 loss=0.5375 lr=6.292e-05 sec=612.5
+  st-posonly_seed1 it=2550 loss=0.3366 lr=6.165e-05 sec=624.8
+  st-posonly_seed1 it=2600 loss=0.4225 lr=6.037e-05 sec=637.3
+  st-posonly_seed1 it=2650 loss=0.3541 lr=5.909e-05 sec=649.1
+  st-posonly_seed1 it=2700 loss=0.4504 lr=5.78e-05 sec=660
+  st-posonly_seed1 it=2750 loss=0.2443 lr=5.65e-05 sec=672.2
+  st-posonly_seed1 it=2800 loss=0.3325 lr=5.52e-05 sec=684.5
+  st-posonly_seed1 it=2850 loss=0.489 lr=5.39e-05 sec=696.1
+  st-posonly_seed1 it=2900 loss=0.4897 lr=5.259e-05 sec=707.3
+  st-posonly_seed1 it=2950 loss=0.4621 lr=5.128e-05 sec=719.4
+  st-posonly_seed1 it=3000 loss=0.3024 lr=4.997e-05 sec=730.5
+  st-posonly_seed1 it=3050 loss=0.697 lr=4.866e-05 sec=741.1
+  st-posonly_seed1 it=3100 loss=0.3995 lr=4.736e-05 sec=753.1
+  st-posonly_seed1 it=3150 loss=0.548 lr=4.605e-05 sec=764.7
+  st-posonly_seed1 it=3200 loss=0.4023 lr=4.475e-05 sec=776.6
+  st-posonly_seed1 it=3250 loss=0.6059 lr=4.345e-05 sec=788.2
+  st-posonly_seed1 it=3300 loss=0.1591 lr=4.215e-05 sec=799.4
+  st-posonly_seed1 it=3350 loss=0.1349 lr=4.086e-05 sec=810.2
+  st-posonly_seed1 it=3400 loss=0.1903 lr=3.958e-05 sec=822.1
+  st-posonly_seed1 it=3450 loss=0.5721 lr=3.83e-05 sec=833.8
+  st-posonly_seed1 it=3500 loss=0.4366 lr=3.703e-05 sec=846.2
+  st-posonly_seed1 it=3550 loss=0.2366 lr=3.577e-05 sec=858.3
+  st-posonly_seed1 it=3600 loss=0.5688 lr=3.452e-05 sec=870.3
+  st-posonly_seed1 it=3650 loss=0.3505 lr=3.328e-05 sec=881.7
+  st-posonly_seed1 it=3700 loss=0.2251 lr=3.206e-05 sec=892.7
+  st-posonly_seed1 it=3750 loss=0.4125 lr=3.084e-05 sec=904.2
+  st-posonly_seed1 it=3800 loss=0.2944 lr=2.964e-05 sec=915.9
+  st-posonly_seed1 it=3850 loss=0.4996 lr=2.845e-05 sec=927.9
+  st-posonly_seed1 it=3900 loss=0.3304 lr=2.728e-05 sec=939
+  st-posonly_seed1 it=3950 loss=0.5164 lr=2.612e-05 sec=950.9
+  st-posonly_seed1 it=4000 loss=0.785 lr=2.498e-05 sec=962.9
+  st-posonly_seed1 it=4050 loss=0.5984 lr=2.385e-05 sec=975
+  st-posonly_seed1 it=4100 loss=0.33 lr=2.275e-05 sec=987.5
+  st-posonly_seed1 it=4150 loss=0.4666 lr=2.166e-05 sec=998.2
+  st-posonly_seed1 it=4200 loss=0.5647 lr=2.059e-05 sec=1010
+  st-posonly_seed1 it=4250 loss=0.4775 lr=1.954e-05 sec=1022
+  st-posonly_seed1 it=4300 loss=0.2226 lr=1.851e-05 sec=1035
+  st-posonly_seed1 it=4350 loss=0.5401 lr=1.751e-05 sec=1046
+  st-posonly_seed1 it=4400 loss=0.4448 lr=1.652e-05 sec=1057
+  st-posonly_seed1 it=4450 loss=0.2171 lr=1.556e-05 sec=1071
+  st-posonly_seed1 it=4500 loss=0.1443 lr=1.463e-05 sec=1082
+  st-posonly_seed1 it=4550 loss=0.3968 lr=1.371e-05 sec=1094
+  st-posonly_seed1 it=4600 loss=0.2208 lr=1.283e-05 sec=1106
+  st-posonly_seed1 it=4650 loss=0.5 lr=1.196e-05 sec=1118
+  st-posonly_seed1 it=4700 loss=0.3441 lr=1.113e-05 sec=1130
+  st-posonly_seed1 it=4750 loss=0.1952 lr=1.032e-05 sec=1142
+  st-posonly_seed1 it=4800 loss=0.5302 lr=9.534e-06 sec=1156
+  st-posonly_seed1 it=4850 loss=0.4704 lr=8.779e-06 sec=1168
+  st-posonly_seed1 it=4900 loss=0.2552 lr=8.052e-06 sec=1179
+  st-posonly_seed1 it=4950 loss=0.2581 lr=7.354e-06 sec=1190
+  st-posonly_seed1 it=5000 loss=0.4935 lr=6.686e-06 sec=1202
+  st-posonly_seed1 it=5050 loss=0.2916 lr=6.047e-06 sec=1215
+  st-posonly_seed1 it=5100 loss=0.5964 lr=5.438e-06 sec=1227
+  st-posonly_seed1 it=5150 loss=0.4067 lr=4.859e-06 sec=1239
+  st-posonly_seed1 it=5200 loss=0.2771 lr=4.312e-06 sec=1250
+  st-posonly_seed1 it=5250 loss=0.2593 lr=3.796e-06 sec=1261
+  st-posonly_seed1 it=5300 loss=0.1357 lr=3.312e-06 sec=1274
+  st-posonly_seed1 it=5350 loss=0.2146 lr=2.859e-06 sec=1285
+  st-posonly_seed1 it=5400 loss=0.6228 lr=2.439e-06 sec=1296
+  st-posonly_seed1 it=5450 loss=0.5109 lr=2.052e-06 sec=1309
+  st-posonly_seed1 it=5500 loss=0.5026 lr=1.697e-06 sec=1320
+  st-posonly_seed1 it=5550 loss=0.3409 lr=1.375e-06 sec=1332
+  st-posonly_seed1 it=5600 loss=0.3466 lr=1.087e-06 sec=1344
+  st-posonly_seed1 it=5650 loss=0.4868 lr=8.325e-07 sec=1356
+  st-posonly_seed1 it=5700 loss=0.5908 lr=6.115e-07 sec=1368
+  st-posonly_seed1 it=5750 loss=0.4938 lr=4.243e-07 sec=1380
+  st-posonly_seed1 it=5800 loss=0.4451 lr=2.712e-07 sec=1393
+  st-posonly_seed1 it=5850 loss=0.4665 lr=1.521e-07 sec=1405
+  st-posonly_seed1 it=5900 loss=0.5923 lr=6.716e-08 sec=1417
+  st-posonly_seed1 it=5950 loss=0.6252 lr=1.646e-08 sec=1429
+  st-posonly_seed1 it=6000 loss=0.8275 lr=6.854e-12 sec=1441
+[train] /opt/data/private/SynFoC/code_1/r2s2_out/runs/st-posonly_seed1: done, checkpoint it 6000, 1442 s
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] st-posonly seed 1 eophtha test: 40 images, p in [8.14e-28, 1] MA=nan HE=nan EX=0.485 SE=nan
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] st-posonly seed 1 ddr test: 225 images, p in [5.16e-30, 1] MA=0.119 HE=0.320 EX=0.441 SE=0.000
+[r2s2] 2026-11-16T17:29:12+08:00 student st-none seed 2
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+  st-none_seed2 it=50 loss=0.4732 lr=9.998e-05 sec=36.7
+  st-none_seed2 it=100 loss=0.2922 lr=9.993e-05 sec=48.8
+  st-none_seed2 it=150 loss=0.4316 lr=9.984e-05 sec=60.5
+  st-none_seed2 it=200 loss=0.4492 lr=9.972e-05 sec=73
+  st-none_seed2 it=250 loss=0.2468 lr=9.957e-05 sec=84.9
+  st-none_seed2 it=300 loss=0.3583 lr=9.938e-05 sec=97.5
+  st-none_seed2 it=350 loss=0.4825 lr=9.916e-05 sec=110.3
+  st-none_seed2 it=400 loss=0.5162 lr=9.89e-05 sec=122.2
+  st-none_seed2 it=450 loss=0.362 lr=9.861e-05 sec=133.9
+  st-none_seed2 it=500 loss=0.7215 lr=9.829e-05 sec=144.9
+  st-none_seed2 it=550 loss=0.4939 lr=9.793e-05 sec=158.3
+  st-none_seed2 it=600 loss=0.5587 lr=9.754e-05 sec=169.7
+  st-none_seed2 it=650 loss=0.2376 lr=9.712e-05 sec=180.7
+  st-none_seed2 it=700 loss=0.612 lr=9.667e-05 sec=193.2
+  st-none_seed2 it=750 loss=0.6574 lr=9.618e-05 sec=205
+  st-none_seed2 it=800 loss=0.5858 lr=9.567e-05 sec=216.8
+  st-none_seed2 it=850 loss=0.6031 lr=9.512e-05 sec=228.7
+  st-none_seed2 it=900 loss=0.6824 lr=9.454e-05 sec=240.7
+  st-none_seed2 it=950 loss=0.5053 lr=9.393e-05 sec=253.7
+  st-none_seed2 it=1000 loss=0.2823 lr=9.329e-05 sec=265.5
+  st-none_seed2 it=1050 loss=0.502 lr=9.262e-05 sec=278
+  st-none_seed2 it=1100 loss=0.7388 lr=9.192e-05 sec=289
+  st-none_seed2 it=1150 loss=0.3523 lr=9.119e-05 sec=301.9
+  st-none_seed2 it=1200 loss=0.4358 lr=9.044e-05 sec=313.1
+  st-none_seed2 it=1250 loss=0.3257 lr=8.965e-05 sec=324.6
+  st-none_seed2 it=1300 loss=0.4944 lr=8.884e-05 sec=337
+  st-none_seed2 it=1350 loss=0.3278 lr=8.8e-05 sec=349
+  st-none_seed2 it=1400 loss=0.537 lr=8.714e-05 sec=360.3
+  st-none_seed2 it=1450 loss=0.3277 lr=8.625e-05 sec=373.1
+  st-none_seed2 it=1500 loss=0.5502 lr=8.534e-05 sec=385.4
+  st-none_seed2 it=1550 loss=0.4401 lr=8.44e-05 sec=397.5
+  st-none_seed2 it=1600 loss=0.4356 lr=8.344e-05 sec=409.2
+  st-none_seed2 it=1650 loss=0.6412 lr=8.245e-05 sec=421.8
+  st-none_seed2 it=1700 loss=0.3822 lr=8.145e-05 sec=434.4
+  st-none_seed2 it=1750 loss=0.4994 lr=8.042e-05 sec=446.8
+  st-none_seed2 it=1800 loss=0.5949 lr=7.937e-05 sec=459
+  st-none_seed2 it=1850 loss=0.5354 lr=7.83e-05 sec=471.5
+  st-none_seed2 it=1900 loss=0.4929 lr=7.721e-05 sec=482.6
+  st-none_seed2 it=1950 loss=0.3787 lr=7.61e-05 sec=493.3
+  st-none_seed2 it=2000 loss=0.4985 lr=7.498e-05 sec=504.7
+  st-none_seed2 it=2050 loss=0.5048 lr=7.383e-05 sec=516.6
+  st-none_seed2 it=2100 loss=0.6169 lr=7.268e-05 sec=528.7
+  st-none_seed2 it=2150 loss=0.529 lr=7.15e-05 sec=540.7
+  st-none_seed2 it=2200 loss=0.5024 lr=7.031e-05 sec=552.6
+  st-none_seed2 it=2250 loss=0.5367 lr=6.911e-05 sec=564.9
+  st-none_seed2 it=2300 loss=0.5355 lr=6.789e-05 sec=577.7
+  st-none_seed2 it=2350 loss=0.2617 lr=6.667e-05 sec=590.2
+  st-none_seed2 it=2400 loss=0.5916 lr=6.543e-05 sec=602.1
+  st-none_seed2 it=2450 loss=0.2801 lr=6.418e-05 sec=614.8
+  st-none_seed2 it=2500 loss=0.6638 lr=6.292e-05 sec=626.5
+  st-none_seed2 it=2550 loss=0.2611 lr=6.165e-05 sec=638.2
+  st-none_seed2 it=2600 loss=0.3611 lr=6.037e-05 sec=650.9
+  st-none_seed2 it=2650 loss=0.1909 lr=5.909e-05 sec=662.9
+  st-none_seed2 it=2700 loss=0.2829 lr=5.78e-05 sec=674.6
+  st-none_seed2 it=2750 loss=0.6042 lr=5.65e-05 sec=686.1
+  st-none_seed2 it=2800 loss=0.5388 lr=5.52e-05 sec=697
+  st-none_seed2 it=2850 loss=0.6224 lr=5.39e-05 sec=709
+  st-none_seed2 it=2900 loss=0.2133 lr=5.259e-05 sec=721.9
+  st-none_seed2 it=2950 loss=0.6274 lr=5.128e-05 sec=734.6
+  st-none_seed2 it=3000 loss=0.2639 lr=4.997e-05 sec=746.7
+  st-none_seed2 it=3050 loss=0.5471 lr=4.866e-05 sec=758.3
+  st-none_seed2 it=3100 loss=0.2956 lr=4.736e-05 sec=770.1
+  st-none_seed2 it=3150 loss=0.5507 lr=4.605e-05 sec=782.6
+  st-none_seed2 it=3200 loss=0.6133 lr=4.475e-05 sec=795.1
+  st-none_seed2 it=3250 loss=0.3198 lr=4.345e-05 sec=807
+  st-none_seed2 it=3300 loss=0.5608 lr=4.215e-05 sec=819.2
+  st-none_seed2 it=3350 loss=0.5148 lr=4.086e-05 sec=831.6
+  st-none_seed2 it=3400 loss=0.5716 lr=3.958e-05 sec=843
+  st-none_seed2 it=3450 loss=0.4761 lr=3.83e-05 sec=853.7
+  st-none_seed2 it=3500 loss=0.726 lr=3.703e-05 sec=866.5
+  st-none_seed2 it=3550 loss=0.1689 lr=3.577e-05 sec=879.8
+  st-none_seed2 it=3600 loss=0.1974 lr=3.452e-05 sec=891.9
+  st-none_seed2 it=3650 loss=0.2498 lr=3.328e-05 sec=903.3
+  st-none_seed2 it=3700 loss=0.2586 lr=3.206e-05 sec=916.5
+  st-none_seed2 it=3750 loss=0.564 lr=3.084e-05 sec=928.3
+  st-none_seed2 it=3800 loss=0.5167 lr=2.964e-05 sec=940
+  st-none_seed2 it=3850 loss=0.1205 lr=2.845e-05 sec=952
+  st-none_seed2 it=3900 loss=0.5668 lr=2.728e-05 sec=964.2
+  st-none_seed2 it=3950 loss=0.5273 lr=2.612e-05 sec=975.9
+  st-none_seed2 it=4000 loss=0.5 lr=2.498e-05 sec=988.5
+  st-none_seed2 it=4050 loss=0.3912 lr=2.385e-05 sec=999.4
+  st-none_seed2 it=4100 loss=0.2084 lr=2.275e-05 sec=1012
+  st-none_seed2 it=4150 loss=0.2234 lr=2.166e-05 sec=1023
+  st-none_seed2 it=4200 loss=0.4516 lr=2.059e-05 sec=1036
+  st-none_seed2 it=4250 loss=0.7586 lr=1.954e-05 sec=1048
+  st-none_seed2 it=4300 loss=0.2756 lr=1.851e-05 sec=1060
+  st-none_seed2 it=4350 loss=0.5057 lr=1.751e-05 sec=1071
+  st-none_seed2 it=4400 loss=0.2528 lr=1.652e-05 sec=1082
+  st-none_seed2 it=4450 loss=0.5195 lr=1.556e-05 sec=1094
+  st-none_seed2 it=4500 loss=0.5989 lr=1.463e-05 sec=1107
+  st-none_seed2 it=4550 loss=0.5165 lr=1.371e-05 sec=1119
+  st-none_seed2 it=4600 loss=0.2541 lr=1.283e-05 sec=1131
+  st-none_seed2 it=4650 loss=0.5356 lr=1.196e-05 sec=1143
+  st-none_seed2 it=4700 loss=0.4952 lr=1.113e-05 sec=1155
+  st-none_seed2 it=4750 loss=0.3039 lr=1.032e-05 sec=1166
+  st-none_seed2 it=4800 loss=0.5526 lr=9.534e-06 sec=1178
+  st-none_seed2 it=4850 loss=0.1294 lr=8.779e-06 sec=1189
+  st-none_seed2 it=4900 loss=0.3933 lr=8.052e-06 sec=1201
+  st-none_seed2 it=4950 loss=0.4914 lr=7.354e-06 sec=1213
+  st-none_seed2 it=5000 loss=0.2538 lr=6.686e-06 sec=1226
+  st-none_seed2 it=5050 loss=0.4841 lr=6.047e-06 sec=1238
+  st-none_seed2 it=5100 loss=0.2881 lr=5.438e-06 sec=1250
+  st-none_seed2 it=5150 loss=0.4772 lr=4.859e-06 sec=1262
+  st-none_seed2 it=5200 loss=0.2354 lr=4.312e-06 sec=1275
+  st-none_seed2 it=5250 loss=0.167 lr=3.796e-06 sec=1286
+  st-none_seed2 it=5300 loss=0.5173 lr=3.312e-06 sec=1296
+  st-none_seed2 it=5350 loss=0.1726 lr=2.859e-06 sec=1309
+  st-none_seed2 it=5400 loss=0.6282 lr=2.439e-06 sec=1321
+  st-none_seed2 it=5450 loss=0.5352 lr=2.052e-06 sec=1332
+  st-none_seed2 it=5500 loss=0.6713 lr=1.697e-06 sec=1345
+  st-none_seed2 it=5550 loss=0.6006 lr=1.375e-06 sec=1358
+  st-none_seed2 it=5600 loss=0.2538 lr=1.087e-06 sec=1370
+  st-none_seed2 it=5650 loss=0.5767 lr=8.325e-07 sec=1382
+  st-none_seed2 it=5700 loss=0.5663 lr=6.115e-07 sec=1394
+  st-none_seed2 it=5750 loss=0.6962 lr=4.243e-07 sec=1405
+  st-none_seed2 it=5800 loss=0.5807 lr=2.712e-07 sec=1416
+  st-none_seed2 it=5850 loss=0.2865 lr=1.521e-07 sec=1428
+  st-none_seed2 it=5900 loss=0.5357 lr=6.716e-08 sec=1440
+  st-none_seed2 it=5950 loss=0.2356 lr=1.646e-08 sec=1451
+  st-none_seed2 it=6000 loss=0.1794 lr=6.854e-12 sec=1462
+[train] /opt/data/private/SynFoC/code_1/r2s2_out/runs/st-none_seed2: done, checkpoint it 6000, 1465 s
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] st-none seed 2 eophtha test: 40 images, p in [7.98e-30, 1] MA=nan HE=nan EX=0.405 SE=nan
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] st-none seed 2 ddr test: 225 images, p in [7.14e-35, 1] MA=0.128 HE=0.285 EX=0.406 SE=0.000
+[r2s2] 2026-11-16T17:56:25+08:00 student st-posonly seed 2
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+  st-posonly_seed2 it=50 loss=0.4726 lr=9.998e-05 sec=37
+  st-posonly_seed2 it=100 loss=0.3156 lr=9.993e-05 sec=50.6
+  st-posonly_seed2 it=150 loss=0.1838 lr=9.984e-05 sec=64
+  st-posonly_seed2 it=200 loss=0.4455 lr=9.972e-05 sec=76.6
+  st-posonly_seed2 it=250 loss=0.2209 lr=9.957e-05 sec=87.7
+  st-posonly_seed2 it=300 loss=0.1648 lr=9.938e-05 sec=99.2
+  st-posonly_seed2 it=350 loss=0.4746 lr=9.916e-05 sec=112.1
+  st-posonly_seed2 it=400 loss=0.5413 lr=9.89e-05 sec=124.5
+  st-posonly_seed2 it=450 loss=0.3817 lr=9.861e-05 sec=135.3
+  st-posonly_seed2 it=500 loss=0.7124 lr=9.829e-05 sec=146.1
+  st-posonly_seed2 it=550 loss=0.4171 lr=9.793e-05 sec=158.6
+  st-posonly_seed2 it=600 loss=0.3929 lr=9.754e-05 sec=170.1
+  st-posonly_seed2 it=650 loss=0.1372 lr=9.712e-05 sec=181.4
+  st-posonly_seed2 it=700 loss=0.6467 lr=9.667e-05 sec=193.1
+  st-posonly_seed2 it=750 loss=0.6136 lr=9.618e-05 sec=205.4
+  st-posonly_seed2 it=800 loss=0.615 lr=9.567e-05 sec=217.9
+  st-posonly_seed2 it=850 loss=0.5841 lr=9.512e-05 sec=230.4
+  st-posonly_seed2 it=900 loss=0.6593 lr=9.454e-05 sec=243.2
+  st-posonly_seed2 it=950 loss=0.4857 lr=9.393e-05 sec=256
+  st-posonly_seed2 it=1000 loss=0.243 lr=9.329e-05 sec=267.2
+  st-posonly_seed2 it=1050 loss=0.4032 lr=9.262e-05 sec=279.7
+  st-posonly_seed2 it=1100 loss=0.7997 lr=9.192e-05 sec=291.8
+  st-posonly_seed2 it=1150 loss=0.311 lr=9.119e-05 sec=303.7
+  st-posonly_seed2 it=1200 loss=0.3439 lr=9.044e-05 sec=314.3
+  st-posonly_seed2 it=1250 loss=0.2323 lr=8.965e-05 sec=325.9
+  st-posonly_seed2 it=1300 loss=0.4641 lr=8.884e-05 sec=337.8
+  st-posonly_seed2 it=1350 loss=0.2815 lr=8.8e-05 sec=349.2
+  st-posonly_seed2 it=1400 loss=0.5879 lr=8.714e-05 sec=360.5
+  st-posonly_seed2 it=1450 loss=0.3013 lr=8.625e-05 sec=371.5
+  st-posonly_seed2 it=1500 loss=0.5062 lr=8.534e-05 sec=383.3
+  st-posonly_seed2 it=1550 loss=0.45 lr=8.44e-05 sec=394.5
+  st-posonly_seed2 it=1600 loss=0.2422 lr=8.344e-05 sec=405.4
+  st-posonly_seed2 it=1650 loss=0.5873 lr=8.245e-05 sec=416.8
+  st-posonly_seed2 it=1700 loss=0.3607 lr=8.145e-05 sec=429.4
+  st-posonly_seed2 it=1750 loss=0.4694 lr=8.042e-05 sec=441.1
+  st-posonly_seed2 it=1800 loss=0.5437 lr=7.937e-05 sec=453.1
+  st-posonly_seed2 it=1850 loss=0.4814 lr=7.83e-05 sec=465.4
+  st-posonly_seed2 it=1900 loss=0.5369 lr=7.721e-05 sec=477.1
+  st-posonly_seed2 it=1950 loss=0.369 lr=7.61e-05 sec=488.4
+  st-posonly_seed2 it=2000 loss=0.4819 lr=7.498e-05 sec=500.2
+  st-posonly_seed2 it=2050 loss=0.4724 lr=7.383e-05 sec=512.3
+  st-posonly_seed2 it=2100 loss=0.5928 lr=7.268e-05 sec=524.3
+  st-posonly_seed2 it=2150 loss=0.4716 lr=7.15e-05 sec=535.3
+  st-posonly_seed2 it=2200 loss=0.4941 lr=7.031e-05 sec=547.4
+  st-posonly_seed2 it=2250 loss=0.5205 lr=6.911e-05 sec=559.1
+  st-posonly_seed2 it=2300 loss=0.5191 lr=6.789e-05 sec=570.8
+  st-posonly_seed2 it=2350 loss=0.2597 lr=6.667e-05 sec=582.7
+  st-posonly_seed2 it=2400 loss=0.5388 lr=6.543e-05 sec=594.3
+  st-posonly_seed2 it=2450 loss=0.2919 lr=6.418e-05 sec=606.6
+  st-posonly_seed2 it=2500 loss=0.6451 lr=6.292e-05 sec=618
+  st-posonly_seed2 it=2550 loss=0.2081 lr=6.165e-05 sec=630.6
+  st-posonly_seed2 it=2600 loss=0.2533 lr=6.037e-05 sec=642.7
+  st-posonly_seed2 it=2650 loss=0.1496 lr=5.909e-05 sec=653.7
+  st-posonly_seed2 it=2700 loss=0.2597 lr=5.78e-05 sec=665.1
+  st-posonly_seed2 it=2750 loss=0.6335 lr=5.65e-05 sec=676.9
+  st-posonly_seed2 it=2800 loss=0.5459 lr=5.52e-05 sec=689.2
+  st-posonly_seed2 it=2850 loss=0.611 lr=5.39e-05 sec=701.4
+  st-posonly_seed2 it=2900 loss=0.1408 lr=5.259e-05 sec=713.8
+  st-posonly_seed2 it=2950 loss=0.5925 lr=5.128e-05 sec=725
+  st-posonly_seed2 it=3000 loss=0.2216 lr=4.997e-05 sec=735.9
+  st-posonly_seed2 it=3050 loss=0.5448 lr=4.866e-05 sec=748.8
+  st-posonly_seed2 it=3100 loss=0.2383 lr=4.736e-05 sec=759.7
+  st-posonly_seed2 it=3150 loss=0.4629 lr=4.605e-05 sec=771.5
+  st-posonly_seed2 it=3200 loss=0.5898 lr=4.475e-05 sec=783.5
+  st-posonly_seed2 it=3250 loss=0.3254 lr=4.345e-05 sec=795.3
+  st-posonly_seed2 it=3300 loss=0.549 lr=4.215e-05 sec=806.5
+  st-posonly_seed2 it=3350 loss=0.4791 lr=4.086e-05 sec=817.1
+  st-posonly_seed2 it=3400 loss=0.5707 lr=3.958e-05 sec=827.7
+  st-posonly_seed2 it=3450 loss=0.4293 lr=3.83e-05 sec=839
+  st-posonly_seed2 it=3500 loss=0.7984 lr=3.703e-05 sec=851.5
+  st-posonly_seed2 it=3550 loss=0.159 lr=3.577e-05 sec=864.7
+  st-posonly_seed2 it=3600 loss=0.1813 lr=3.452e-05 sec=876.2
+  st-posonly_seed2 it=3650 loss=0.15 lr=3.328e-05 sec=887.7
+  st-posonly_seed2 it=3700 loss=0.2784 lr=3.206e-05 sec=900.5
+  st-posonly_seed2 it=3750 loss=0.5568 lr=3.084e-05 sec=912.3
+  st-posonly_seed2 it=3800 loss=0.515 lr=2.964e-05 sec=923.7
+  st-posonly_seed2 it=3850 loss=0.08761 lr=2.845e-05 sec=934.4
+  st-posonly_seed2 it=3900 loss=0.5729 lr=2.728e-05 sec=946
+  st-posonly_seed2 it=3950 loss=0.4458 lr=2.612e-05 sec=957.7
+  st-posonly_seed2 it=4000 loss=0.5938 lr=2.498e-05 sec=969.4
+  st-posonly_seed2 it=4050 loss=0.3611 lr=2.385e-05 sec=981.5
+  st-posonly_seed2 it=4100 loss=0.1915 lr=2.275e-05 sec=993.2
+  st-posonly_seed2 it=4150 loss=0.1633 lr=2.166e-05 sec=1004
+  st-posonly_seed2 it=4200 loss=0.4457 lr=2.059e-05 sec=1016
+  st-posonly_seed2 it=4250 loss=0.6367 lr=1.954e-05 sec=1029
+  st-posonly_seed2 it=4300 loss=0.2112 lr=1.851e-05 sec=1040
+  st-posonly_seed2 it=4350 loss=0.5023 lr=1.751e-05 sec=1051
+  st-posonly_seed2 it=4400 loss=0.2453 lr=1.652e-05 sec=1063
+  st-posonly_seed2 it=4450 loss=0.5579 lr=1.556e-05 sec=1076
+  st-posonly_seed2 it=4500 loss=0.4412 lr=1.463e-05 sec=1087
+  st-posonly_seed2 it=4550 loss=0.5139 lr=1.371e-05 sec=1099
+  st-posonly_seed2 it=4600 loss=0.2133 lr=1.283e-05 sec=1110
+  st-posonly_seed2 it=4650 loss=0.482 lr=1.196e-05 sec=1121
+  st-posonly_seed2 it=4700 loss=0.4555 lr=1.113e-05 sec=1132
+  st-posonly_seed2 it=4750 loss=0.2776 lr=1.032e-05 sec=1143
+  st-posonly_seed2 it=4800 loss=0.5257 lr=9.534e-06 sec=1155
+  st-posonly_seed2 it=4850 loss=0.07342 lr=8.779e-06 sec=1167
+  st-posonly_seed2 it=4900 loss=0.3546 lr=8.052e-06 sec=1179
+  st-posonly_seed2 it=4950 loss=0.446 lr=7.354e-06 sec=1191
+  st-posonly_seed2 it=5000 loss=0.2601 lr=6.686e-06 sec=1202
+  st-posonly_seed2 it=5050 loss=0.4728 lr=6.047e-06 sec=1213
+  st-posonly_seed2 it=5100 loss=0.2204 lr=5.438e-06 sec=1226
+  st-posonly_seed2 it=5150 loss=0.4531 lr=4.859e-06 sec=1238
+  st-posonly_seed2 it=5200 loss=0.1886 lr=4.312e-06 sec=1250
+  st-posonly_seed2 it=5250 loss=0.1056 lr=3.796e-06 sec=1261
+  st-posonly_seed2 it=5300 loss=0.4631 lr=3.312e-06 sec=1273
+  st-posonly_seed2 it=5350 loss=0.05776 lr=2.859e-06 sec=1284
+  st-posonly_seed2 it=5400 loss=0.6378 lr=2.439e-06 sec=1296
+  st-posonly_seed2 it=5450 loss=0.5426 lr=2.052e-06 sec=1307
+  st-posonly_seed2 it=5500 loss=0.6812 lr=1.697e-06 sec=1320
+  st-posonly_seed2 it=5550 loss=0.6104 lr=1.375e-06 sec=1331
+  st-posonly_seed2 it=5600 loss=0.2434 lr=1.087e-06 sec=1342
+  st-posonly_seed2 it=5650 loss=0.5307 lr=8.325e-07 sec=1353
+  st-posonly_seed2 it=5700 loss=0.5639 lr=6.115e-07 sec=1365
+  st-posonly_seed2 it=5750 loss=0.7005 lr=4.243e-07 sec=1378
+  st-posonly_seed2 it=5800 loss=0.5546 lr=2.712e-07 sec=1389
+  st-posonly_seed2 it=5850 loss=0.2044 lr=1.521e-07 sec=1400
+  st-posonly_seed2 it=5900 loss=0.5093 lr=6.716e-08 sec=1412
+  st-posonly_seed2 it=5950 loss=0.2206 lr=1.646e-08 sec=1424
+  st-posonly_seed2 it=6000 loss=0.06787 lr=6.854e-12 sec=1435
+[train] /opt/data/private/SynFoC/code_1/r2s2_out/runs/st-posonly_seed2: done, checkpoint it 6000, 1436 s
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] st-posonly seed 2 eophtha test: 40 images, p in [3.36e-29, 1] MA=nan HE=nan EX=0.504 SE=nan
+/opt/data/private/SynFoC/code_1/r2s2_pkg/r1_torch_s2.py:132: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(d['ckpt'], map_location='cpu')
+[infer] st-posonly seed 2 ddr test: 225 images, p in [5.86e-36, 1] MA=0.130 HE=0.313 EX=0.432 SE=0.000
+[r2s2] 2026-11-16T18:23:25+08:00 R1 output unchanged
+[r2s2] 2026-11-16T18:23:25+08:00 pack

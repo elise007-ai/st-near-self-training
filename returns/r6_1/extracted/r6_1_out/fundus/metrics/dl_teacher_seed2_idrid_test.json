@@ -1,0 +1,19 @@
+{
+ "n_images": 27,
+ "pmin": 0.0,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.19714122038081486,
+  "HE": 0.5767230340258012,
+  "EX": 0.645977602644021,
+  "SE": 0.262423500332022
+ },
+ "ckpt_sha256": "38221ca44d99d9aba6a1aac041c22356bb1a6286116f85bb4a62ffc317a23c7d",
+ "run": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/runs/dl_teacher_seed2",
+ "ds": "idrid",
+ "split": "test",
+ "tag": "dl-teacher",
+ "dump": null,
+ "seconds": 25.4
+}

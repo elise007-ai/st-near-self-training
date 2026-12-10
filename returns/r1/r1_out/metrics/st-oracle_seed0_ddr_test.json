@@ -1,0 +1,19 @@
+{
+ "n_images": 225,
+ "pmin": 3.543279644225988e-30,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.1201261341014448,
+  "HE": 0.30403122348304296,
+  "EX": 0.42875343487039713,
+  "SE": 0.00036012437608506947
+ },
+ "ckpt_sha256": "39c18d73c19172f66c68fd94030fcf46982d0060c5a48ecd44259edbc95dcd00",
+ "run": "/opt/data/private/SynFoC/code_1/r1_out/runs/st-oracle_seed0",
+ "ds": "ddr",
+ "split": "test",
+ "tag": "st-oracle",
+ "dump": null,
+ "seconds": 127.1
+}

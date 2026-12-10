@@ -1,0 +1,112 @@
+== 1. manifests
+PASS return MANIFEST 251/251
+PASS package MANIFEST equals the shipped one
+PASS config used equals the shipped r5_1_config.json
+PASS stage 2 comparator files match the stage 2 MANIFEST: 10/10
+PASS stage 2 prep index equals its pin
+PASS R1 comparator files match the R1 MANIFEST: 6/6
+PASS R1 teachers equal their pins
+
+== 2. integrity: M&Ms (vendorA target)
+PASS prep: 8620 files matched the pinned manifest; prepared {'source_train': {'slices': 2197, 'cases': 162}, 'source_val': {'slices': 220, 'cases': 18}, 'source_test': {'slices': 589, 'cases': 45}, 'pool': {'slices': 1030, 'cases': 76}, 'target_test': {'slices': 274, 'cases': 19}}
+PASS vendorA test holds 19 cases (abort below 15)
+PASS M&Ms pseudo-labels: seeds [0, 1, 2], 1030 pool slices, arms none/posonly/near, f* 1/128 (R = 2.25 px)
+PASS M&Ms runs present: ['st-near_seed0', 'st-near_seed1', 'st-near_seed2', 'st-none_seed0', 'st-none_seed1', 'st-none_seed2', 'st-posonly_seed0', 'st-posonly_seed1', 'st-posonly_seed2', 'teacher_seed0', 'teacher_seed1', 'teacher_seed2']
+PASS no M&Ms run used --limit
+PASS every M&Ms run read the 2197 source train slices as its labelled set
+PASS M&Ms teachers from scratch
+PASS all 9 M&Ms students from their own-seed teacher, on their own arm's pseudo-labels []
+PASS every M&Ms student read the 1030 pool slices
+PASS 27 M&Ms inference outputs (expected 27)
+PASS M&Ms probabilities in [0, 1]
+PASS every M&Ms inference used its run's checkpoint []
+PASS M&Ms slice counts equal the frozen roles
+PASS M&Ms scores: pinned metric_family 1.0 (s57, 2026-10-15), tags ['teacher', 'st-none', 'st-posonly', 'st-near']
+
+== 2. integrity: e-ophtha
+PASS e-ophtha prep: stage 2 index pinned, counts {'eophtha_pool': 42, 'eophtha_test': 40, 'ddr_train': 383, 'ddr_test': 225}, linked {'eophtha_pool': 'symlink', 'eophtha_test': 'symlink', 'ddr_train': 'symlink', 'ddr_test': 'symlink'}
+PASS e-ophtha pseudo-labels: 42 pool images, st-near at R = 8 px
+PASS e-ophtha runs present: ['st-near_seed0', 'st-near_seed1', 'st-near_seed2']
+PASS e-ophtha students from the pinned R1 teachers, on st-near pseudo-labels, DDR train 383 + pool 42, no --limit
+PASS 6 e-ophtha inference outputs (expected 6)
+PASS e-ophtha probabilities in [0, 1]
+PASS every e-ophtha inference used its run's checkpoint
+PASS image counts: e-ophtha test 40, DDR test 225
+PASS every job recorded as finished (15)
+PASS every M&Ms student started after its own teacher finished
+jobs by GPU: en_seed0 gpu 1 0.45 h, en_seed1 gpu 0 0.42 h, en_seed2 gpu 1 0.41 h, ms-near_seed0 gpu 0 0.12 h, ms-near_seed1 gpu 1 0.13 h, ms-near_seed2 gpu 0 0.12 h, ms-none_seed0 gpu 0 0.13 h, ms-none_seed1 gpu 1 0.12 h, ms-none_seed2 gpu 0 0.12 h, ms-posonly_seed0 gpu 1 0.13 h, ms-posonly_seed1 gpu 0 0.12 h, ms-posonly_seed2 gpu 1 0.12 h, mt_seed0 gpu 0 0.40 h, mt_seed1 gpu 1 0.40 h, mt_seed2 gpu 0 0.40 h
+
+== 3. recomputation
+PASS check pseudo-labels byte-identical: 24/24
+PASS check scores recomputed with the pinned metric_family: 72/72
+PASS every M&Ms score table has 3 structures per slice and no missing Dice or NSD@5
+
+== 4. confirmatory (Holm over 3; vendorA test 19 cases; e-ophtha test EX images)
+PASS every vendorA test case scored (19)
+ test            kind metric       a       b  n  n_nonzero  mean_a  mean_b  mean_diff  median_diff  ci_lo  ci_hi      p  p_holm  supported
+H-R5a non-inferiority   dice st-near st-none 19         19  0.7684  0.7594     0.0090       0.0085 0.0051 0.0128 0.0000  0.0000       True
+H-R5b non-inferiority   nsd5 st-near st-none 19         19  0.8675  0.8589     0.0087       0.0044 0.0044 0.0132 0.0000  0.0000       True
+H-R5c     superiority  ap_EX st-near teacher 24         24  0.5502  0.5295     0.0207       0.0150 0.0136 0.0280 0.0000  0.0000       True
+H-R5a st-near vs st-none (non-inferiority, dice): SUPPORTED
+H-R5b st-near vs st-none (non-inferiority, nsd5): SUPPORTED
+H-R5c st-near vs teacher (superiority, ap_EX): SUPPORTED
+
+Pre-stated reading (§5): st-near removes the one-object harm and keeps the exudate gain.
+
+== 5. descriptive (no correction; not confirmatory)
+M&Ms (vendorA target) pairs, per-case scores, case bootstrap
+      split metric          a          b  n  mean_a  mean_b  mean_diff   ci_lo   ci_hi
+target_test   dice st-posonly    st-none 19  0.7836  0.7594     0.0242 -0.0220  0.0737
+target_test   dice    st-near st-posonly 19  0.7684  0.7836    -0.0152 -0.0621  0.0282
+target_test   dice    st-near    teacher 19  0.7684  0.7572     0.0113  0.0032  0.0193
+target_test   dice    st-none    teacher 19  0.7594  0.7572     0.0022 -0.0050  0.0086
+target_test   dice st-posonly    teacher 19  0.7836  0.7572     0.0264 -0.0190  0.0745
+target_test   nsd5 st-posonly    st-none 19  0.8446  0.8589    -0.0143 -0.0660  0.0400
+target_test   nsd5    st-near st-posonly 19  0.8675  0.8446     0.0230 -0.0275  0.0716
+target_test   nsd5    st-near    teacher 19  0.8675  0.8583     0.0093  0.0007  0.0173
+target_test   nsd5    st-none    teacher 19  0.8589  0.8583     0.0006 -0.0079  0.0080
+target_test   nsd5 st-posonly    teacher 19  0.8446  0.8583    -0.0137 -0.0640  0.0389
+source_test   dice st-posonly    st-none 45  0.8847  0.8921    -0.0074 -0.0167 -0.0014
+source_test   dice    st-near st-posonly 45  0.8912  0.8847     0.0066  0.0005  0.0157
+source_test   dice    st-near    teacher 45  0.8912  0.8937    -0.0024 -0.0044 -0.0006
+source_test   dice    st-none    teacher 45  0.8921  0.8937    -0.0015 -0.0032 -0.0001
+source_test   dice st-posonly    teacher 45  0.8847  0.8937    -0.0090 -0.0194 -0.0024
+source_test   nsd5 st-posonly    st-none 45  0.9769  0.9846    -0.0077 -0.0169 -0.0011
+source_test   nsd5    st-near st-posonly 45  0.9840  0.9769     0.0070  0.0003  0.0163
+source_test   nsd5    st-near    teacher 45  0.9840  0.9859    -0.0020 -0.0046  0.0004
+source_test   nsd5    st-none    teacher 45  0.9846  0.9859    -0.0013 -0.0038  0.0008
+source_test   nsd5 st-posonly    teacher 45  0.9769  0.9859    -0.0090 -0.0196 -0.0016
+
+e-ophtha test EX per-image AP pairs (stage 2 arms from the stage 2 return)
+         a          b  n  mean_a  mean_b  mean_diff   ci_lo   ci_hi
+   st-near    st-none 24  0.5502  0.5091     0.0411  0.0326  0.0508
+   st-near st-posonly 24  0.5502  0.5642    -0.0140 -0.0263 -0.0017
+st-posonly    teacher 24  0.5642  0.5295     0.0348  0.0206  0.0506
+   st-none    teacher 24  0.5091  0.5295    -0.0204 -0.0314 -0.0098
+
+Destabilisation rule (EX, seed-mean per-image AP, teacher minus st-near > 0.05):
+  eophtha st-near 0.5502 vs teacher 0.5295 (diff +0.0207) -> ok
+  ddr     st-near 0.6161 vs teacher 0.6174 (diff -0.0012) -> ok
+
+vendorA test per structure; area ratio = predicted over true foreground pixels, seeds pooled
+       arm  structure   dice   nsd5  area_ratio
+   teacher          1 0.8762 0.9402      1.0154
+   teacher          2 0.7912 0.9478      0.9270
+   teacher          3 0.6041 0.6868      0.6398
+   st-none          1 0.8773 0.9408      1.0168
+   st-none          2 0.7952 0.9479      0.9316
+   st-none          3 0.6058 0.6879      0.6508
+st-posonly          1 0.8581 0.8993      1.1922
+st-posonly          2 0.7273 0.8343      1.6246
+st-posonly          3 0.7655 0.8001      1.0469
+   st-near          1 0.8736 0.9436      1.0615
+   st-near          2 0.8008 0.9494      1.0632
+   st-near          3 0.6309 0.7097      0.6955
+
+pseudo-label quality (M&Ms: 3 structures; e-ophtha: EX), seeds pooled
+                 miss_share  true_ignore_share  true_background_share  false_ignore_share_of_background
+ds      arm                                                                                            
+eophtha near         0.5113             0.3103                 0.2367                            0.0039
+mnms    near         0.1938             0.0873                 0.1269                            0.0040
+        none         0.1938             0.0000                 0.2142                            0.0000
+        posonly      0.1938             0.2142                 0.0000                            0.9982

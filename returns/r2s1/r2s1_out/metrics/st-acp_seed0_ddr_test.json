@@ -1,0 +1,19 @@
+{
+ "n_images": 225,
+ "pmin": 4.788095360752425e-28,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.11962672835798634,
+  "HE": 0.305632477925587,
+  "EX": 0.4347439393918817,
+  "SE": 0.00036012437608506947
+ },
+ "ckpt_sha256": "d7bc9e12cf0a31c11429f3466d920b17a1fa7de552ebe4074978f87af19d893b",
+ "run": "/opt/data/private/SynFoC/code_1/r2s1_out/runs/st-acp_seed0",
+ "ds": "ddr",
+ "split": "test",
+ "tag": "st-acp",
+ "dump": null,
+ "seconds": 118.0
+}

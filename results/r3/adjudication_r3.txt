@@ -1,0 +1,97 @@
+== 1. manifests
+PASS return MANIFEST 43/43
+PASS package MANIFEST equals the shipped one
+PASS config used equals the shipped r3_config.json
+PASS no IDRiD test file in the return
+
+== 2. integrity
+PASS seed 0: no --limit, teacher sha256 equals the pin
+PASS seed 0: adabn on 54 pool images, 18 BN layers, num_batches_tracked [54]
+PASS seed 0: adabn weights identical to the teacher, statistics finite, variances >= 0
+PASS seed 0: adabn reproduced (max rel diff 0.00e+00), statistics changed (max 88.8)
+PASS seed 0 idrid_train: 54 images, tta identity 0.00e+00, R1 dump max level diff 1 (5.31e-05 of pixels), probabilities in [0, 1]
+PASS seed 0 ddr_valid: 149 images, tta identity 0.00e+00, R1 dump max level diff 1 (1.20e-05 of pixels), probabilities in [0, 1]
+PASS seed 1: no --limit, teacher sha256 equals the pin
+PASS seed 1: adabn on 54 pool images, 18 BN layers, num_batches_tracked [54]
+PASS seed 1: adabn weights identical to the teacher, statistics finite, variances >= 0
+PASS seed 1: adabn reproduced (max rel diff 0.00e+00), statistics changed (max 333)
+PASS seed 1 idrid_train: 54 images, tta identity 0.00e+00, R1 dump max level diff 1 (5.34e-05 of pixels), probabilities in [0, 1]
+PASS seed 1 ddr_valid: 149 images, tta identity 0.00e+00, R1 dump max level diff 1 (1.33e-05 of pixels), probabilities in [0, 1]
+PASS seed 2: no --limit, teacher sha256 equals the pin
+PASS seed 2: adabn on 54 pool images, 18 BN layers, num_batches_tracked [54]
+PASS seed 2: adabn weights identical to the teacher, statistics finite, variances >= 0
+PASS seed 2: adabn reproduced (max rel diff 0.00e+00), statistics changed (max 569)
+PASS seed 2 idrid_train: 54 images, tta identity 0.00e+00, R1 dump max level diff 1 (5.73e-05 of pixels), probabilities in [0, 1]
+PASS seed 2 ddr_valid: 149 images, tta identity 0.00e+00, R1 dump max level diff 1 (1.42e-05 of pixels), probabilities in [0, 1]
+PASS measure: seeds [0, 1, 2], ensemble of teachers [0, 1, 2], no --limit
+
+== 3. recomputation
+PASS counts of the check images recomputed: 96/96
+PASS ensemble map of the check images recomputed: 2/2
+PASS pooled AP recomputed from the histograms: 120 rows, max diff 8.33e-17
+PASS gate recomputed from counts_r3.csv: decision stop, selected None
+
+== 4. gate G-R3 (IDRiD pool, EX and HE, seed mean of pooled-pixel ratios)
+   signal lesion  n_seeds  recovery  precision  teacher_precision  passes  precision_drop
+    adabn     EX        3    0.0320     0.8400             0.8442   False          0.0042
+    adabn     HE        3    0.0302     0.7441             0.7166   False         -0.0275
+      tta     EX        3    0.0089     0.8512             0.8442   False         -0.0070
+      tta     HE        3    0.0215     0.7351             0.7166   False         -0.0185
+      ens     EX        3    0.0192     0.8535             0.8442   False         -0.0093
+      ens     HE        3    0.0328     0.7423             0.7166   False         -0.0257
+adabn+tta     EX        3    0.0346     0.8488             0.8442   False         -0.0046
+adabn+tta     HE        3    0.0276     0.7587             0.7166   False         -0.0421
+
+Decision: stop. Passing signals: none. Selected for R3-1: none (R3 stops at R3-0)
+
+== 5. descriptive
+
+idrid_train: seed means of pooled-pixel ratios (miss = true pixels with teacher p < 0.1)
+   signal lesion  miss_share  recovery  precision  teacher_precision  recall  teacher_recall
+    adabn     EX      0.4227    0.0320     0.8400             0.8442  0.5546          0.5412
+    adabn     HE      0.5294    0.0302     0.7441             0.7166  0.4263          0.4394
+    adabn     MA      0.6794    0.0327     0.5734             0.5856  0.3085          0.2888
+    adabn     SE      1.0000    0.0000        NaN                NaN  0.0000          0.0000
+adabn+tta     EX      0.4227    0.0346     0.8488             0.8442  0.5546          0.5412
+adabn+tta     HE      0.5294    0.0276     0.7587             0.7166  0.4124          0.4394
+adabn+tta     MA      0.6794    0.0304     0.5959             0.5856  0.3004          0.2888
+adabn+tta     SE      1.0000    0.0000        NaN                NaN  0.0000          0.0000
+      ens     EX      0.4227    0.0192     0.8535             0.8442  0.5397          0.5412
+      ens     HE      0.5294    0.0328     0.7423             0.7166  0.4375          0.4394
+      ens     MA      0.6794    0.0144     0.5988             0.5856  0.2866          0.2888
+      ens     SE      1.0000    0.0000        NaN                NaN  0.0000          0.0000
+      tta     EX      0.4227    0.0089     0.8512             0.8442  0.5414          0.5412
+      tta     HE      0.5294    0.0215     0.7351             0.7166  0.4375          0.4394
+      tta     MA      0.6794    0.0098     0.5981             0.5856  0.2864          0.2888
+      tta     SE      1.0000    0.0000        NaN                NaN  0.0000          0.0000
+
+ddr_valid: seed means of pooled-pixel ratios (miss = true pixels with teacher p < 0.1)
+   signal lesion  miss_share  recovery  precision  teacher_precision  recall  teacher_recall
+    adabn     EX      0.3536    0.0355     0.5912             0.6311  0.5795          0.6076
+    adabn     HE      0.4058    0.0205     0.7040             0.6591  0.4088          0.5615
+    adabn     MA      0.5760    0.0059     0.4798             0.4353  0.2871          0.3852
+    adabn     SE      1.0000    0.0000        NaN                NaN  0.0000          0.0000
+adabn+tta     EX      0.3536    0.0386     0.6068             0.6311  0.5806          0.6076
+adabn+tta     HE      0.4058    0.0190     0.7202             0.6591  0.3992          0.5615
+adabn+tta     MA      0.5760    0.0067     0.4926             0.4353  0.2857          0.3852
+adabn+tta     SE      1.0000    0.0000        NaN                NaN  0.0000          0.0000
+      ens     EX      0.3536    0.0376     0.6549             0.6311  0.6087          0.6076
+      ens     HE      0.4058    0.0482     0.6915             0.6591  0.5648          0.5615
+      ens     MA      0.5760    0.0174     0.4465             0.4353  0.3831          0.3852
+      ens     SE      1.0000    0.0000        NaN                NaN  0.0000          0.0000
+      tta     EX      0.3536    0.0155     0.6439             0.6311  0.6085          0.6076
+      tta     HE      0.4058    0.0264     0.6867             0.6591  0.5608          0.5615
+      tta     MA      0.5760    0.0104     0.4438             0.4353  0.3841          0.3852
+      tta     SE      1.0000    0.0000        NaN                NaN  0.0000          0.0000
+
+pooled pixel AP, seed mean (ens is one map; its value repeats over seeds)
+signal              teacher  adabn    tta    ens  adabn+tta
+ds          lesion                                         
+ddr_valid   EX       0.5401 0.5210 0.5674 0.5792     0.5465
+            HE       0.5231 0.4129 0.5659 0.5766     0.4562
+            MA       0.2483 0.2113 0.2724 0.2761     0.2361
+            SE       0.0014 0.0014 0.0014 0.0014     0.0014
+idrid_train EX       0.6002 0.6201 0.6262 0.6317     0.6466
+            HE       0.4461 0.4437 0.4922 0.5010     0.4780
+            MA       0.2474 0.2632 0.2761 0.2780     0.2932
+            SE       0.0024 0.0024 0.0024 0.0024     0.0024

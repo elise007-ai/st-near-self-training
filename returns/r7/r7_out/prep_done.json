@@ -1,0 +1,25 @@
+{
+ "r6_1_out": "/opt/data/private/SynFoC/code_1/r6_1_out",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "link": {
+  "fundus/ddr_train": "symlink",
+  "fundus/ddr_valid": "symlink",
+  "fundus/ddr_test": "symlink",
+  "fundus/idrid_train": "symlink",
+  "fundus/idrid_test": "symlink",
+  "fundus/eophtha_pool": "symlink",
+  "fundus/eophtha_test": "symlink",
+  "fundus/heimed_pool": "symlink",
+  "fundus/heimed_test": "symlink",
+  "mnms/mnms_source_train": "symlink",
+  "mnms/mnms_source_val": "symlink",
+  "mnms/mnms_source_test": "symlink",
+  "mnms/mnms_pool": "symlink",
+  "mnms/mnms_target_test": "symlink"
+ },
+ "script_sha256": "6d6d9e99e48446201fad2f56414125965b1233eead3ee3d756352ff448e7a504"
+}

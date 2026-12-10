@@ -1,0 +1,21 @@
+{
+ "id": "r6_1__dl-teacher__idrid__seed2",
+ "ds": "idrid",
+ "seed": 2,
+ "arch": "deeplab",
+ "run": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/runs/dl_teacher_seed2",
+ "ckpt_sha256": "38221ca44d99d9aba6a1aac041c22356bb1a6286116f85bb4a62ffc317a23c7d",
+ "n_images_test": 27,
+ "n_blocks": 54,
+ "n_groups": 909786,
+ "amp": true,
+ "test_mode": false,
+ "seconds": 16.2,
+ "numpy": "2.4.4",
+ "npz_sha256": "341faffd569e9ba4f12bb5341446d415f437030852dba0cf84e9b7ab9140d30e",
+ "script_sha256": "68ea4c7101a2c95104bbc7776cc570d85253b8e9cc816a4904416ed5e3814ad3",
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+ "torch": "2.5.1+cu121",
+ "trainer_sha256": "9c57a374be474f3140e5e50eae6f16d209e9e748252e27ca2dcf5dab8b8a7484",
+ "gpu": "NVIDIA GeForce RTX 3090"
+}

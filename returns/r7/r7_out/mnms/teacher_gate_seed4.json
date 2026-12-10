@@ -1,0 +1,9 @@
+{
+ "kind": "mnms",
+ "seed": 4,
+ "value": 0.9628983520604301,
+ "threshold": 0.9101,
+ "valid": true,
+ "source": "/opt/data/private/SynFoC/code_1/r7_out/mnms/runs/teacher_seed4/done.json",
+ "ckpt_sha256": "1ba20ca5c7104309c3fa84e2c17b30244fc0f9780d52c100690034cce7b69a52"
+}

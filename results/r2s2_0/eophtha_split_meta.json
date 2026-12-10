@@ -1,0 +1,18 @@
+{
+ "n_images": 82,
+ "n_masks": 47,
+ "n_healthy": 35,
+ "n_units": 57,
+ "grouped_by_folder": true,
+ "n_pool": 42,
+ "n_test": 40,
+ "n_pool_ex": 23,
+ "n_test_ex": 24,
+ "n_mask_size_mismatch": 0,
+ "seed": "12345",
+ "min_test_ex": 20,
+ "abort_S2A0": false,
+ "limit": 0,
+ "inventory_functions_sha256": "a06cf0913eacd3ad61ebea13ba59504f9db4f87d66100fba485ffa803f8f1796",
+ "script_sha256": "b86ec3a9e0dd07b9a91f062907f529fa8aa66faafcf67e869c9686954b26d42d"
+}

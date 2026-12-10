@@ -1,0 +1,17 @@
+{
+ "cand_runs": true,
+ "coverage": 0.6309034912482475,
+ "cost": 0.15963400013809317,
+ "min_coverage": 0.4,
+ "max_cost": 0.2,
+ "lesion": "EX",
+ "n_seeds": 3,
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "limit": 0,
+ "t_bright": 4,
+ "t_dark": 5
+}

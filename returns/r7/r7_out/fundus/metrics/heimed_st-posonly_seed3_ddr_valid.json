@@ -1,0 +1,19 @@
+{
+ "n_images": 149,
+ "pmin": 1.4770587748873233e-30,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.2506018767174023,
+  "HE": 0.5239080221574104,
+  "EX": 0.5778290329389248,
+  "SE": 0.0013667113028916736
+ },
+ "ckpt_sha256": "6134874d044f1cddd8a8b17a46520b8516846bf17ad3b40b4091519b33b950c2",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/heimed_st-posonly_seed3",
+ "ds": "ddr",
+ "split": "valid",
+ "tag": "st-posonly",
+ "dump": null,
+ "seconds": 90.0
+}

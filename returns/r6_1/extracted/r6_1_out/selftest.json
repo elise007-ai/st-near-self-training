@@ -1,0 +1,31 @@
+{
+ "nnpu": [
+  {
+   "case": "random",
+   "numpy": 1.040291360700639,
+   "torch": 1.040291428565979,
+   "gamma_branch_channels": [
+    false,
+    false,
+    false,
+    false
+   ],
+   "ok": true
+  },
+  {
+   "case": "gamma_branch",
+   "numpy": 7.19996645936271,
+   "torch": 7.199966907501221,
+   "gamma_branch_channels": [
+    true,
+    true,
+    true,
+    true
+   ],
+   "ok": true
+  }
+ ],
+ "nnpu_ok": true,
+ "deeplab_ok": true,
+ "deeplab_note": "out shape (2, 4, 64, 64)"
+}

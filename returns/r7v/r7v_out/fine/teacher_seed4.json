@@ -1,0 +1,19 @@
+{
+ "tag": "teacher",
+ "seed": 4,
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/teacher_seed4",
+ "ckpt_sha256": "12c336b08843083a88374ecd4f98732da0f0ef752f2b4204b56c3894b5fbec1c",
+ "n_images_test": 85,
+ "n_images_ex": 28,
+ "n_groups": 61339,
+ "amp": true,
+ "test_mode": false,
+ "seconds": 12.2,
+ "numpy": "2.4.4",
+ "npz_sha256": "dbfe1b63fe16e2bc70623b9ca75d5fd2d590396b8e2bcc363ab2d119c6d8a1c2",
+ "script_sha256": "94b9acdac13b8fbb7646196157282f4f14496b8802f2e5e0288fe187c2be333d",
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+ "torch": "2.5.1+cu121",
+ "trainer_sha256": "9c57a374be474f3140e5e50eae6f16d209e9e748252e27ca2dcf5dab8b8a7484",
+ "gpu": "NVIDIA GeForce RTX 3090"
+}

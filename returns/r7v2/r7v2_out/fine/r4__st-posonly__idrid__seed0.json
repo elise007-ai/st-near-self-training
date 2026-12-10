@@ -1,0 +1,21 @@
+{
+ "id": "r4__st-posonly__idrid__seed0",
+ "ds": "idrid",
+ "seed": 0,
+ "arch": "unet",
+ "run": "/opt/data/private/SynFoC/code_1/r4_out/runs/st-posonly_seed0",
+ "ckpt_sha256": "25901fac8b9c16150d78327b8ab2a0694466fb83e7d722ba6f9f270715f97e4d",
+ "n_images_test": 27,
+ "n_blocks": 54,
+ "n_groups": 214284,
+ "amp": true,
+ "test_mode": false,
+ "seconds": 11.9,
+ "numpy": "2.4.4",
+ "npz_sha256": "8e2e2a8f5a7c4fce8978980a69ba04933f44a31725c871f403f1186c312a05bd",
+ "script_sha256": "68ea4c7101a2c95104bbc7776cc570d85253b8e9cc816a4904416ed5e3814ad3",
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+ "torch": "2.5.1+cu121",
+ "trainer_sha256": "9c57a374be474f3140e5e50eae6f16d209e9e748252e27ca2dcf5dab8b8a7484",
+ "gpu": "NVIDIA GeForce RTX 3090"
+}

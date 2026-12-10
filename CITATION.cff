@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: If you use this code or the released results, please cite the paper.
+title: 'st-near: code, results and pre-registrations'
+type: dataset
+version: 1.0.0
+license: Apache-2.0
+repository-code: https://github.com/elise007-ai/st-near-self-training
+authors:
+- family-names: Kasereka Kiombwe
+  given-names: Elise
+  affiliation: School of Computer Science and Engineering, Nanjing University of Science and Technology
+  orcid: https://orcid.org/0009-0005-2438-0380
+- family-names: Zhao
+  given-names: Qingling
+  affiliation: School of Computer Science and Engineering, Nanjing University of Science and Technology
+  orcid: https://orcid.org/0000-0003-4880-7148
+keywords:
+- self-training
+- pseudo-labels
+- domain shift
+- semi-supervised segmentation
+- retinal exudates
+- medical image segmentation
+- pre-registration
+preferred-citation:
+  type: article
+  title: 'Where to ignore the teacher: a distance-bounded pseudo-label rule for self-training under domain shift
+    in medical image segmentation'
+  authors:
+  - family-names: Kasereka Kiombwe
+    given-names: Elise
+  - family-names: Zhao
+    given-names: Qingling
+  journal: Engineering Research Express
+  year: 2026
+  notes: submitted

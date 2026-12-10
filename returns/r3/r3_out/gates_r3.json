@@ -1,0 +1,85 @@
+{
+ "decision": "stop",
+ "selected": null,
+ "passing": [],
+ "table": [
+  {
+   "signal": "adabn",
+   "lesion": "EX",
+   "n_seeds": 3,
+   "recovery": 0.03195108072382769,
+   "precision": 0.8399748978553077,
+   "teacher_precision": 0.8442017850195503,
+   "passes": false
+  },
+  {
+   "signal": "adabn",
+   "lesion": "HE",
+   "n_seeds": 3,
+   "recovery": 0.030205321305198707,
+   "precision": 0.7440971205701311,
+   "teacher_precision": 0.7166302018746684,
+   "passes": false
+  },
+  {
+   "signal": "tta",
+   "lesion": "EX",
+   "n_seeds": 3,
+   "recovery": 0.008884591261137305,
+   "precision": 0.8511842114987375,
+   "teacher_precision": 0.8442017850195503,
+   "passes": false
+  },
+  {
+   "signal": "tta",
+   "lesion": "HE",
+   "n_seeds": 3,
+   "recovery": 0.021514237459458824,
+   "precision": 0.7351147313957735,
+   "teacher_precision": 0.7166302018746684,
+   "passes": false
+  },
+  {
+   "signal": "ens",
+   "lesion": "EX",
+   "n_seeds": 3,
+   "recovery": 0.019172798976443646,
+   "precision": 0.8535266657156683,
+   "teacher_precision": 0.8442017850195503,
+   "passes": false
+  },
+  {
+   "signal": "ens",
+   "lesion": "HE",
+   "n_seeds": 3,
+   "recovery": 0.03283094267070458,
+   "precision": 0.742314713577258,
+   "teacher_precision": 0.7166302018746684,
+   "passes": false
+  },
+  {
+   "signal": "adabn+tta",
+   "lesion": "EX",
+   "n_seeds": 3,
+   "recovery": 0.03459696077409737,
+   "precision": 0.8488150028899244,
+   "teacher_precision": 0.8442017850195503,
+   "passes": false
+  },
+  {
+   "signal": "adabn+tta",
+   "lesion": "HE",
+   "n_seeds": 3,
+   "recovery": 0.02762053746775124,
+   "precision": 0.7587161024693231,
+   "teacher_precision": 0.7166302018746684,
+   "passes": false
+  }
+ ],
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "limit": 0
+}

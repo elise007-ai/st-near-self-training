@@ -1,0 +1,19 @@
+{
+ "n_images": 40,
+ "pmin": 1.6878615839528498e-26,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": NaN,
+  "HE": NaN,
+  "EX": 0.44052315617139737,
+  "SE": NaN
+ },
+ "ckpt_sha256": "66c7e8063f7b0658036685d869a83757f2d7fb5f7eb2349fcb182707ded6fc72",
+ "run": "/opt/data/private/SynFoC/code_1/r1_out/runs/teacher_seed1",
+ "ds": "eophtha",
+ "split": "test",
+ "tag": "teacher",
+ "dump": null,
+ "seconds": 14.4
+}

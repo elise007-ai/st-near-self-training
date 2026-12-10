@@ -1,0 +1,267 @@
+{
+ "prereg": "PREREG/PREREG_E5.md sha256 a5010f7ac4095ff27d242dcc8f60f8a80f6bb0c1eb76432d3874bb0355d1d41f",
+ "amendment": "PREREG/PREREG_E5_A1.md sha256 dc1af6da354778879ae3d19bf5c2278bf149b9814db0cae5b4931a3336a90dc1",
+ "step": "E5: HEI-MED test exact AP inputs under FULL PRECISION, 8 arms x 5 seeds (R7-V repeated with amp off)",
+ "precision": "float32 forward pass (amp off); R7-V ran the same runs with amp on",
+ "prep_out": "r7_out/fundus",
+ "input_roots": [
+  "r1_out",
+  "r6_1_out",
+  "r7_out"
+ ],
+ "expected_heimed_test": 85,
+ "expected_heimed_test_ex": 28,
+ "top": 0.999,
+ "fp16_top_ceiling": 892,
+ "gate_min_runs_more_values": 36,
+ "pins": {
+  "r1_core.py": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+  "r5_core.py": "9e030ac8fc2b1b6c923ab39f72950c467f84a2e88f51c7e129bf8716488844ab",
+  "r6_core.py": "d8bf07e27ac69264f37c8559780365d8508dc048a6da3939464fee15809cbd22",
+  "r1_torch_s6.py": "9c57a374be474f3140e5e50eae6f16d209e9e748252e27ca2dcf5dab8b8a7484",
+  "r1_config.json": "3a1a5940f0cc3587bf996bfafa0659638dd12a29d77a72748ef83af54dd59b36",
+  "pack_s62h.py": "53797a8479494cb13d08a9a662461c4585e73be46bc442181dfe3ed75a1dc74f"
+ },
+ "runs": [
+  {
+   "tag": "teacher",
+   "seed": 0,
+   "run": "r1_out/runs/teacher_seed0",
+   "ckpt_sha256": "d6d01359ca713ece7d50e35ff39ef0da26c8fa76bc4c505eee7cebbdee7e87e3"
+  },
+  {
+   "tag": "teacher",
+   "seed": 1,
+   "run": "r1_out/runs/teacher_seed1",
+   "ckpt_sha256": "66c7e8063f7b0658036685d869a83757f2d7fb5f7eb2349fcb182707ded6fc72"
+  },
+  {
+   "tag": "teacher",
+   "seed": 2,
+   "run": "r1_out/runs/teacher_seed2",
+   "ckpt_sha256": "917ec3cc24a7228f7e181dcbca4a960b503779423be74f45fe8cdad0044d8616"
+  },
+  {
+   "tag": "teacher",
+   "seed": 3,
+   "run": "r7_out/fundus/runs/teacher_seed3",
+   "ckpt_sha256": "487117cb93d567193cdf11e3255d48a996cc4a81ddf3b79644d9fca976497260"
+  },
+  {
+   "tag": "teacher",
+   "seed": 4,
+   "run": "r7_out/fundus/runs/teacher_seed4",
+   "ckpt_sha256": "12c336b08843083a88374ecd4f98732da0f0ef752f2b4204b56c3894b5fbec1c"
+  },
+  {
+   "tag": "st-none",
+   "seed": 0,
+   "run": "r6_1_out/fundus/runs/heimed_st-none_seed0",
+   "ckpt_sha256": "1582696f8cd978d2d0c7f6a0928af0f14f896a49390d9000078da9c59c97f4af"
+  },
+  {
+   "tag": "st-none",
+   "seed": 1,
+   "run": "r6_1_out/fundus/runs/heimed_st-none_seed1",
+   "ckpt_sha256": "fcc1b5f59a4a5a4416a11008293bf3ebc51b4ed72f9b0160d112c67f91b7b41f"
+  },
+  {
+   "tag": "st-none",
+   "seed": 2,
+   "run": "r6_1_out/fundus/runs/heimed_st-none_seed2",
+   "ckpt_sha256": "9d8d559af7c4f17fd884131e491f508838106ac919c4a3841b2126dbbc0e18bc"
+  },
+  {
+   "tag": "st-none",
+   "seed": 3,
+   "run": "r7_out/fundus/runs/heimed_st-none_seed3",
+   "ckpt_sha256": "5e40bff734421bcdb2d667cd4d87e4ad2a59abc1833be26d439abfdacf7eb682"
+  },
+  {
+   "tag": "st-none",
+   "seed": 4,
+   "run": "r7_out/fundus/runs/heimed_st-none_seed4",
+   "ckpt_sha256": "1f71af9d600aa6959771fd2d7afb2e553563ddbda9b8b79362772dea50d509de"
+  },
+  {
+   "tag": "st-near",
+   "seed": 0,
+   "run": "r6_1_out/fundus/runs/heimed_st-near_seed0",
+   "ckpt_sha256": "de0e1c6f8114e185719bd37a83c94ad4a6779b1d8fee1c663d9daf4871630b31"
+  },
+  {
+   "tag": "st-near",
+   "seed": 1,
+   "run": "r6_1_out/fundus/runs/heimed_st-near_seed1",
+   "ckpt_sha256": "a5dbc0455c00d3e35f0efef4b2a9a561caa663d29d649a2fc30bb0543ee71354"
+  },
+  {
+   "tag": "st-near",
+   "seed": 2,
+   "run": "r6_1_out/fundus/runs/heimed_st-near_seed2",
+   "ckpt_sha256": "051051b84bf9693adfbaf7b4662b2a05a4784d0bf4120df67ee8d20b319c3b73"
+  },
+  {
+   "tag": "st-near",
+   "seed": 3,
+   "run": "r7_out/fundus/runs/heimed_st-near_seed3",
+   "ckpt_sha256": "4c590e866cda6d3de5e6539e0a99bcd108b2552750cb8e26bc58dfc9c0a9461b"
+  },
+  {
+   "tag": "st-near",
+   "seed": 4,
+   "run": "r7_out/fundus/runs/heimed_st-near_seed4",
+   "ckpt_sha256": "f65feeca2f6cf5598fae5853576feb2c82c355573f6a881f5c9a1c60262408ab"
+  },
+  {
+   "tag": "st-b1",
+   "seed": 0,
+   "run": "r6_1_out/fundus/runs/heimed_st-b1_seed0",
+   "ckpt_sha256": "dfe4681039d66275654580f220ea681fdac02fb3bc97e829be7f9c3406b70488"
+  },
+  {
+   "tag": "st-b1",
+   "seed": 1,
+   "run": "r6_1_out/fundus/runs/heimed_st-b1_seed1",
+   "ckpt_sha256": "a9610af6d8ab8f0199fa5db7a874bc53ea4cb2c9c9ab71eed76efd1751354584"
+  },
+  {
+   "tag": "st-b1",
+   "seed": 2,
+   "run": "r6_1_out/fundus/runs/heimed_st-b1_seed2",
+   "ckpt_sha256": "1f6477b8f1c5006b28750c11d634ec4191441085589d9f7a79f8cecebfd7f735"
+  },
+  {
+   "tag": "st-b1",
+   "seed": 3,
+   "run": "r7_out/fundus/runs/heimed_st-b1_seed3",
+   "ckpt_sha256": "8613aeb9e36ba53a5cd80d6aa1244629263cbda30fa7eaff760c041186c11258"
+  },
+  {
+   "tag": "st-b1",
+   "seed": 4,
+   "run": "r7_out/fundus/runs/heimed_st-b1_seed4",
+   "ckpt_sha256": "d99fb14edede1877261d8e1de202a0a1a9993e2176639bb5b5020163ff133877"
+  },
+  {
+   "tag": "st-b2",
+   "seed": 0,
+   "run": "r6_1_out/fundus/runs/heimed_st-b2_seed0",
+   "ckpt_sha256": "1528832f70442c92af4604954c960faf8f61d58124fc179ad3132a3613b930fc"
+  },
+  {
+   "tag": "st-b2",
+   "seed": 1,
+   "run": "r6_1_out/fundus/runs/heimed_st-b2_seed1",
+   "ckpt_sha256": "9fa471f84cfd83ec450919faeafcd010e388833a1f9166ec9718687b04c04778"
+  },
+  {
+   "tag": "st-b2",
+   "seed": 2,
+   "run": "r6_1_out/fundus/runs/heimed_st-b2_seed2",
+   "ckpt_sha256": "6705c26920b6cf2db9d04fa24792bb9e3517ea430d3a8c9b87c226c3cd80ef60"
+  },
+  {
+   "tag": "st-b2",
+   "seed": 3,
+   "run": "r7_out/fundus/runs/heimed_st-b2_seed3",
+   "ckpt_sha256": "07bf7f86d5b42cecc344e5ba0be4358ff420c5775a969f72c9bf92cefafed5ed"
+  },
+  {
+   "tag": "st-b2",
+   "seed": 4,
+   "run": "r7_out/fundus/runs/heimed_st-b2_seed4",
+   "ckpt_sha256": "0d1c50f4492557223ec28226babd1ab5a88fb7b8507df2d83c7dc3e684a32274"
+  },
+  {
+   "tag": "st-b3",
+   "seed": 0,
+   "run": "r6_1_out/fundus/runs/heimed_st-b3_seed0",
+   "ckpt_sha256": "dab4ca4b8b54399bfcb11d406918c72f349c990cb88f8980550881b24a7810f5"
+  },
+  {
+   "tag": "st-b3",
+   "seed": 1,
+   "run": "r6_1_out/fundus/runs/heimed_st-b3_seed1",
+   "ckpt_sha256": "946cab4724503010adb8af6a6cf0c214f882c007090c579fb394b5bf5950db48"
+  },
+  {
+   "tag": "st-b3",
+   "seed": 2,
+   "run": "r6_1_out/fundus/runs/heimed_st-b3_seed2",
+   "ckpt_sha256": "210b2c1155637c8e3e32cd1cb93bb1fd2afea47b2a9b646feaaeb6e557a3a392"
+  },
+  {
+   "tag": "st-b3",
+   "seed": 3,
+   "run": "r7_out/fundus/runs/heimed_st-b3_seed3",
+   "ckpt_sha256": "685d4ae3f2b77982e19650c539d42dd2c502757bdb13da3ab042a2f5fcb05dbb"
+  },
+  {
+   "tag": "st-b3",
+   "seed": 4,
+   "run": "r7_out/fundus/runs/heimed_st-b3_seed4",
+   "ckpt_sha256": "1b7ad58085b19c33e2b82257075ffdea878d33d7714de2c81555b203742ab647"
+  },
+  {
+   "tag": "st-rand",
+   "seed": 0,
+   "run": "r7_out/fundus/runs/heimed_st-rand_seed0",
+   "ckpt_sha256": "a1ab8b26e6bc27f8db3fe11fcdb11f9bf73a9495b7c3e455f1b616b2add996fa"
+  },
+  {
+   "tag": "st-rand",
+   "seed": 1,
+   "run": "r7_out/fundus/runs/heimed_st-rand_seed1",
+   "ckpt_sha256": "95c540788c702c5ea6c8100ef978f2ac287455a5915ac58d615223a0701ebf90"
+  },
+  {
+   "tag": "st-rand",
+   "seed": 2,
+   "run": "r7_out/fundus/runs/heimed_st-rand_seed2",
+   "ckpt_sha256": "eef55480cd532b62ce508f53bee0404ac0c4111c1de95de407736114d09992ca"
+  },
+  {
+   "tag": "st-rand",
+   "seed": 3,
+   "run": "r7_out/fundus/runs/heimed_st-rand_seed3",
+   "ckpt_sha256": "7d8fb762284ab7510ae740cfdda23165775eee2a275780d73d8cfe0e56a36e88"
+  },
+  {
+   "tag": "st-rand",
+   "seed": 4,
+   "run": "r7_out/fundus/runs/heimed_st-rand_seed4",
+   "ckpt_sha256": "0fb355569860c1aa19c0c56bc02d84053d362445a36684eb1bbdb61f164b2482"
+  },
+  {
+   "tag": "st-mt",
+   "seed": 0,
+   "run": "r7_out/fundus/runs/heimed_st-mt_seed0",
+   "ckpt_sha256": "400bb9169032f239dc2a53cb4b6393369a523e136bef0c5d75940c19a66eda23"
+  },
+  {
+   "tag": "st-mt",
+   "seed": 1,
+   "run": "r7_out/fundus/runs/heimed_st-mt_seed1",
+   "ckpt_sha256": "1cfd4a32ada76d2ddff63d4fed70026d8aeb7044fd856b97d4bc108c3fc448c7"
+  },
+  {
+   "tag": "st-mt",
+   "seed": 2,
+   "run": "r7_out/fundus/runs/heimed_st-mt_seed2",
+   "ckpt_sha256": "2741ddeb2386b39dde49761b363367a40901c7d4c93e3961fc7340fb72dd99e6"
+  },
+  {
+   "tag": "st-mt",
+   "seed": 3,
+   "run": "r7_out/fundus/runs/heimed_st-mt_seed3",
+   "ckpt_sha256": "db3af66c5351a8c22efc2492ccc1b665bc043cece59d1065b3cc1691a126cda1"
+  },
+  {
+   "tag": "st-mt",
+   "seed": 4,
+   "run": "r7_out/fundus/runs/heimed_st-mt_seed4",
+   "ckpt_sha256": "5b7c2dc3b31ea53a2fe13250ebb990e95c759005cc809efd883bf0ff972b797c"
+  }
+ ]
+}

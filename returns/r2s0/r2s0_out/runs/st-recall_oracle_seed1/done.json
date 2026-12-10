@@ -1,0 +1,20 @@
+{
+ "mode": "student",
+ "seed": 1,
+ "torch_seed": 101,
+ "iters": 6000,
+ "ckpt": "/opt/data/private/SynFoC/code_1/r2s0_out/dumps/ckpt/st-recall_oracle_seed1.pt",
+ "ckpt_sha256": "4941d52a1fb7ea502efa17787d39ea701fa2beb7b657573ff8df69705a3f3b87",
+ "selected_it": 6000,
+ "best_val_score": -1.0,
+ "init_ckpt_sha256": "66c7e8063f7b0658036685d869a83757f2d7fb5f7eb2349fcb182707ded6fc72",
+ "pseudo": "/opt/data/private/SynFoC/code_1/r2s0_out/dumps/pseudo/recall_oracle_seed1",
+ "n_pseudo_per_batch": 4,
+ "n_ddr": 383,
+ "n_idrid": 54,
+ "limit": 0,
+ "script_sha256": "4c90f652b3349403eac1163bcab9bb8559009e2442ef2a845ad0fd1e87f9745f",
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+ "config_sha256": "3a1a5940f0cc3587bf996bfafa0659638dd12a29d77a72748ef83af54dd59b36",
+ "seconds": 1414.9
+}

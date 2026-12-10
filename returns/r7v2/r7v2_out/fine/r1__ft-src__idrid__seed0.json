@@ -1,0 +1,21 @@
+{
+ "id": "r1__ft-src__idrid__seed0",
+ "ds": "idrid",
+ "seed": 0,
+ "arch": "unet",
+ "run": "/opt/data/private/SynFoC/code_1/r1_out/runs/ft-src_seed0",
+ "ckpt_sha256": "f7538276be2fd5cea0b4ec2772e06148bba1ae4ec44354701b0e585a0dba1ad8",
+ "n_images_test": 27,
+ "n_blocks": 54,
+ "n_groups": 227050,
+ "amp": true,
+ "test_mode": false,
+ "seconds": 14.5,
+ "numpy": "2.4.4",
+ "npz_sha256": "d057b0b7bd15a82828be63ff4cda4610c961f86e031fca1c601410b54a1a6cbd",
+ "script_sha256": "68ea4c7101a2c95104bbc7776cc570d85253b8e9cc816a4904416ed5e3814ad3",
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+ "torch": "2.5.1+cu121",
+ "trainer_sha256": "9c57a374be474f3140e5e50eae6f16d209e9e748252e27ca2dcf5dab8b8a7484",
+ "gpu": "NVIDIA GeForce RTX 3090"
+}

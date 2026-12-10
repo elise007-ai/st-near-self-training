@@ -1,0 +1,17 @@
+== integrity
+PASS  return MANIFEST: 1571/1571 files match
+PASS  server self-test all_ok
+PASS  identity run ok (max relative loss difference 0.0002519710951858461)
+PASS  no failed job (127 job records)
+teacher gate fundus seed 3: 0.5820 vs 0.4823 -> valid
+teacher gate mnms seed 3: 0.9619 vs 0.9101 -> valid
+teacher gate fundus seed 4: 0.5386 vs 0.4823 -> valid
+teacher gate mnms seed 4: 0.9629 vs 0.9101 -> valid
+seeds used: HEI-MED [0, 1, 2, 3, 4], vendorA [0, 1, 2, 3, 4]
+
+== confirmatory (Holm over 3)
+PASS  HEI-MED test images holding EX: 28
+ test       a       b  n  mean_a  mean_b  mean_diff  ci_lo  ci_hi      p  p_holm  supported
+H-R7a st-near st-rand 28  0.4777  0.4652     0.0125 0.0063 0.0196 0.0010  0.0020       True
+H-R7b st-near   st-mt 28  0.4777  0.4478     0.0299 0.0047 0.0627 0.0496  0.0496       True
+H-R7c st-near   st-mt 19  0.7688  0.7577     0.0111 0.0034 0.0201 0.0000  0.0000       True

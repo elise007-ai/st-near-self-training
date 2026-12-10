@@ -1,0 +1,19 @@
+{
+ "n_images": 40,
+ "pmin": 1.4770587748873233e-30,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": NaN,
+  "HE": NaN,
+  "EX": 0.43409762517323486,
+  "SE": NaN
+ },
+ "ckpt_sha256": "b74799a477f2fa2fc4e3a286137f9f97983a03b7c55715ce4aad5e306c027a18",
+ "run": "/opt/data/private/SynFoC/code_1/r5_1_out/eophtha/runs/st-near_seed2",
+ "ds": "eophtha",
+ "split": "test",
+ "tag": "st-near",
+ "dump": null,
+ "seconds": 14.4
+}

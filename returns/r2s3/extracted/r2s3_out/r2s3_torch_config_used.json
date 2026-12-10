@@ -1,0 +1,14 @@
+{
+ "prereg": "PREREG/PREREG_R2S3.md sha256 16310e6ac14dec1cf09d73eed3609eaf7cb8940a9d127bf1dcedc1569f669ee4; amendment PREREG/PREREG_R2S3_A1.md sha256 41257ecbb8726c023d48752adc274832a2e72c3c5e39272e58b3c36f35212280",
+ "note": "R1's r1_config.json with the stage 3 sizes (prereg §4): 288 px, crop 256; every other value as R1",
+ "size": 288,
+ "base": 32,
+ "batch": 8,
+ "crop": 256,
+ "amp": true,
+ "aug": {"brightness": 0.1, "contrast": 0.1},
+ "teacher": {"iters": 20000, "lr": 0.0003, "wd": 0.0001, "warmup": 500, "val_every": 1000},
+ "student": {"iters": 6000, "lr": 0.0001, "wd": 0.0001, "warmup": 0, "pseudo_share": 0.5},
+ "student_seed_offset": 100,
+ "seeds": [0, 1, 2]
+}

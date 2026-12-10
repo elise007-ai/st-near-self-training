@@ -1,0 +1,82 @@
+{
+ "name": "heimed",
+ "ds": "heimed",
+ "split": "pool",
+ "seed": 2,
+ "arms": [
+  "none",
+  "near",
+  "b2",
+  "b3"
+ ],
+ "f_star": "1/128",
+ "r_px": 8.0,
+ "side": 1024,
+ "limit": 0,
+ "n_pool": 84,
+ "n_px": 88080384,
+ "priors": [
+  0.00012911499158786235,
+  0.0006828183442159416,
+  0.002616058744970156,
+  0.0
+ ],
+ "b2_thresholds": [
+  [
+   255,
+   0
+  ],
+  [
+   255,
+   0
+  ],
+  [
+   255,
+   0
+  ],
+  [
+   null,
+   0
+  ]
+ ],
+ "b2_shares": [
+  {
+   "t_fg": 255,
+   "t_bg": 0,
+   "label_share": 0.4657375145180023,
+   "bg_share": 0.9998831146297233
+  },
+  {
+   "t_fg": 255,
+   "t_bg": 0,
+   "label_share": 0.2714153871969125,
+   "bg_share": 0.9992543238847813
+  },
+  {
+   "t_fg": 255,
+   "t_bg": 0,
+   "label_share": 0.37502782785579275,
+   "bg_share": 0.9983484933637349
+  },
+  {
+   "t_fg": null,
+   "t_bg": 0,
+   "label_share": null,
+   "bg_share": 1.0
+  }
+ ],
+ "b3_medians": [
+  0,
+  0,
+  0,
+  0
+ ],
+ "check_stems": [
+  "(00000003)",
+  "(00000060)"
+ ],
+ "teacher_dump": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/dumps/prob/teacher_seed2/heimed_pool",
+ "unc_dump": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/dumps/unc/teacher_seed2/heimed_pool",
+ "core_sha256": "d8bf07e27ac69264f37c8559780365d8508dc048a6da3939464fee15809cbd22",
+ "script_sha256": "7f1009633b2cc8d83aebd445e11444a54dcbc1b4fd48a78861c80b3836dc9377"
+}

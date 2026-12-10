@@ -1,0 +1,19 @@
+{
+ "n_images": 40,
+ "pmin": 3.3617703013855747e-29,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": NaN,
+  "HE": NaN,
+  "EX": 0.4200862017503805,
+  "SE": NaN
+ },
+ "ckpt_sha256": "080f5a495974261d4fbb4a31009fb60221944d374f6d0b5b2a7d620cd6cdb736",
+ "run": "/opt/data/private/SynFoC/code_1/r2s2_out/runs/st-none_seed0",
+ "ds": "eophtha",
+ "split": "test",
+ "tag": "st-none",
+ "dump": null,
+ "seconds": 15.5
+}

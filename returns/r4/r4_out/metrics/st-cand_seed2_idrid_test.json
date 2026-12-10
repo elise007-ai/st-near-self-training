@@ -1,0 +1,19 @@
+{
+ "n_images": 27,
+ "pmin": 1.7640951702309984e-31,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.3100296208671231,
+  "HE": 0.4218456603876856,
+  "EX": 0.7065454754297278,
+  "SE": 0.002178757279007523
+ },
+ "ckpt_sha256": "bb7e0ad746d19dca7fc5511a409dacae6da6fe5d2fcd957726c181124833cf7c",
+ "run": "/opt/data/private/SynFoC/code_1/r4_out/runs/st-cand_seed2",
+ "ds": "idrid",
+ "split": "test",
+ "tag": "st-cand",
+ "dump": null,
+ "seconds": 20.8
+}

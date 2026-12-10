@@ -1,0 +1,19 @@
+{
+ "n_images": 149,
+ "pmin": 1.4668958238290361e-37,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.2456696190718402,
+  "HE": 0.48102972741602606,
+  "EX": 0.5383996304658635,
+  "SE": 0.0013667113028916736
+ },
+ "ckpt_sha256": "7d8fb762284ab7510ae740cfdda23165775eee2a275780d73d8cfe0e56a36e88",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/heimed_st-rand_seed3",
+ "ds": "ddr",
+ "split": "valid",
+ "tag": "st-rand",
+ "dump": null,
+ "seconds": 86.6
+}

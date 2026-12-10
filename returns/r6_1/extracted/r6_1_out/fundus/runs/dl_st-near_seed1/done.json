@@ -1,0 +1,22 @@
+{
+ "mode": "student",
+ "seed": 1,
+ "torch_seed": 101,
+ "iters": 6000,
+ "ckpt": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/dumps/ckpt/dl_st-near_seed1.pt",
+ "ckpt_sha256": "35192a706350800543b600cb6038826274a396b850696b6405a8c857ce1b74e7",
+ "selected_it": 6000,
+ "best_val_score": -1.0,
+ "init_ckpt_sha256": "89101f9cc14055c18c0da25c91434207fa8fedb247e4287bcd97e9e7c15573ff",
+ "pseudo": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/dumps/pseudo/dl_idrid_near_seed1",
+ "n_pseudo_per_batch": 4,
+ "n_ddr": 383,
+ "n_idrid": 54,
+ "limit": 0,
+ "script_sha256": "9c57a374be474f3140e5e50eae6f16d209e9e748252e27ca2dcf5dab8b8a7484",
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+ "config_sha256": "3a1a5940f0cc3587bf996bfafa0659638dd12a29d77a72748ef83af54dd59b36",
+ "seconds": 1968.8,
+ "arch": "deeplab",
+ "nnpu_priors": null
+}

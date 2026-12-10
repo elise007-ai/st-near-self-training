@@ -1,0 +1,23 @@
+{
+ "r2s2_out": "/opt/data/private/SynFoC/code_1/r2s2_out",
+ "r1_out": "/opt/data/private/SynFoC/code_1/r1_out",
+ "prep_index_sha256": "00658795869962f4f6f0a98ff1e24bca850a0020f5a1cb976960cbff4893f7bb",
+ "counts": {
+  "eophtha_pool": 42,
+  "eophtha_test": 40,
+  "ddr_train": 383,
+  "ddr_test": 225
+ },
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "link": {
+  "eophtha_pool": "symlink",
+  "eophtha_test": "symlink",
+  "ddr_train": "symlink",
+  "ddr_test": "symlink"
+ },
+ "script_sha256": "adda964722c61b9558ee6d79d7a1d94d140600f525b5cc4d9d7def063db4c9c8"
+}

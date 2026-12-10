@@ -1,0 +1,19 @@
+{
+ "n_images": 40,
+ "pmin": 1.3833971677087268e-24,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": NaN,
+  "HE": NaN,
+  "EX": 0.45876817826960015,
+  "SE": NaN
+ },
+ "ckpt_sha256": "ee15e9a9be82307a52df935b9e1f36fb13f20b4b08481f5c02a2b952c55fa6f6",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/eophtha_st-mt_seed2",
+ "ds": "eophtha",
+ "split": "test",
+ "tag": "st-mt",
+ "dump": null,
+ "seconds": 15.3
+}

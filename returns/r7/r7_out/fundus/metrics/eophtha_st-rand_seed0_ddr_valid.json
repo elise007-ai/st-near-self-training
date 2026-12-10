@@ -1,0 +1,19 @@
+{
+ "n_images": 149,
+ "pmin": 5.327105666398427e-33,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.24105429230523612,
+  "HE": 0.5105064441481839,
+  "EX": 0.5175260961530304,
+  "SE": 0.0013667113028916736
+ },
+ "ckpt_sha256": "665ac65ca1732684ae14e4f7940717d7b06d70ecadb9c3f9641ff1664bcc869a",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/eophtha_st-rand_seed0",
+ "ds": "ddr",
+ "split": "valid",
+ "tag": "st-rand",
+ "dump": null,
+ "seconds": 85.3
+}

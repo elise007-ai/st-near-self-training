@@ -1,0 +1,19 @@
+{
+ "n_images": 149,
+ "pmin": 0.0,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.25087334730740857,
+  "HE": 0.48901607063507513,
+  "EX": 0.5376496475399479,
+  "SE": 0.0013667113028916736
+ },
+ "ckpt_sha256": "f65feeca2f6cf5598fae5853576feb2c82c355573f6a881f5c9a1c60262408ab",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/heimed_st-near_seed4",
+ "ds": "ddr",
+ "split": "valid",
+ "tag": "st-near",
+ "dump": null,
+ "seconds": 92.4
+}

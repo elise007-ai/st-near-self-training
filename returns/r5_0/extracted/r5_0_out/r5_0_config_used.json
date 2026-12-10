@@ -1,0 +1,23 @@
+{
+ "prereg": "PREREG/PREREG_R5.md sha256 daa7273c1a52469b256fe3543334bc420d030963b4cdb1b5f3cf56b2255a5de3",
+ "step": "F-0 (CPU gate, no training)",
+ "seeds": [0, 1, 2],
+ "n_check": 2,
+ "datasets": [
+  {"name": "idrid_train", "root": "r1", "ds": "idrid", "split": "train", "fundus": true, "side": 1024, "expected": 54,
+   "dump": "dumps/prob/teacher_seed{s}/idrid_train", "info": "teacher_seed{s}_idrid_train.json",
+   "teacher_sha256": {"0": "d6d01359ca713ece7d50e35ff39ef0da26c8fa76bc4c505eee7cebbdee7e87e3",
+                      "1": "66c7e8063f7b0658036685d869a83757f2d7fb5f7eb2349fcb182707ded6fc72",
+                      "2": "917ec3cc24a7228f7e181dcbca4a960b503779423be74f45fe8cdad0044d8616"}},
+  {"name": "eophtha_pool", "root": "s2", "ds": "eophtha", "split": "pool", "fundus": true, "side": 1024, "expected": 42,
+   "dump": "dumps/prob/teacher_seed{s}/eophtha_pool", "info": "teacher_seed{s}_eophtha_pool.json",
+   "teacher_sha256": {"0": "d6d01359ca713ece7d50e35ff39ef0da26c8fa76bc4c505eee7cebbdee7e87e3",
+                      "1": "66c7e8063f7b0658036685d869a83757f2d7fb5f7eb2349fcb182707ded6fc72",
+                      "2": "917ec3cc24a7228f7e181dcbca4a960b503779423be74f45fe8cdad0044d8616"}},
+  {"name": "vendorB_pool", "root": "s3", "ds": "mnms", "split": "pool", "fundus": false, "side": 288, "expected": 1342,
+   "dump": "dumps/prob/teacher_seed{s}/pool", "info": "teacher_seed{s}_pool.json",
+   "teacher_sha256": {"0": "f5c409a8c3f5edc1900844ef008bffd3525e15aaa3f5b38bdf6e8574c3eabcbe",
+                      "1": "193e3353aa9485a10183f25fd895914ab2f9059478e65a741d256d8b66d81b53",
+                      "2": "569fdbae4275e25cc27975a41ccc37a07c552383c924de4ef312f0bfc6039928"}}
+ ]
+}

@@ -1,0 +1,19 @@
+{
+ "n_images": 27,
+ "pmin": 0.0,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.17264648389608941,
+  "HE": 0.5526753594797789,
+  "EX": 0.6502649371259408,
+  "SE": 0.3401950049689973
+ },
+ "ckpt_sha256": "882cd43ee625e9246b5934c714a18daccbaecff16f9afac1d935b1c5ea9498da",
+ "run": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/runs/dl_st-near_seed0",
+ "ds": "idrid",
+ "split": "test",
+ "tag": "dl-st-near",
+ "dump": null,
+ "seconds": 24.1
+}

@@ -1,0 +1,54 @@
+{
+ "f_star": "1/128",
+ "considered": [
+  {
+   "f": "1/128",
+   "coverage": 0.5237101469057773,
+   "cost": 0.0245298666354828,
+   "qualifies": true
+  },
+  {
+   "f": "1/64",
+   "coverage": 0.6517125139359561,
+   "cost": 0.05531519475597613,
+   "qualifies": true
+  },
+  {
+   "f": "1/32",
+   "coverage": 0.7543448473899784,
+   "cost": 0.11517258767997125,
+   "qualifies": true
+  },
+  {
+   "f": "1/16",
+   "coverage": 0.8734120034979163,
+   "cost": 0.23252768964730022,
+   "qualifies": false
+  },
+  {
+   "f": "1/8",
+   "coverage": 0.9710690681746225,
+   "cost": 0.45115094204637246,
+   "qualifies": false
+  }
+ ],
+ "gate": {
+  "ds": "idrid_train",
+  "lesion": "EX",
+  "min_coverage": 0.4,
+  "max_cost": 0.2
+ },
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "limit": 0,
+ "n_images": {
+  "idrid_train": 54,
+  "eophtha_pool": 42,
+  "vendorB_pool": 1342
+ },
+ "script_sha256": "cf25f23fc1bb0974bbd816bf3996e1013a17b581bb9613ea5161deee81f47313",
+ "core_sha256": "9e030ac8fc2b1b6c923ab39f72950c467f84a2e88f51c7e129bf8716488844ab"
+}

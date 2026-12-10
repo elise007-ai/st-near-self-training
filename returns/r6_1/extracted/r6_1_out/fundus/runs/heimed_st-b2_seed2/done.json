@@ -1,0 +1,22 @@
+{
+ "mode": "student",
+ "seed": 2,
+ "torch_seed": 102,
+ "iters": 6000,
+ "ckpt": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/dumps/ckpt/heimed_st-b2_seed2.pt",
+ "ckpt_sha256": "6705c26920b6cf2db9d04fa24792bb9e3517ea430d3a8c9b87c226c3cd80ef60",
+ "selected_it": 6000,
+ "best_val_score": -1.0,
+ "init_ckpt_sha256": "917ec3cc24a7228f7e181dcbca4a960b503779423be74f45fe8cdad0044d8616",
+ "pseudo": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/dumps/pseudo/heimed_b2_seed2",
+ "n_pseudo_per_batch": 4,
+ "n_ddr": 383,
+ "n_idrid": 84,
+ "limit": 0,
+ "script_sha256": "9c57a374be474f3140e5e50eae6f16d209e9e748252e27ca2dcf5dab8b8a7484",
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+ "config_sha256": "3a1a5940f0cc3587bf996bfafa0659638dd12a29d77a72748ef83af54dd59b36",
+ "seconds": 1164.2,
+ "arch": "unet",
+ "nnpu_priors": null
+}

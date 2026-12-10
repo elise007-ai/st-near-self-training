@@ -1,0 +1,19 @@
+{
+ "n_images": 220,
+ "pmin": 6.450784809100979e-20,
+ "pmax": 0.9999980926513672,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.9819421775679439,
+  "HE": 0.9358539597815231,
+  "EX": 0.9497452231342194,
+  "SE": NaN
+ },
+ "ckpt_sha256": "7b0db6cb7be2cb676edc27421e8d4a6161e19fbedce4ef47adb8ffd3789a2628",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/mnms/runs/st-near64_seed1",
+ "ds": "mnms",
+ "split": "source_val",
+ "tag": "st-near64",
+ "dump": null,
+ "seconds": 11.0
+}

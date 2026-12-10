@@ -1,0 +1,46 @@
+{
+ "prereg": "PREREG/PREREG_R2S3.md sha256 16310e6ac14dec1cf09d73eed3609eaf7cb8940a9d127bf1dcedc1569f669ee4; amendment PREREG/PREREG_R2S3_A1.md sha256 41257ecbb8726c023d48752adc274832a2e72c3c5e39272e58b3c36f35212280",
+ "step": "S3-1 (teachers, students, scores)",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "arms": [
+  "none",
+  "posonly"
+ ],
+ "roles": [
+  "source_train",
+  "source_val",
+  "source_test",
+  "pool",
+  "target_test"
+ ],
+ "pins": {
+  "r1_core.py": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+  "r1_torch_s3.py": "2ed322746fa2b8b3e0d7270f980268892076ded7fbf032c37741a01476cc60ab",
+  "r4_core.py": "c8fcdd558e50b165bae85e91945068b6c37e39dfb622655d2a16f6ad19bbc1b1",
+  "metric_family.py": "84411d3836638ee11d3b7ea8bc18cd2e568a39c99c97deba1d43758f05c22c5c",
+  "pack_s62h.py": "53797a8479494cb13d08a9a662461c4585e73be46bc442181dfe3ed75a1dc74f",
+  "r2s3_torch_config.json": "cc024c781464fa5007ea6b041f7b45233947f1f73689b2be05f52d6919d3a251",
+  "mnms_files_a1.csv": "310da8b55d488510f180dd064eb92e0e6b0e24512843e77d633d0b4537c2447f",
+  "mnms_data_manifest.csv": "02239af1194278a7df39ad74fe66a953dd7af11303cac4dcbaf68a9958532865"
+ },
+ "expected_slices": {
+  "source_train": 1890,
+  "source_val": 215,
+  "source_test": 538,
+  "pool": 1342,
+  "target_test": 325
+ },
+ "expected_cases": {
+  "source_train": 140,
+  "source_val": 16,
+  "source_test": 39,
+  "pool": 100,
+  "target_test": 25
+ },
+ "n_check": 2,
+ "delta": 0.01
+}

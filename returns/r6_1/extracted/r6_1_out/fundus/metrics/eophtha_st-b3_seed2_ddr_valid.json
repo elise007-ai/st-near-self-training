@@ -1,0 +1,19 @@
+{
+ "n_images": 149,
+ "pmin": 1.0594214835814854e-32,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.24349806842690186,
+  "HE": 0.4579966189281893,
+  "EX": 0.5257847128469764,
+  "SE": 0.0013667113028916736
+ },
+ "ckpt_sha256": "ca75882092eba3ba1be59271d3d88d128e8df168a1a308be4b7e08a3090b9285",
+ "run": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/runs/eophtha_st-b3_seed2",
+ "ds": "ddr",
+ "split": "valid",
+ "tag": "st-b3",
+ "dump": null,
+ "seconds": 81.9
+}

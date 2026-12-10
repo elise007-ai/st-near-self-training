@@ -1,0 +1,19 @@
+{
+ "prereg": "PREREG/PREREG_R2S1.md sha256 fc47f9f8953127cad8c53862dbf98bea9545cba7b9f4b890d995b6865efad275",
+ "seeds": [0, 1, 2],
+ "teacher_sha256": {
+  "0": "d6d01359ca713ece7d50e35ff39ef0da26c8fa76bc4c505eee7cebbdee7e87e3",
+  "1": "66c7e8063f7b0658036685d869a83757f2d7fb5f7eb2349fcb182707ded6fc72",
+  "2": "917ec3cc24a7228f7e181dcbca4a960b503779423be74f45fe8cdad0044d8616"
+ },
+ "pins": {
+  "r1_core.py": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+  "r1_torch.py": "4c90f652b3349403eac1163bcab9bb8559009e2442ef2a845ad0fd1e87f9745f",
+  "r1_config.json": "3a1a5940f0cc3587bf996bfafa0659638dd12a29d77a72748ef83af54dd59b36",
+  "pack_s62h.py": "53797a8479494cb13d08a9a662461c4585e73be46bc442181dfe3ed75a1dc74f"
+ },
+ "arms": ["band", "acp", "band25"],
+ "band_lo": {"band": 0.1, "acp": 0.1, "band25": 0.25},
+ "min_n": 50,
+ "expected_test_images": {"idrid": 27, "ddr": 225}
+}

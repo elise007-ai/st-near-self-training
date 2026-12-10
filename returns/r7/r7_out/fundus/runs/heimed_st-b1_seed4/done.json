@@ -1,0 +1,29 @@
+{
+ "mode": "student",
+ "seed": 4,
+ "torch_seed": 104,
+ "iters": 6000,
+ "ckpt": "/opt/data/private/SynFoC/code_1/r7_out/fundus/dumps/ckpt/heimed_st-b1_seed4.pt",
+ "ckpt_sha256": "d99fb14edede1877261d8e1de202a0a1a9993e2176639bb5b5020163ff133877",
+ "selected_it": 6000,
+ "best_val_score": -1.0,
+ "init_ckpt_sha256": "12c336b08843083a88374ecd4f98732da0f0ef752f2b4204b56c3894b5fbec1c",
+ "pseudo": "/opt/data/private/SynFoC/code_1/r7_out/fundus/dumps/pseudo/heimed_none_seed4",
+ "n_pseudo_per_batch": 4,
+ "n_ddr": 383,
+ "n_idrid": 84,
+ "limit": 0,
+ "script_sha256": "30f2bcef7bf63e3a588607c119066ae5197843b4a30dedb59e54712d72b32e34",
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+ "config_sha256": "3a1a5940f0cc3587bf996bfafa0659638dd12a29d77a72748ef83af54dd59b36",
+ "seconds": 1495.7,
+ "arch": "unet",
+ "nnpu_priors": [
+  0.0001786699927265014,
+  0.0008661413504407297,
+  0.0024250575919556464,
+  0.0
+ ],
+ "mt": false,
+ "mt_settings": null
+}

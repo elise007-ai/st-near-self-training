@@ -1,0 +1,81 @@
+{
+ "name": "eophtha",
+ "ds": "eophtha",
+ "split": "pool",
+ "seed": 2,
+ "arms": [
+  "none",
+  "b2",
+  "b3"
+ ],
+ "f_star": "1/128",
+ "r_px": 8.0,
+ "side": 1024,
+ "limit": 0,
+ "n_pool": 42,
+ "n_px": 44040192,
+ "priors": [
+  0.00016377891590392668,
+  0.002363791496925105,
+  0.0011786793905591208,
+  0.0
+ ],
+ "b2_thresholds": [
+  [
+   255,
+   0
+  ],
+  [
+   255,
+   0
+  ],
+  [
+   255,
+   0
+  ],
+  [
+   null,
+   0
+  ]
+ ],
+ "b2_shares": [
+  {
+   "t_fg": 255,
+   "t_bg": 0,
+   "label_share": 0.4869102617947641,
+   "bg_share": 0.9998655328183156
+  },
+  {
+   "t_fg": 255,
+   "t_bg": 0,
+   "label_share": 0.2915591292813589,
+   "bg_share": 0.9764091791857618
+  },
+  {
+   "t_fg": 255,
+   "t_bg": 0,
+   "label_share": 0.40370320313555885,
+   "bg_share": 0.9994190059065345
+  },
+  {
+   "t_fg": null,
+   "t_bg": 0,
+   "label_share": null,
+   "bg_share": 1.0
+  }
+ ],
+ "b3_medians": [
+  0,
+  0,
+  0,
+  0
+ ],
+ "check_stems": [
+  "c0002422",
+  "c0003164"
+ ],
+ "teacher_dump": "/opt/data/private/SynFoC/code_1/r2s2_out/dumps/prob/teacher_seed2/eophtha_pool",
+ "unc_dump": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/dumps/unc/teacher_seed2/eophtha_pool",
+ "core_sha256": "d8bf07e27ac69264f37c8559780365d8508dc048a6da3939464fee15809cbd22",
+ "script_sha256": "7f1009633b2cc8d83aebd445e11444a54dcbc1b4fd48a78861c80b3836dc9377"
+}

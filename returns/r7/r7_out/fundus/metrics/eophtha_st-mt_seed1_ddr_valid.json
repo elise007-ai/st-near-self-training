@@ -1,0 +1,19 @@
+{
+ "n_images": 149,
+ "pmin": 3.771801764556917e-30,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.2550978867619048,
+  "HE": 0.5108679487256711,
+  "EX": 0.5546628513938654,
+  "SE": 0.0013667113028916736
+ },
+ "ckpt_sha256": "e28de5568d154c529a255d9ea614c010ff583169df2fab5f427f75fb9394cbdb",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/eophtha_st-mt_seed1",
+ "ds": "ddr",
+ "split": "valid",
+ "tag": "st-mt",
+ "dump": null,
+ "seconds": 91.9
+}

@@ -1,0 +1,49 @@
+{
+ "result": "PASS",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "limit": 0,
+ "per_seed": {
+  "0": {
+   "none": {
+    "n_images": 54,
+    "n_mismatch": 0,
+    "first": []
+   },
+   "oracle": {
+    "n_images": 54,
+    "n_mismatch": 0,
+    "first": []
+   }
+  },
+  "1": {
+   "none": {
+    "n_images": 54,
+    "n_mismatch": 0,
+    "first": []
+   },
+   "oracle": {
+    "n_images": 54,
+    "n_mismatch": 0,
+    "first": []
+   }
+  },
+  "2": {
+   "none": {
+    "n_images": 54,
+    "n_mismatch": 0,
+    "first": []
+   },
+   "oracle": {
+    "n_images": 54,
+    "n_mismatch": 0,
+    "first": []
+   }
+  }
+ },
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+ "script_sha256": "3158db675ac6fba8d74261ce29b245f5e9cfb8258482556eba68deef4a132343"
+}

@@ -1,0 +1,9 @@
+vendor,folder,case,n_slices,role
+vendorA,train,0,1030,source_val
+vendorA,test,0,274,source_test
+vendorB,train,0,1342,pool
+vendorB,test,1,325,target_test
+vendorC,train,0,525,source_train
+vendorC,test,0,129,source_test
+vendorD,train,0,550,source_train
+vendorD,test,0,135,source_test

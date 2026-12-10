@@ -1,0 +1,19 @@
+{
+ "n_images": 27,
+ "pmin": 1.1950728376788125e-23,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.38799579210107504,
+  "HE": 0.5960812393326486,
+  "EX": 0.8452408326200538,
+  "SE": 0.002178757279007523
+ },
+ "ckpt_sha256": "84064d3aab4ae7f042e499b0710e46d708017bbd72fc235d3e8e18a9458f8843",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/idrid_st-gt_seed0",
+ "ds": "idrid",
+ "split": "test",
+ "tag": "st-gt",
+ "dump": null,
+ "seconds": 21.2
+}

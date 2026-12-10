@@ -1,0 +1,32 @@
+﻿images holding EX: 28; seeds per arm: {'teacher': 5, 'st-none': 5, 'st-near': 5, 'st-rand': 5, 'st-mt': 5, 'st-b1': 5, 'st-b2': 5, 'st-b3': 5}; band and band01 bounds equal (exact)
+
+mean per-image AP (lo / hi bounds where they differ)
+teacher  exact 0.4480  band 0.4042  band01 0.3802  tie_top 0.4291-0.4297  hist 0.3818-0.3835
+st-none  exact 0.4648  band 0.4071  band01 0.3884  tie_top 0.4303-0.4316  hist 0.3706-0.3725
+st-near  exact 0.4777  band 0.4259  band01 0.4098  tie_top 0.4267-0.4284  hist 0.3726-0.3749
+st-rand  exact 0.4652  band 0.4059  band01 0.3879  tie_top 0.4306-0.4319  hist 0.3695-0.3714
+st-mt    exact 0.4478  band 0.3910  band01 0.3690  tie_top 0.4341-0.4343  hist 0.3736-0.3747
+st-b1    exact 0.4222  band 0.3643  band01 0.3387  tie_top 0.4215-0.4216  hist 0.3603-0.3613
+st-b2    exact 0.4626  band 0.3813  band01 0.3599  tie_top 0.4354-0.4359  hist 0.3527-0.3537
+st-b3    exact 0.4684  band 0.3939  band01 0.3727  tie_top 0.4361-0.4370  hist 0.3602-0.3616
+
+st-near minus arm: mean [95 % CI]; for tie_top and hist the lower-bound and upper-bound versions
+teacher  exact +0.0297 [+0.0140, +0.0495] | band +0.0217 [+0.0066, +0.0409] | band01 +0.0296 [+0.0142, +0.0491] | tie_top_lo -0.0024 [-0.0214, +0.0191] | tie_top_hi -0.0014 [-0.0205, +0.0202] | hist_lo -0.0091 [-0.0255, +0.0096] | hist_hi -0.0086 [-0.0250, +0.0108]
+st-none  exact +0.0129 [+0.0072, +0.0195] | band +0.0188 [+0.0137, +0.0242] | band01 +0.0214 [+0.0164, +0.0268] | tie_top_lo -0.0036 [-0.0130, +0.0063] | tie_top_hi -0.0033 [-0.0125, +0.0067] | hist_lo +0.0020 [-0.0054, +0.0094] | hist_hi +0.0024 [-0.0049, +0.0098]
+st-rand  exact +0.0125 [+0.0063, +0.0196] | band +0.0200 [+0.0145, +0.0256] | band01 +0.0219 [+0.0163, +0.0278] | tie_top_lo -0.0038 [-0.0133, +0.0066] | tie_top_hi -0.0036 [-0.0129, +0.0067] | hist_lo +0.0032 [-0.0046, +0.0111] | hist_hi +0.0036 [-0.0042, +0.0114]
+st-mt    exact +0.0299 [+0.0047, +0.0627] | band +0.0350 [+0.0106, +0.0657] | band01 +0.0408 [+0.0163, +0.0705] | tie_top_lo -0.0073 [-0.0298, +0.0237] | tie_top_hi -0.0059 [-0.0286, +0.0256] | hist_lo -0.0010 [-0.0222, +0.0275] | hist_hi +0.0003 [-0.0213, +0.0297]
+st-b1    exact +0.0555 [+0.0278, +0.0868] | band +0.0616 [+0.0314, +0.0948] | band01 +0.0711 [+0.0407, +0.1053] | tie_top_lo +0.0052 [-0.0192, +0.0318] | tie_top_hi +0.0068 [-0.0176, +0.0336] | hist_lo +0.0124 [-0.0124, +0.0405] | hist_hi +0.0137 [-0.0116, +0.0419]
+st-b2    exact +0.0150 [+0.0069, +0.0228] | band +0.0447 [+0.0330, +0.0556] | band01 +0.0499 [+0.0371, +0.0622] | tie_top_lo -0.0087 [-0.0194, +0.0019] | tie_top_hi -0.0075 [-0.0183, +0.0031] | hist_lo +0.0199 [+0.0076, +0.0320] | hist_hi +0.0212 [+0.0088, +0.0333]
+st-b3    exact +0.0093 [+0.0017, +0.0175] | band +0.0320 [+0.0221, +0.0421] | band01 +0.0371 [+0.0262, +0.0483] | tie_top_lo -0.0093 [-0.0185, +0.0009] | tie_top_hi -0.0086 [-0.0179, +0.0012] | hist_lo +0.0125 [+0.0022, +0.0231] | hist_hi +0.0134 [+0.0031, +0.0237]
+
+per arm, mean over images and seeds: EX share with p >= 0.999 | EX share with p < 0.001 | other pixels with p >= 0.999 per EX pixel (lower-upper)
+teacher  0.1914 | 0.4324 | 0.0547-0.1011
+st-none  0.2773 | 0.4563 | 0.1091-0.1114
+st-near  0.3259 | 0.4072 | 0.1785-0.1832
+st-rand  0.2769 | 0.4585 | 0.1079-0.1105
+st-mt    0.1630 | 0.4443 | 0.0416-0.1287
+st-b1    0.0259 | 0.4437 | 0.0025-0.1063
+st-b2    0.2358 | 0.5110 | 0.0743-0.0753
+st-b3    0.2537 | 0.4863 | 0.0915-0.0934
+
+written D:\njust_thesis\TABLES\ch_selftraining_band_ap.csv

@@ -1,0 +1,19 @@
+{
+ "n_images": 85,
+ "pmin": 0.0,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": NaN,
+  "HE": NaN,
+  "EX": 0.4319850534712593,
+  "SE": NaN
+ },
+ "ckpt_sha256": "f65feeca2f6cf5598fae5853576feb2c82c355573f6a881f5c9a1c60262408ab",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/heimed_st-near_seed4",
+ "ds": "heimed",
+ "split": "test",
+ "tag": "st-near",
+ "dump": "/opt/data/private/SynFoC/code_1/r7_out/fundus/dumps/prob/heimed_st-near_seed4/heimed_test",
+ "seconds": 31.0
+}

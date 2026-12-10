@@ -1,0 +1,19 @@
+{
+ "n_images": 220,
+ "pmin": 5.073935700170046e-19,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.9826679596655168,
+  "HE": 0.935743934415827,
+  "EX": 0.9452746057615707,
+  "SE": NaN
+ },
+ "ckpt_sha256": "092958b497085660ac8301ceb2ea98a8d878ce6613becbbabb91339e7aca70ed",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/mnms/runs/st-rand_seed3",
+ "ds": "mnms",
+ "split": "source_val",
+ "tag": "st-rand",
+ "dump": null,
+ "seconds": 11.1
+}

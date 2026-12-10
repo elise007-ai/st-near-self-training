@@ -1,0 +1,19 @@
+{
+ "n_images": 149,
+ "pmin": 0.0,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.25683902895387106,
+  "HE": 0.5289042626467457,
+  "EX": 0.555123659692245,
+  "SE": 0.005051981105512926
+ },
+ "ckpt_sha256": "c56b9f3896dd0dd3821b123ab11fdc4ab3934a5d4653eace3f01b19679d12483",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/idrid_st-gt_seed2",
+ "ds": "ddr",
+ "split": "valid",
+ "tag": "st-gt",
+ "dump": null,
+ "seconds": 92.1
+}

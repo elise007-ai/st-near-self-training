@@ -1,0 +1,19 @@
+{
+ "n_images": 40,
+ "pmin": 4.190093106797024e-32,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": NaN,
+  "HE": NaN,
+  "EX": 0.40789116065533926,
+  "SE": NaN
+ },
+ "ckpt_sha256": "42acca73b613f08cd6bcddf9a3fb92d5a452622f7f98edc0983034f328410d24",
+ "run": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/runs/eophtha_st-b3_seed1",
+ "ds": "eophtha",
+ "split": "test",
+ "tag": "st-b3",
+ "dump": null,
+ "seconds": 13.6
+}

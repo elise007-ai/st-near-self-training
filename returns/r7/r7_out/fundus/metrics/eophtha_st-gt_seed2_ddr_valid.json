@@ -1,0 +1,19 @@
+{
+ "n_images": 149,
+ "pmin": 9.536607933475374e-31,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.24060583329843382,
+  "HE": 0.36085180759289087,
+  "EX": 0.583480499200143,
+  "SE": 0.0013667113028916736
+ },
+ "ckpt_sha256": "170223fd32db10e883c9df27654ecc58bdac2c7e62849ccf4904c256e921e981",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/eophtha_st-gt_seed2",
+ "ds": "ddr",
+ "split": "valid",
+ "tag": "st-gt",
+ "dump": null,
+ "seconds": 86.1
+}

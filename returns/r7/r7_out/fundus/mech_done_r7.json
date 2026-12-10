@@ -1,0 +1,32 @@
+{
+ "seeds_old": [
+  0,
+  1,
+  2
+ ],
+ "seeds_new": [
+  3,
+  4
+ ],
+ "arms": [
+  "teacher",
+  "st-none",
+  "st-near",
+  "st-rand"
+ ],
+ "regions": [
+  "ex_small",
+  "ex_large",
+  "bg_near",
+  "bg_far"
+ ],
+ "small_max_px": 64,
+ "near_px": 8.0,
+ "n_images": 85,
+ "n_with_ex": 28,
+ "n_rows": 6800,
+ "limit": 0,
+ "csv_sha256": "d23e51f5257070e8907fe15f54bc6c463693934cf52e50250e3f36b4b7ff356e",
+ "script_sha256": "a244b686cf2225059838944c0eef981475d70bd89a08183d10258fa828fe1077",
+ "core_sha256": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351"
+}

@@ -1,0 +1,30 @@
+{
+ "name": "idrid",
+ "ds": "idrid",
+ "split": "train",
+ "seed": 2,
+ "arms": [
+  "rand",
+  "near64",
+  "near32"
+ ],
+ "f_star": "1/128",
+ "r_star": 8.0,
+ "r_radius_arms": {
+  "near64": 16.0,
+  "near32": 32.0
+ },
+ "side": 1024,
+ "limit": 0,
+ "n_pool": 54,
+ "rand_shortfall_total": 0,
+ "rand_seed_rule": "sha256(\"12345:pool:seed:stem:channel\")[:8] big-endian unsigned -> numpy default_rng; rng.choice(candidates, k, replace=False)",
+ "numpy_version": "2.4.4",
+ "check_stems": [
+  "idrid_01",
+  "idrid_02"
+ ],
+ "teacher_dump": "/opt/data/private/SynFoC/code_1/r1_out/dumps/prob/teacher_seed2/idrid_train",
+ "core_sha256": "e4d7ffceb7c07a505eb2038cc52a5d9ff4ea6f329f7ca5e526106f1bf9bc9ec8",
+ "script_sha256": "91f18fe538dc85c24e91f73d35dc6f4ee707b8b96f93d302e7d9c6de5665acbf"
+}

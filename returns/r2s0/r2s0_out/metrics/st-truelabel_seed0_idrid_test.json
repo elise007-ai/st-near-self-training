@@ -1,0 +1,19 @@
+{
+ "n_images": 27,
+ "pmin": 1.6334709261583546e-23,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.38661676510285314,
+  "HE": 0.5945194212643692,
+  "EX": 0.8477506822001566,
+  "SE": 0.002178757279007523
+ },
+ "ckpt_sha256": "79de5aa02796ceab6e3d443703bacd34d830da3172d346601d5de8e7aef8da7d",
+ "run": "/opt/data/private/SynFoC/code_1/r2s0_out/runs/st-truelabel_seed0",
+ "ds": "idrid",
+ "split": "test",
+ "tag": "st-truelabel",
+ "dump": null,
+ "seconds": 19.9
+}

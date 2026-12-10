@@ -1,0 +1,165 @@
+﻿== 1. manifests
+PASS return MANIFEST 129/129
+PASS package MANIFEST equals the shipped one
+PASS config used equals the shipped r2s1_config.json
+
+== 2. integrity
+PASS G0: R1 none pseudo-labels reproduced for seeds [0, 1, 2] on 54 pool images
+PASS runs present: 9 of 9 expected, extra []
+PASS all 9 students initialised from their pinned own-seed R1 teacher []
+PASS no run used --limit
+PASS 18 inference outputs (expected 18)
+PASS probabilities in [0, 1] in every inference
+PASS every inference used its run's checkpoint []
+PASS image counts 27 (IDRiD test) and 225 (DDR test)
+
+== 3. refit of the promotion selector and recomputation of the check pseudo-labels
+PASS MA: 677 candidates (203 true), confident precision 0.682, tau 0.55, promoted 1 at precision 1.000
+PASS HE: 962 candidates (217 true), confident precision 0.653, A2-S1: no grid value meets the precision rule
+PASS EX: 660 candidates (229 true), confident precision 0.704, tau 0.7, promoted 4 at precision 0.750
+PASS SE: 0 candidates (0 true), confident precision nan, A2-S1: 0 true, 0 false candidates (min 50)
+max |coef diff| 3.89e-16
+PASS check pseudo-labels recomputed byte for byte: 30/30
+A2-S1: selector not fitted for ['HE']; st-acp equals st-band there, its hypotheses are not testable
+
+== 4. comparators
+PASS 24/24 R1 comparator files match the R1 MANIFEST []
+PASS 12/12 stage 0 comparator files match the stage 0 MANIFEST []
+
+== 5. confirmatory (per-image AP, IDRiD test, images holding the lesion, seed mean per image)
+ test lesion       a       b  testable  n  n_nonzero  mean_a  mean_b  mean_diff  median_diff   ci_lo  ci_hi      p  p_holm  supported
+H-S1a     EX st-band st-none      True 27         27  0.6757  0.6727     0.0030       0.0025  0.0016 0.0043 0.0001  0.0003       True
+H-S1a     HE st-band st-none      True 27         27  0.4526  0.4525     0.0001       0.0010 -0.0017 0.0021 0.4764  0.9529      False
+H-S1b     EX  st-acp st-band      True 27         27  0.6767  0.6757     0.0010       0.0004 -0.0002 0.0029 0.0812  0.2435      False
+H-S1b     HE  st-acp st-band     False 27         27  0.4533  0.4526     0.0007      -0.0004 -0.0008 0.0021 0.3308     NaN      False
+H-S1c     EX  st-acp teacher      True 27         27  0.6767  0.6875    -0.0107      -0.0122 -0.0215 0.0041 0.9993  0.9993      False
+H-S1c     HE  st-acp teacher     False 27         27  0.4533  0.4601    -0.0069      -0.0116 -0.0168 0.0047 0.9634     NaN      False
+H-S1a EX: SUPPORTED
+H-S1a HE: NOT supported
+H-S1b EX: NOT supported
+H-S1b HE: not testable (A2-S1)
+H-S1c EX: NOT supported
+H-S1c HE: not testable (A2-S1)
+
+Carry-forward (�5): st-band goes to stages 2 and 3 (H-S1b for [], H-S1a for ['EX']).
+H-S1c (beats the teacher): no lesion type
+
+== 6. descriptive
+mean per-image AP per arm (teacher and st-none from R1, st-recall_oracle from stage 0)
+arm           teacher  st-none  st-band  st-band25  st-acp  st-recall_oracle
+ds    lesion                                                                
+ddr   EX       0.6174   0.5961   0.5961     0.5953  0.5970            0.5996
+      HE       0.4615   0.4453   0.4465     0.4459  0.4451            0.4485
+      MA       0.3574   0.3201   0.3192     0.3205  0.3209            0.3213
+idrid EX       0.6875   0.6727   0.6757     0.6731  0.6767            0.7001
+      HE       0.4601   0.4525   0.4526     0.4521  0.4533            0.4661
+      MA       0.3453   0.3177   0.3203     0.3184  0.3200            0.3383
+
+paired differences, descriptive, unadjusted
+   ds         a                b lesion   n  mean_diff   ci_lo   ci_hi  p_greater_unadjusted
+idrid   st-band          teacher     MA  27    -0.0250 -0.0300 -0.0198                1.0000
+idrid   st-band          teacher     HE  27    -0.0075 -0.0178  0.0041                0.9654
+idrid   st-band          teacher     EX  27    -0.0117 -0.0217  0.0013                0.9994
+idrid   st-band          st-none     MA  27     0.0026  0.0015  0.0038                0.0000
+idrid   st-band          st-none     HE  27     0.0001 -0.0017  0.0021                0.4764
+idrid   st-band          st-none     EX  27     0.0030  0.0016  0.0043                0.0001
+idrid   st-band st-recall_oracle     MA  27    -0.0180 -0.0211 -0.0151                1.0000
+idrid   st-band st-recall_oracle     HE  27    -0.0135 -0.0169 -0.0103                1.0000
+idrid   st-band st-recall_oracle     EX  27    -0.0243 -0.0285 -0.0202                1.0000
+idrid    st-acp          teacher     MA  27    -0.0253 -0.0304 -0.0201                1.0000
+idrid    st-acp          teacher     HE  27    -0.0069 -0.0168  0.0047                0.9634
+idrid    st-acp          teacher     EX  27    -0.0107 -0.0215  0.0041                0.9993
+idrid    st-acp          st-none     MA  27     0.0023  0.0013  0.0034                0.0000
+idrid    st-acp          st-none     HE  27     0.0008 -0.0010  0.0026                0.2810
+idrid    st-acp          st-none     EX  27     0.0040  0.0025  0.0058                0.0000
+idrid    st-acp          st-band     MA  27    -0.0003 -0.0011  0.0005                0.8132
+idrid    st-acp          st-band     HE  27     0.0007 -0.0008  0.0021                0.3308
+idrid    st-acp          st-band     EX  27     0.0010 -0.0002  0.0029                0.0812
+idrid    st-acp st-recall_oracle     MA  27    -0.0183 -0.0218 -0.0151                1.0000
+idrid    st-acp st-recall_oracle     HE  27    -0.0129 -0.0166 -0.0096                1.0000
+idrid    st-acp st-recall_oracle     EX  27    -0.0233 -0.0277 -0.0190                1.0000
+idrid st-band25          teacher     MA  27    -0.0269 -0.0322 -0.0214                1.0000
+idrid st-band25          teacher     HE  27    -0.0080 -0.0175  0.0028                0.9754
+idrid st-band25          teacher     EX  27    -0.0144 -0.0250 -0.0002                0.9997
+idrid st-band25          st-none     MA  27     0.0007 -0.0002  0.0017                0.0502
+idrid st-band25          st-none     HE  27    -0.0003 -0.0020  0.0018                0.8989
+idrid st-band25          st-none     EX  27     0.0003 -0.0008  0.0014                0.2652
+idrid st-band25          st-band     MA  27    -0.0019 -0.0029 -0.0010                0.9998
+idrid st-band25          st-band     HE  27    -0.0004 -0.0022  0.0016                0.6071
+idrid st-band25          st-band     EX  27    -0.0027 -0.0039 -0.0013                1.0000
+idrid st-band25 st-recall_oracle     MA  27    -0.0199 -0.0231 -0.0169                1.0000
+idrid st-band25 st-recall_oracle     HE  27    -0.0140 -0.0169 -0.0111                1.0000
+idrid st-band25 st-recall_oracle     EX  27    -0.0270 -0.0317 -0.0223                1.0000
+  ddr   st-band          teacher     MA 124    -0.0382 -0.0473 -0.0298                1.0000
+  ddr   st-band          teacher     HE 194    -0.0150 -0.0212 -0.0088                1.0000
+  ddr   st-band          teacher     EX 171    -0.0213 -0.0266 -0.0157                1.0000
+  ddr   st-band          st-none     MA 124    -0.0009 -0.0020  0.0002                0.9793
+  ddr   st-band          st-none     HE 194     0.0012 -0.0003  0.0028                0.5084
+  ddr   st-band          st-none     EX 171    -0.0001 -0.0014  0.0013                0.4007
+  ddr   st-band st-recall_oracle     MA 124    -0.0020 -0.0044 -0.0001                0.9097
+  ddr   st-band st-recall_oracle     HE 194    -0.0020 -0.0042  0.0002                0.9994
+  ddr   st-band st-recall_oracle     EX 171    -0.0036 -0.0061 -0.0009                1.0000
+  ddr    st-acp          teacher     MA 124    -0.0365 -0.0454 -0.0278                1.0000
+  ddr    st-acp          teacher     HE 194    -0.0163 -0.0225 -0.0102                1.0000
+  ddr    st-acp          teacher     EX 171    -0.0204 -0.0257 -0.0146                1.0000
+  ddr    st-acp          st-none     MA 124     0.0008 -0.0007  0.0024                0.4278
+  ddr    st-acp          st-none     HE 194    -0.0001 -0.0015  0.0013                0.8599
+  ddr    st-acp          st-none     EX 171     0.0009 -0.0005  0.0022                0.0634
+  ddr    st-acp          st-band     MA 124     0.0017  0.0006  0.0031                0.0017
+  ddr    st-acp          st-band     HE 194    -0.0013 -0.0027 -0.0000                0.9148
+  ddr    st-acp          st-band     EX 171     0.0009 -0.0004  0.0024                0.0163
+  ddr    st-acp st-recall_oracle     MA 124    -0.0004 -0.0022  0.0015                0.6963
+  ddr    st-acp st-recall_oracle     HE 194    -0.0034 -0.0053 -0.0015                1.0000
+  ddr    st-acp st-recall_oracle     EX 171    -0.0027 -0.0051  0.0001                0.9999
+  ddr st-band25          teacher     MA 124    -0.0369 -0.0457 -0.0287                1.0000
+  ddr st-band25          teacher     HE 194    -0.0156 -0.0221 -0.0091                1.0000
+  ddr st-band25          teacher     EX 171    -0.0221 -0.0274 -0.0165                1.0000
+  ddr st-band25          st-none     MA 124     0.0004 -0.0008  0.0018                0.2665
+  ddr st-band25          st-none     HE 194     0.0006 -0.0007  0.0020                0.4728
+  ddr st-band25          st-none     EX 171    -0.0009 -0.0019  0.0002                0.9980
+  ddr st-band25          st-band     MA 124     0.0013  0.0001  0.0026                0.0373
+  ddr st-band25          st-band     HE 194    -0.0006 -0.0018  0.0007                0.6865
+  ddr st-band25          st-band     EX 171    -0.0008 -0.0019  0.0004                0.9993
+  ddr st-band25 st-recall_oracle     MA 124    -0.0008 -0.0029  0.0013                0.6477
+  ddr st-band25 st-recall_oracle     HE 194    -0.0027 -0.0049 -0.0005                0.9991
+  ddr st-band25 st-recall_oracle     EX 171    -0.0044 -0.0068 -0.0016                1.0000
+
+gap closed on IDRiD test: (arm - st-none) / (st-recall_oracle - st-none), case bootstrap
+      arm lesion  gap_closed   ci_lo  ci_hi  oracle_minus_none
+  st-band     EX      0.1096  0.0663 0.1481             0.0273
+  st-band     HE      0.0091 -0.1354 0.1386             0.0137
+  st-band     MA      0.1261  0.0813 0.1743             0.0206
+   st-acp     EX      0.1459  0.1011 0.1981             0.0273
+   st-acp     HE      0.0593 -0.0817 0.1874             0.0137
+   st-acp     MA      0.1113  0.0628 0.1645             0.0206
+st-band25     EX      0.0117 -0.0317 0.0486             0.0273
+st-band25     HE     -0.0230 -0.1661 0.1104             0.0137
+st-band25     MA      0.0330 -0.0096 0.0764             0.0206
+
+pseudo-label quality on the IDRiD pool, seeds pooled
+lesion    arm  true_label_share  true_ignore_share  true_background_share  label_pixel_precision  false_label  false_ignore
+    EX    acp            0.5412             0.0361                 0.4227                 0.8442       169364         50334
+    EX   band            0.5412             0.0361                 0.4227                 0.8442       169362         50336
+    EX band25            0.5412             0.0178                 0.4410                 0.8442       169362         23363
+    EX   none            0.5412             0.0000                 0.4588                 0.8442       169362             0
+    HE    acp            0.4394             0.0312                 0.5294                 0.7163       362847         95471
+    HE   band            0.4394             0.0312                 0.5294                 0.7163       362847         95471
+    HE band25            0.4394             0.0154                 0.5452                 0.7163       362847         44514
+    HE   none            0.4394             0.0000                 0.5606                 0.7163       362847             0
+    MA    acp            0.2888             0.0318                 0.6794                 0.5850        46273         12504
+    MA   band            0.2888             0.0318                 0.6794                 0.5850        46273         12504
+    MA band25            0.2888             0.0159                 0.6952                 0.5850        46273          5869
+    MA   none            0.2888             0.0000                 0.7112                 0.5850        46273             0
+    SE    acp            0.0000             0.0000                 1.0000                    NaN            0             0
+    SE   band            0.0000             0.0000                 1.0000                    NaN            0             0
+    SE band25            0.0000             0.0000                 1.0000                    NaN            0             0
+    SE   none            0.0000             0.0000                 1.0000                    NaN            0             0
+
+promoted sub-threshold candidates: precision on the IDRiD pool (labels read here only) against DDR valid
+lesion  fitted    tau  pool_candidates  pool_true  pool_promoted  pool_promoted_precision  ddr_valid_promoted_precision  ddr_valid_confident_precision
+    MA    True 0.5500              478        219              0                      NaN                        1.0000                         0.6823
+    HE   False    NaN                0          0              0                      NaN                           NaN                         0.6533
+    EX    True 0.7000             1245        829              2                   1.0000                        0.7500                         0.7036
+    SE   False    NaN                0          0              0                      NaN                           NaN                            NaN
+
+RESULT: PASS

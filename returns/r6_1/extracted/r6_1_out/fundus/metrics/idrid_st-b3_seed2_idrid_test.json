@@ -1,0 +1,19 @@
+{
+ "n_images": 27,
+ "pmin": 4.8430893875347414e-30,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.24174372967922703,
+  "HE": 0.394550760291293,
+  "EX": 0.6722401406124463,
+  "SE": 0.002178757279007523
+ },
+ "ckpt_sha256": "01fe784d3ff101d44a655b89501467f774964bc17fcedd489caea80f78dd4201",
+ "run": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/runs/idrid_st-b3_seed2",
+ "ds": "idrid",
+ "split": "test",
+ "tag": "st-b3",
+ "dump": null,
+ "seconds": 19.1
+}

@@ -1,0 +1,75 @@
+{
+ "prereg": "PREREG/PREREG_R6.md sha256 ee831f8f9d1fa68a0e99917bb9ac7bdb0a43e21d87c7d584698b491a5a467918; amendment PREREG/PREREG_R6_A1.md sha256 a06879f532a4226d2f99a0cec6f5ebc5e89674f60769027a431f2d324dc16b0d",
+ "step": "R6-1 (baselines, fair thresholds, HEI-MED students, second backbone)",
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "pins": {
+  "r1_core.py": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+  "r5_core.py": "9e030ac8fc2b1b6c923ab39f72950c467f84a2e88f51c7e129bf8716488844ab",
+  "r6_core.py": "d8bf07e27ac69264f37c8559780365d8508dc048a6da3939464fee15809cbd22",
+  "heimed_core.py": "b82e6def4fd6c27eeb8e43cceb0a43eadc36db9350767ce9c7283433a769eaa8",
+  "metric_family.py": "84411d3836638ee11d3b7ea8bc18cd2e568a39c99c97deba1d43758f05c22c5c",
+  "pack_s62h.py": "53797a8479494cb13d08a9a662461c4585e73be46bc442181dfe3ed75a1dc74f",
+  "r1_torch_s6.py": "9c57a374be474f3140e5e50eae6f16d209e9e748252e27ca2dcf5dab8b8a7484",
+  "r6_mnms_score.py": "024faffda1349b9ade11c5e09cecc85b7bfc0eac795bc45a0798d8cf687d7e05",
+  "r1_config.json": "3a1a5940f0cc3587bf996bfafa0659638dd12a29d77a72748ef83af54dd59b36",
+  "r2s3_torch_config.json": "cc024c781464fa5007ea6b041f7b45233947f1f73689b2be05f52d6919d3a251",
+  "heimed_split.csv": "82e1ab0c3639a5458983902ee2e88510153879aefe3b969bb233e30d6d95be12",
+  "heimed_data_manifest.csv": "2d95b1b5bc93edf0cf17b9ef26c1658ef71ff27e325c8ab1180aa405e3ed36d7",
+  "r1_prep_index": "cbe54127395a05f3a95223983e69425f2add7ec21a31add891c030ea97b6c6aa",
+  "r2s2_prep_index": "00658795869962f4f6f0a98ff1e24bca850a0020f5a1cb976960cbff4893f7bb",
+  "r5_mnms_prep_index": "32214d49b0c1567e314932b6891c59b50c3506314260048aac76b8a4735354ba"
+ },
+ "expected_fundus": {
+  "ddr_train": 383,
+  "ddr_valid": 149,
+  "ddr_test": 225,
+  "idrid_train": 54,
+  "idrid_test": 27,
+  "eophtha_pool": 42,
+  "eophtha_test": 40,
+  "heimed_pool": 84,
+  "heimed_test": 85
+ },
+ "expected_heimed_test_ex": 28,
+ "expected_mnms": {
+  "source_train": 2197,
+  "source_val": 220,
+  "source_test": 589,
+  "pool": 1030,
+  "target_test": 274
+ },
+ "expected_slices": {
+  "source_train": 2197,
+  "source_val": 220,
+  "source_test": 589,
+  "pool": 1030,
+  "target_test": 274
+ },
+ "expected_pool": {
+  "idrid": 54,
+  "eophtha": 42,
+  "heimed": 84,
+  "mnms": 1030,
+  "dl_idrid": 54
+ },
+ "r1_teacher_sha256": {
+  "0": "d6d01359ca713ece7d50e35ff39ef0da26c8fa76bc4c505eee7cebbdee7e87e3",
+  "1": "66c7e8063f7b0658036685d869a83757f2d7fb5f7eb2349fcb182707ded6fc72",
+  "2": "917ec3cc24a7228f7e181dcbca4a960b503779423be74f45fe8cdad0044d8616"
+ },
+ "r5_mnms_teacher_sha256": {
+  "0": "2be84cec3ab73d865898b1d2b33b3dd238cfaa264bb67f463f3de66c6423d0f4",
+  "1": "97e1b06bad86c3b26551483d0e31adb14f3d40f4202b2271e8eb39b7c346bd2c",
+  "2": "ca5b9f9907c54e0d449803781738fbe27afd09f19106fea4105a25a867ee5069"
+ },
+ "f_star": "1/128",
+ "gate_json_sha256": "16bf139763087a618f4029b23fda7058a4704c2ccf3d0b7b60f4b3fe2c5c2b57",
+ "fundus_side": 1024,
+ "mnms_side": 288,
+ "n_check": 2,
+ "delta": 0.01
+}

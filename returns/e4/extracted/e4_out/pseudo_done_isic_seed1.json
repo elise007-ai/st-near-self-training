@@ -1,0 +1,22 @@
+{
+ "ds": "isic",
+ "split": "pool",
+ "seed": 1,
+ "arms": [
+  "none",
+  "posonly",
+  "near"
+ ],
+ "f_star": "1/128",
+ "r_px": 2.0,
+ "side": 256,
+ "limit": 0,
+ "n_pool": 504,
+ "check_stems": [
+  "melanoma_train_ISIC_0000002",
+  "melanoma_train_ISIC_0000004"
+ ],
+ "teacher_dump": "/opt/data/private/SynFoC/source/e4_out/dumps/prob/teacher_seed1/pool",
+ "core_sha256": "9e030ac8fc2b1b6c923ab39f72950c467f84a2e88f51c7e129bf8716488844ab",
+ "script_sha256": "ca68286ccdf9dd0f381e8ddce5c0e426ea908b50e201c6571376fe1f4934b153"
+}

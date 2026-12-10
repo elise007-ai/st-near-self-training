@@ -1,0 +1,13 @@
+{
+ "t_bright": 4,
+ "t_dark": 5,
+ "budget": 0.15,
+ "n_nonlesion_fundus_pixels": 120124613,
+ "n_images": 149,
+ "constants": {
+  "erode": 15,
+  "block": 4,
+  "median": 13,
+  "uniform": 9
+ }
+}

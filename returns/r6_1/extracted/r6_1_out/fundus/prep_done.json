@@ -1,0 +1,35 @@
+{
+ "limit": 0,
+ "size": 1024,
+ "n_heimed_manifest": 676,
+ "link": {
+  "ddr_train": "symlink",
+  "ddr_valid": "symlink",
+  "ddr_test": "symlink",
+  "idrid_train": "symlink",
+  "idrid_test": "symlink",
+  "eophtha_pool": "symlink",
+  "eophtha_test": "symlink"
+ },
+ "heimed_test_ex": 28,
+ "counts": {
+  "ddr_test": 225,
+  "ddr_train": 383,
+  "ddr_valid": 149,
+  "eophtha_pool": 42,
+  "eophtha_test": 40,
+  "idrid_test": 27,
+  "idrid_train": 54
+ },
+ "heimed": {
+  "pool": {
+   "n_images": 84,
+   "n_with_ex": 26
+  },
+  "test": {
+   "n_images": 85,
+   "n_with_ex": 28
+  }
+ },
+ "script_sha256": "31dd9a51c0402b9df8fc76545abe14db8794b0720f30a9e5a2d52570ec79df65"
+}

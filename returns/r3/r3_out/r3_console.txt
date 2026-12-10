@@ -1,0 +1,63 @@
+[r3] 2026-11-15T23:05:34+08:00 start; package /opt/data/private/SynFoC/code_1/r3_pkg; R1 output /opt/data/private/SynFoC/code_1/r1_out (read only); output /opt/data/private/SynFoC/code_1/r3_out; seeds 0 1 2
+[r3] 2026-11-15T23:05:34+08:00 smoke phase in /tmp/r3_smoke.kTEyjo
+[env] {"torch": "2.5.1+cu121", "cuda": "12.1", "cudnn": 90100, "gpu": "NVIDIA GeForce RTX 3090", "n_gpu": 2, "numpy": "2.4.4", "python": "3.11.15"}
+[r3] 2026-11-15T23:05:36+08:00 signals seed 0 (adabn, tta, adabn+tta)
+/opt/data/private/SynFoC/code_1/r3_pkg/r3_signal.py:62: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(dj['ckpt'], map_location='cpu')
+[adabn] seed 0: 18 BN layers re-estimated on 4 pool images; reproduce rel diff 0.00e+00; max change 97.8
+[signal] seed 0 idrid_train: 4 images; tta identity diff 0.00e+00; R1 dump max level diff 1 (3.64e-05 of pixels)
+[signal] seed 0 ddr_valid: 4 images; tta identity diff 0.00e+00; R1 dump max level diff 1 (1.01e-06 of pixels)
+[signal] seed 0 done in 15 s
+[r3] 2026-11-15T23:05:54+08:00 ensemble, counts, pooled AP, gate
+[ens] idrid_train: 4 images from teachers [0]
+[ens] ddr_valid: 4 images from teachers [0]
+[measure] idrid_train: 4 images, seeds [0]
+[measure] ddr_valid: 4 images, seeds [0]
+[gate] adabn      EX: recovery 0.1166, precision 0.8874 (teacher 0.9327) -> pass
+[gate] adabn      HE: recovery 0.0490, precision 0.6677 (teacher 0.7652) -> fail
+[gate] tta        EX: recovery 0.0105, precision 0.9366 (teacher 0.9327) -> fail
+[gate] tta        HE: recovery 0.0187, precision 0.7555 (teacher 0.7652) -> fail
+[gate] ens        EX: recovery 0.0000, precision 0.9327 (teacher 0.9327) -> fail
+[gate] ens        HE: recovery 0.0000, precision 0.7652 (teacher 0.7652) -> fail
+[gate] adabn+tta  EX: recovery 0.0989, precision 0.9014 (teacher 0.9327) -> fail
+[gate] adabn+tta  HE: recovery 0.0426, precision 0.7115 (teacher 0.7652) -> fail
+[gate] decision go, selected adabn
+[r3] 2026-11-15T23:05:58+08:00 smoke phase OK
+[env] {"torch": "2.5.1+cu121", "cuda": "12.1", "cudnn": 90100, "gpu": "NVIDIA GeForce RTX 3090", "n_gpu": 2, "numpy": "2.4.4", "python": "3.11.15"}
+[r3] 2026-11-15T23:06:01+08:00 signals seed 0 (adabn, tta, adabn+tta)
+/opt/data/private/SynFoC/code_1/r3_pkg/r3_signal.py:62: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(dj['ckpt'], map_location='cpu')
+[adabn] seed 0: 18 BN layers re-estimated on 54 pool images; reproduce rel diff 0.00e+00; max change 88.8
+[signal] seed 0 idrid_train: 54 images; tta identity diff 0.00e+00; R1 dump max level diff 1 (5.31e-05 of pixels)
+[signal] seed 0 ddr_valid: 149 images; tta identity diff 0.00e+00; R1 dump max level diff 1 (1.20e-05 of pixels)
+[signal] seed 0 done in 310 s
+[r3] 2026-11-15T23:11:13+08:00 signals seed 1 (adabn, tta, adabn+tta)
+/opt/data/private/SynFoC/code_1/r3_pkg/r3_signal.py:62: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(dj['ckpt'], map_location='cpu')
+[adabn] seed 1: 18 BN layers re-estimated on 54 pool images; reproduce rel diff 0.00e+00; max change 333
+[signal] seed 1 idrid_train: 54 images; tta identity diff 0.00e+00; R1 dump max level diff 1 (5.34e-05 of pixels)
+[signal] seed 1 ddr_valid: 149 images; tta identity diff 0.00e+00; R1 dump max level diff 1 (1.33e-05 of pixels)
+[signal] seed 1 done in 303 s
+[r3] 2026-11-15T23:16:19+08:00 signals seed 2 (adabn, tta, adabn+tta)
+/opt/data/private/SynFoC/code_1/r3_pkg/r3_signal.py:62: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  sd = torch.load(dj['ckpt'], map_location='cpu')
+[adabn] seed 2: 18 BN layers re-estimated on 54 pool images; reproduce rel diff 0.00e+00; max change 569
+[signal] seed 2 idrid_train: 54 images; tta identity diff 0.00e+00; R1 dump max level diff 1 (5.73e-05 of pixels)
+[signal] seed 2 ddr_valid: 149 images; tta identity diff 0.00e+00; R1 dump max level diff 1 (1.42e-05 of pixels)
+[signal] seed 2 done in 322 s
+[r3] 2026-11-15T23:21:44+08:00 ensemble, counts, pooled AP, gate
+[ens] idrid_train: 54 images from teachers [0, 1, 2]
+[ens] ddr_valid: 149 images from teachers [0, 1, 2]
+[measure] idrid_train: 54 images, seeds [0, 1, 2]
+[measure] ddr_valid: 149 images, seeds [0, 1, 2]
+[gate] adabn      EX: recovery 0.0320, precision 0.8400 (teacher 0.8442) -> fail
+[gate] adabn      HE: recovery 0.0302, precision 0.7441 (teacher 0.7166) -> fail
+[gate] tta        EX: recovery 0.0089, precision 0.8512 (teacher 0.8442) -> fail
+[gate] tta        HE: recovery 0.0215, precision 0.7351 (teacher 0.7166) -> fail
+[gate] ens        EX: recovery 0.0192, precision 0.8535 (teacher 0.8442) -> fail
+[gate] ens        HE: recovery 0.0328, precision 0.7423 (teacher 0.7166) -> fail
+[gate] adabn+tta  EX: recovery 0.0346, precision 0.8488 (teacher 0.8442) -> fail
+[gate] adabn+tta  HE: recovery 0.0276, precision 0.7587 (teacher 0.7166) -> fail
+[gate] decision stop, selected None
+[r3] 2026-11-15T23:26:12+08:00 R1 output unchanged
+[r3] 2026-11-15T23:26:13+08:00 pack

@@ -1,0 +1,19 @@
+{
+ "n_images": 149,
+ "pmin": 0.0,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.24931176464192084,
+  "HE": 0.4874891928818288,
+  "EX": 0.5380019967229234,
+  "SE": 0.0013667113028916736
+ },
+ "ckpt_sha256": "29d750e3e92bccf8ecac6c79e5291427569cc84b939f9fb1f1a72849aa8d1dd8",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/heimed_st-near32_seed4",
+ "ds": "ddr",
+ "split": "valid",
+ "tag": "st-near32",
+ "dump": null,
+ "seconds": 83.1
+}

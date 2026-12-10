@@ -1,0 +1,19 @@
+{
+ "n_images": 27,
+ "pmin": 1.5723208370779615e-30,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.27235465008063564,
+  "HE": 0.483929140143149,
+  "EX": 0.7086924730224792,
+  "SE": 0.002178757279007523
+ },
+ "ckpt_sha256": "2292626255d4942815ced9705cd3063f5647d48b3e9b187e9f39ea6df5b449f8",
+ "run": "/opt/data/private/SynFoC/code_1/r7_out/fundus/runs/idrid_st-near64_seed2",
+ "ds": "idrid",
+ "split": "test",
+ "tag": "st-near64",
+ "dump": null,
+ "seconds": 21.0
+}

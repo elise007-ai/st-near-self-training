@@ -1,0 +1,3 @@
+[s3-0] 4310 images, 0 bad masks; source_train 2 cases / 1075 slices, source_val 1 cases / 1030 slices, source_test 3 cases / 538 slices, pool 1 cases / 1342 slices, target_test 1 cases / 325 slices
+[s3-0] case rules: [['vendorA', 'test', 'prefix'], ['vendorA', 'train', 'prefix'], ['vendorB', 'test', 'prefix'], ['vendorB', 'train', 'prefix'], ['vendorC', 'test', 'prefix'], ['vendorC', 'train', 'prefix'], ['vendorD', 'test', 'prefix'], ['vendorD', 'train', 'prefix']]
+[s3-0] ABORT S3-A0: 1 vendorB test cases (< 20)

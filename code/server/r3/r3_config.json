@@ -1,0 +1,23 @@
+{
+ "prereg": "PREREG/PREREG_R3.md sha256 3f96d6ff9c90aa1eee5cb0f8ea0e4bd1f5286afd9944158094715d609128cbad",
+ "step": "R3-0 (inference only)",
+ "seeds": [0, 1, 2],
+ "teacher_sha256": {
+  "0": "d6d01359ca713ece7d50e35ff39ef0da26c8fa76bc4c505eee7cebbdee7e87e3",
+  "1": "66c7e8063f7b0658036685d869a83757f2d7fb5f7eb2349fcb182707ded6fc72",
+  "2": "917ec3cc24a7228f7e181dcbca4a960b503779423be74f45fe8cdad0044d8616"
+ },
+ "pins": {
+  "r1_core.py": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+  "r1_torch.py": "4c90f652b3349403eac1163bcab9bb8559009e2442ef2a845ad0fd1e87f9745f",
+  "r1_config.json": "3a1a5940f0cc3587bf996bfafa0659638dd12a29d77a72748ef83af54dd59b36",
+  "pack_s62h.py": "53797a8479494cb13d08a9a662461c4585e73be46bc442181dfe3ed75a1dc74f"
+ },
+ "signals": ["adabn", "tta", "ens", "adabn+tta"],
+ "tie_order": ["adabn", "ens", "tta", "adabn+tta"],
+ "gate": {"lesions": ["EX", "HE"], "min_recovery": 0.10, "max_precision_drop": 0.05},
+ "expected_images": {"idrid_train": 54, "ddr_valid": 149},
+ "adabn": {"reproduce_rel_tol": 1e-6},
+ "tta_identity_tol": 1e-6,
+ "r1_dump_max_level_diff": 1
+}

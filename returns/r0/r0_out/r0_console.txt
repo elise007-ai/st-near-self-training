@@ -1,0 +1,3 @@
+[r0] ddr: 757 images, 3028 masks (0 unmatched), 757 images with masks used
+[r0] idrid: 81 images, 282 masks (0 unmatched), 81 images with masks used
+[r0] 14832 mask rows, 90 summary rows -> /opt/data/private/SynFoC/code_1/r0_out

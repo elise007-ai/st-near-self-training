@@ -1,0 +1,19 @@
+{
+ "n_images": 27,
+ "pmin": 7.427117493241133e-31,
+ "pmax": 1.0,
+ "labelled": true,
+ "pooled_ap": {
+  "MA": 0.24625645975163724,
+  "HE": 0.385279663081883,
+  "EX": 0.6580035355530004,
+  "SE": 0.002178757279007523
+ },
+ "ckpt_sha256": "fd3c1c54eef6f6ceba0d5aaa1f02741415974f34207e4e74b0263df1d0423d88",
+ "run": "/opt/data/private/SynFoC/code_1/r6_1_out/fundus/runs/idrid_st-b2_seed2",
+ "ds": "idrid",
+ "split": "test",
+ "tag": "st-b2",
+ "dump": null,
+ "seconds": 19.4
+}

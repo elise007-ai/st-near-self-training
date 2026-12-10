@@ -1,0 +1,81 @@
+{
+ "limit": 0,
+ "n_images": 4310,
+ "n_mask_bad": 0,
+ "case_rules": [
+  [
+   "vendorA",
+   "test",
+   "prefix"
+  ],
+  [
+   "vendorA",
+   "train",
+   "prefix"
+  ],
+  [
+   "vendorB",
+   "test",
+   "prefix"
+  ],
+  [
+   "vendorB",
+   "train",
+   "prefix"
+  ],
+  [
+   "vendorC",
+   "test",
+   "prefix"
+  ],
+  [
+   "vendorC",
+   "train",
+   "prefix"
+  ],
+  [
+   "vendorD",
+   "test",
+   "prefix"
+  ],
+  [
+   "vendorD",
+   "train",
+   "prefix"
+  ]
+ ],
+ "roles": {
+  "source_train": {
+   "cases": 2,
+   "slices": 1075
+  },
+  "source_val": {
+   "cases": 1,
+   "slices": 1030
+  },
+  "source_test": {
+   "cases": 3,
+   "slices": 538
+  },
+  "pool": {
+   "cases": 1,
+   "slices": 1342
+  },
+  "target_test": {
+   "cases": 1,
+   "slices": 325
+  }
+ },
+ "target": "vendorB",
+ "sources": [
+  "vendorA",
+  "vendorC",
+  "vendorD"
+ ],
+ "overlap_cases": [],
+ "n_overlap": 0,
+ "overlap_stop": false,
+ "min_test_cases": 20,
+ "abort_S3A0": true,
+ "script_sha256": "1d34180a70794b832a87070cd66d460479822ccf02c1cf91079dd13411d8bf02"
+}

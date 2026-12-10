@@ -1,0 +1,28 @@
+== integrity
+PASS  return MANIFEST: 85/85 files match
+PASS  package MANIFEST equals the shipped one
+PASS  config used equals the shipped one
+
+== V1 (tool) and V2 (reported tables)
+PASS  V1: AP from returned counts equals server ap_exact, counts and order consistent (1120 run x image rows; failures 0)
+PASS  V2: |AP_new - AP_table| <= 0.001 for all rows (max 4.04e-04; rows over: 0)
+
+== V3 (verdicts recomputed with AP_new)
+PASS  H-R6a: mean diff +0.0320 (reported +0.0320), p_Holm 0.0032, supported True (reported True)
+PASS  H-R6b: mean diff +0.0117 (reported +0.0117), p_Holm 0.0104, supported True (reported True)
+PASS  H-R6c: mean diff +0.0462 (reported +0.0462), p_Holm 0.0104, supported True (reported True)
+PASS  H-R6d: mean diff +0.0156 (reported +0.0155), p_Holm 0.0024, supported True (reported True)
+PASS  H-R6e: mean diff +0.0093 (reported +0.0093), p_Holm 0.0104, supported True (reported True)
+PASS  H-R7a: mean diff +0.0125 (reported +0.0125), p_Holm 0.0020, supported True (reported True)
+PASS  H-R7b: mean diff +0.0299 (reported +0.0299), p_Holm 0.0496, supported True (reported True)
+
+family  test       b  n  mean_diff  ci_lo  ci_hi      p  p_holm  supported  reported_supported
+    R6 H-R6a teacher 28     0.0320 0.0153 0.0526 0.0006  0.0032       True                True
+    R6 H-R6b st-none 28     0.0117 0.0050 0.0194 0.0030  0.0104       True                True
+    R6 H-R6c   st-b1 28     0.0462 0.0213 0.0738 0.0026  0.0104       True                True
+    R6 H-R6d   st-b2 28     0.0156 0.0068 0.0241 0.0004  0.0024       True                True
+    R6 H-R6e   st-b3 28     0.0093 0.0015 0.0172 0.0035  0.0104       True                True
+    R7 H-R7a st-rand 28     0.0125 0.0063 0.0196 0.0010  0.0020       True                True
+    R7 H-R7b   st-mt 28     0.0299 0.0047 0.0627 0.0496  0.0496       True                True
+
+RESULT: REPRODUCED (V1, V2, V3 hold)

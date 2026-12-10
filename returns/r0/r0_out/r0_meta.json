@@ -1,0 +1,20 @@
+{
+ "script_sha256": "a06cf0913eacd3ad61ebea13ba59504f9db4f87d66100fba485ffa803f8f1796",
+ "roots": {
+  "ddr": {
+   "path": "/opt/data/private/data/DDR_raw/DDR-dataset/lesion_segmentation",
+   "n_images_found": 757,
+   "n_masks_found": 3028,
+   "n_masks_unmatched": 0,
+   "n_images_with_masks": 757
+  },
+  "idrid": {
+   "path": "/opt/data/private/data/IDRiD/A. Segmentation",
+   "n_images_found": 81,
+   "n_masks_found": 282,
+   "n_masks_unmatched": 0,
+   "n_images_with_masks": 81
+  }
+ },
+ "limit": 0
+}

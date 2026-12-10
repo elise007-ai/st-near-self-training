@@ -1,0 +1,20 @@
+{
+ "limit": 0,
+ "size": 1024,
+ "n_manifest": 129,
+ "ddr_link": {
+  "train": "symlink",
+  "test": "symlink"
+ },
+ "eophtha": {
+  "pool": {
+   "n_images": 42,
+   "n_with_ex": 23
+  },
+  "test": {
+   "n_images": 40,
+   "n_with_ex": 24
+  }
+ },
+ "script_sha256": "a8a077ce4be6d38164840bec1904fb8112705bf9c43199e1756fbfe5d6a49fa6"
+}

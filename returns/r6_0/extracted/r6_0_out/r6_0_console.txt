@@ -1,0 +1,4 @@
+[r6-0] 169 images, 169 label maps, 54 with EX; 142 patient units (27 with more than one image); byte order {'<': 169}; labels {'Exudate 1': 3879, 'MicroAneurysm 0': 46, 'Other Bright Lesion 1': 1291, 'Soft Drusen 1': 1, 'Cotton Wool Spot 1': 1, 'Intraretinal Hemmorhage 0': 8, 'Bright Scar 1': 3, 'Artifact 1': 1, 'Fluid without CSME 1': 1, 'Flame Hemmorhage 0': 1, 'Basal Laminar Drusen 1': 1}
+[r6-0] pool 84 (EX 26), test 85 (EX 28)
+[r6-0] R6-A0 passed: 28 test images hold EX
+[r6_0] HEI-MED folder unchanged

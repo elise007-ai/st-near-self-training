@@ -1,0 +1,19 @@
+{
+ "prereg": "PREREG/PREREG_E4.md sha256 c26d35871a95850e75848e6147f04d2eed36194e5ad640572c21a90bcde2b146; amendment PREREG/PREREG_E4_A1.md sha256 4e7729550ecf574afa07f0ea32b3bec794957e36bd2cd6b58e996c3322fe6297",
+ "step": "E4: st-near against st-none on ISIC 2017 (source nevus; targets melanoma and seborrheic keratosis)",
+ "seeds": [0, 1, 2],
+ "arms": ["none", "near", "posonly"],
+ "roles": ["source_train", "source_val", "source_test", "pool", "target_test"],
+ "pins": {
+  "r1_core.py": "e556dd15cce61fe4911bd937dc805feeb2131f8fc87baee1384106e07aadb351",
+  "r4_core.py": "c8fcdd558e50b165bae85e91945068b6c37e39dfb622655d2a16f6ad19bbc1b1",
+  "r5_core.py": "9e030ac8fc2b1b6c923ab39f72950c467f84a2e88f51c7e129bf8716488844ab",
+  "metric_family.py": "84411d3836638ee11d3b7ea8bc18cd2e568a39c99c97deba1d43758f05c22c5c",
+  "pack_s62h.py": "53797a8479494cb13d08a9a662461c4585e73be46bc442181dfe3ed75a1dc74f",
+  "r1_torch_s3.py": "2ed322746fa2b8b3e0d7270f980268892076ded7fbf032c37741a01476cc60ab"
+ },
+ "gates": {"min_target_test": 50, "min_pool": 50, "min_source_val": 20},
+ "f_star": "1/128",
+ "n_check": 2,
+ "delta": 0.01
+}
